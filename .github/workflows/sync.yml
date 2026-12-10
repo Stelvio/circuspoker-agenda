@@ -51,6 +51,8 @@ jobs:
           mkdir -p _site/data
           cp -r public/. _site/
           cp data/*.json _site/data/
+          # numéro de version sur app.js / style.css : les navigateurs prennent la nouvelle version tout de suite
+          sed -i -e "s/app.js\"/app.js?v=${GITHUB_SHA::7}\"/" -e "s/style.css\"/style.css?v=${GITHUB_SHA::7}\"/" _site/index.html
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
