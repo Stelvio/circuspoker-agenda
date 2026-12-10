@@ -1,8 +1,6 @@
 node_modules/
 .claude/
 _site/
-# seuls les fichiers de Namur sont publiés en ligne
-data/spa.json
+# seuls Namur et Spa sont publiés en ligne
 data/paris.json
-data/blinds-spa.json
 data/blinds-paris.json

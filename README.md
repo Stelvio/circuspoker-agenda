@@ -1,14 +1,14 @@
 # Agenda Circus Poker
 
-Version lisible de l'agenda des tournois du Circus (Namur par défaut, + Spa et Paris en local).
+Version lisible de l'agenda des tournois du Circus : Namur et Spa en ligne, + Paris en local.
 
 ## En ligne (GitHub Pages)
 
 Le site est publié sur **https://stelvio.github.io/circuspoker-agenda/**.
 
-- Le workflow [`.github/workflows/sync.yml`](.github/workflows/sync.yml) lance `node sync.js namur`
-  **toutes les 3 heures**, enregistre `data/namur.json` (tournois + historique des passés) et
-  `data/blinds-namur.json` (structures des blinds) dans le dépôt, puis publie le site.
+- Le workflow [`.github/workflows/sync.yml`](.github/workflows/sync.yml) lance `node sync.js namur spa`
+  **toutes les 3 heures**, enregistre `data/<lieu>.json` (tournois + historique des passés) et
+  `data/blinds-<lieu>.json` (structures des blinds) dans le dépôt, puis publie le site.
 - Mise à jour à la demande : onglet **Actions** → « Synchro et publication » → **Run workflow**
   (case « Synchro complète » pour relire toutes les fiches).
 - La version en ligne n'a pas de serveur : le bouton de mise à jour y est remplacé par

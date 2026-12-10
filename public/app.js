@@ -90,7 +90,7 @@ function enrich(e) {
 // Deux modes : local (node server.js, avec bouton de mise à jour) ou statique (GitHub Pages :
 // données data/<lieu>.json mises à jour automatiquement par GitHub Actions).
 let STATIC = location.hostname.endsWith('github.io'); // en ligne : pas de serveur à interroger
-const STATIC_VENUES = ['namur'];
+const STATIC_VENUES = ['namur', 'spa'];
 const fresh = (u) => `${u}${u.includes('?') ? '&' : '?'}t=${Date.now()}`; // évite le cache de GitHub Pages
 
 function enterStaticMode() {

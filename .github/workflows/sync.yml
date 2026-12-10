@@ -35,7 +35,7 @@ jobs:
         if: github.event_name != 'push'
         env:
           FULL: ${{ inputs.full && '1' || '0' }}
-        run: node sync.js namur
+        run: node sync.js namur spa
 
       - name: Enregistrer les données
         if: github.event_name != 'push'
@@ -50,7 +50,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp -r public/. _site/
-          cp data/namur.json data/blinds-namur.json _site/data/ 2>/dev/null || cp data/namur.json _site/data/
+          cp data/*.json _site/data/
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
