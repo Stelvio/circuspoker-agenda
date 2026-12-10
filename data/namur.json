@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-10T15:37:32.652Z",
- "fullSyncAt": "2026-12-10T15:21:12.412Z",
- "mode": "incremental",
- "requests": 17,
- "detailsFetched": 5,
- "detailsReused": 102,
+ "updatedAt": "2026-12-10T15:46:56.027Z",
+ "fullSyncAt": "2026-12-10T15:46:56.027Z",
+ "mode": "full",
+ "requests": 221,
+ "detailsFetched": 107,
+ "detailsReused": 0,
  "count": 107,
  "expected": 107,
  "events": [
