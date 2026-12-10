@@ -1,0 +1,12 @@
+{
+  "name": "circus-agenda",
+  "version": "1.0.0",
+  "description": "Agenda propre des tournois Circus Poker (Namur, Spa, Paris)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "scrape": "node scraper.js namur"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Circus Poker</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♠</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="spade">♠</span>
+    <div>
+      <h1>Agenda Circus Poker</h1>
+      <p class="sub" id="updated">—</p>
+    </div>
+  </div>
+  <nav class="venues" id="venues">
+    <button data-venue="namur" class="on">Namur</button>
+    <button data-venue="spa">Spa</button>
+    <button data-venue="paris">Paris</button>
+  </nav>
+  <div class="update">
+    <button id="btnUpdate" class="btn primary sync"><span class="sync-main"><span class="ico">↻</span> Mettre à jour le calendrier</span><span class="sync-last" id="lastSync">Jamais synchronisé</span></button>
+    <div class="progress" id="progress" hidden><div class="bar"><i id="progressBar"></i></div><span id="progressText"></span></div>
+  </div>
+</header>
+
+<div class="intro">
+  <div class="intro-left">
+    <section class="toolbar">
+      <div class="views" id="views">
+        <button data-view="list">Agenda</button>
+        <button data-view="week" class="on">Semaine</button>
+        <button data-view="month">Mois</button>
+      </div>
+      <input id="q" type="search" placeholder="Rechercher un tournoi…" autocomplete="off">
+      <div class="fchecks" id="festivals" aria-label="Festivals"></div>
+    </section>
+
+    <section class="stats" id="stats"></section>
+  </div>
+  <aside class="casino" id="casino"></aside>
+</div>
+
+<main id="main"></main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-inner" id="drawerInner"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
