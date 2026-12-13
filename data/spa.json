@@ -1,12 +1,12 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-12T18:26:33.249Z",
+ "updatedAt": "2026-12-13T09:09:22.971Z",
  "fullSyncAt": "2026-12-10T15:56:59.191Z",
  "mode": "incremental",
- "requests": 2,
+ "requests": 3,
  "detailsFetched": 1,
  "detailsReused": 12,
- "count": 13,
+ "count": 14,
  "expected": 13,
  "events": [
   {
@@ -27,7 +27,8 @@
    "lateReg": "9 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/81ee9ab6-da5c-8f7b-75a5-3a24fd0f45d8",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/81ee9ab6-da5c-8f7b-75a5-3a24fd0f45d8"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/81ee9ab6-da5c-8f7b-75a5-3a24fd0f45d8",
+   "archived": true
   },
   {
    "id": "492d2da9-e04b-6842-3535-3a24fda8845d",
@@ -138,6 +139,24 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/089eb238-2a8d-f2e1-4cd5-3a25696b0916",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/089eb238-2a8d-f2e1-4cd5-3a25696b0916"
+  },
+  {
+   "id": "f4a42914-a1e8-b757-516d-3a257f16fd19",
+   "name": "Friday Classic*",
+   "color": "#d8282e",
+   "guaranteed": null,
+   "buyIn": 115,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Friday Classic*|#d8282e|ven. 8.01 | 19:00||115|Texas Hold em No Limit|false",
+   "start": "2027-01-08T19:00",
+   "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
+   "startingStack": 50000,
+   "blindMinutes": 20,
+   "lateReg": "6 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/f4a42914-a1e8-b757-516d-3a257f16fd19",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f4a42914-a1e8-b757-516d-3a257f16fd19"
   },
   {
    "id": "1805dc03-924b-1f43-7de3-3a2569a1fcb8",
@@ -252,5 +271,5 @@
   }
  ],
  "online": 13,
- "archived": 0
+ "archived": 1
 }

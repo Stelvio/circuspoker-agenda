@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-12T18:26:30.889Z",
+ "updatedAt": "2026-12-13T09:09:20.170Z",
  "fullSyncAt": "2026-12-10T15:46:56.027Z",
  "mode": "incremental",
- "requests": 14,
- "detailsFetched": 4,
- "detailsReused": 99,
+ "requests": 13,
+ "detailsFetched": 3,
+ "detailsReused": 98,
  "count": 107,
- "expected": 103,
+ "expected": 101,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -104,7 +104,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/b677b2dd-f546-4bb7-0cd2-3a251264d324",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/b677b2dd-f546-4bb7-0cd2-3a251264d324"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/b677b2dd-f546-4bb7-0cd2-3a251264d324",
+   "archived": true
   },
   {
    "id": "9c262065-356a-4694-a4aa-3a251264d278",
@@ -122,7 +123,8 @@
    "lateReg": "10 Levels",
    "kind": "Freeze out",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/9c262065-356a-4694-a4aa-3a251264d278",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c262065-356a-4694-a4aa-3a251264d278"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c262065-356a-4694-a4aa-3a251264d278",
+   "archived": true
   },
   {
    "id": "39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
@@ -2027,6 +2029,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 103,
- "archived": 4
+ "online": 101,
+ "archived": 6
 }
