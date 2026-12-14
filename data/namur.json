@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-13T09:09:20.170Z",
+ "updatedAt": "2026-12-14T01:03:47.304Z",
  "fullSyncAt": "2026-12-10T15:46:56.027Z",
  "mode": "incremental",
- "requests": 13,
- "detailsFetched": 3,
- "detailsReused": 98,
- "count": 107,
- "expected": 101,
+ "requests": 31,
+ "detailsFetched": 12,
+ "detailsReused": 94,
+ "count": 114,
+ "expected": 106,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -143,7 +143,8 @@
    "lateReg": "10 Levels",
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
+   "archived": true
   },
   {
    "id": "3be12b0e-e9df-92b9-4bb6-3a242eaef970",
@@ -161,7 +162,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/3be12b0e-e9df-92b9-4bb6-3a242eaef970",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/3be12b0e-e9df-92b9-4bb6-3a242eaef970"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/3be12b0e-e9df-92b9-4bb6-3a242eaef970",
+   "archived": true
   },
   {
    "id": "bb1087d2-1967-b21e-717c-3a242eaef912",
@@ -261,12 +263,12 @@
   {
    "id": "d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
    "name": "#Christmas | In The Money @ 180K Day 1",
-   "color": "#E66651",
+   "color": "#d8282e",
    "guaranteed": 15000,
    "buyIn": 300,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Christmas | In The Money @ 180K Day 1|#E66651|mer. 16.12 | 19:00|15000|300|Texas Hold em No Limit|false",
+   "listSig": "#Christmas | In The Money @ 180K Day 1|#d8282e|mer. 16.12 | 19:00|15000|300|Texas Hold em No Limit|false",
    "start": "2026-12-16T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 15000,
@@ -280,12 +282,12 @@
   {
    "id": "f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
    "name": "Qualifier to €250 Main Event - Seat @ 50K",
-   "color": "#d8282e",
+   "color": "#E75B82",
    "guaranteed": 500,
    "buyIn": 60,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Qualifier to €250 Main Event - Seat @ 50K|#d8282e|mer. 16.12 | 21:00|500|60|Texas Hold em No Limit|false",
+   "listSig": "Qualifier to €250 Main Event - Seat @ 50K|#E75B82|mer. 16.12 | 21:00|500|60|Texas Hold em No Limit|false",
    "start": "2026-12-16T21:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 500,
@@ -578,6 +580,24 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/844e007c-548f-c4f9-0609-3a23f1443fb7"
   },
   {
+   "id": "cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
+   "name": "Bankroll Booster [300€ Tournament Credit] - Self Deal",
+   "color": "#E75B82",
+   "guaranteed": 300,
+   "buyIn": 50,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 22.12 | 17:00|300|50|Texas Hold em No Limit|false",
+   "start": "2026-12-22T17:00",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 300,
+   "startingStack": 15000,
+   "lateReg": "8 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/cc984ae8-d9a7-8a99-de9d-3a25824ecb99"
+  },
+  {
    "id": "8c9c5cf6-48a4-32e4-1d5c-3a242eaef867",
    "name": "#Big Tuesday",
    "color": "#E02125",
@@ -615,6 +635,40 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/72ca493c-c4bf-52d6-5fec-3a24619c30dc",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/72ca493c-c4bf-52d6-5fec-3a24619c30dc"
+  },
+  {
+   "id": "59f20c3b-9b35-0050-d27b-3a258285b855",
+   "name": "Cash Game // 19:00 - 4:00",
+   "color": "#0B0202",
+   "guaranteed": null,
+   "buyIn": null,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Cash Game // 19:00 - 4:00|#0B0202|jeu. 24.12 | 19:00|||Texas Hold em No Limit|false",
+   "start": "2026-12-24T19:00",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "startingStack": 150,
+   "lateReg": "7 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/59f20c3b-9b35-0050-d27b-3a258285b855",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/59f20c3b-9b35-0050-d27b-3a258285b855"
+  },
+  {
+   "id": "892cc131-2c72-97cd-5aa6-3a258285b7f7",
+   "name": "Cash Game // 15:00 - 5:00",
+   "color": "#0B0202",
+   "guaranteed": null,
+   "buyIn": null,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Cash Game // 15:00 - 5:00|#0B0202|ven. 25.12 | 15:00|||Texas Hold em No Limit|false",
+   "start": "2026-12-25T15:00",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "startingStack": 150,
+   "lateReg": "7 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/892cc131-2c72-97cd-5aa6-3a258285b7f7",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/892cc131-2c72-97cd-5aa6-3a258285b7f7"
   },
   {
    "id": "29a74c4b-0030-94ad-a391-3a24818eb91f",
@@ -674,6 +728,24 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f1cdae73-40e1-0133-0e1e-3a23f144400b"
   },
   {
+   "id": "dbe86813-19c2-4c80-cb5a-3a258285b7a9",
+   "name": "Bankroll Booster [300€ Tournament Credit] - Self Deal",
+   "color": "#E75B82",
+   "guaranteed": 300,
+   "buyIn": 50,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 29.12 | 17:00|300|50|Texas Hold em No Limit|false",
+   "start": "2026-12-29T17:00",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 300,
+   "startingStack": 15000,
+   "lateReg": "8 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9"
+  },
+  {
    "id": "e13c3776-112e-19f7-8712-3a242eaef8c4",
    "name": "#Big Tuesday",
    "color": "#E02125",
@@ -731,6 +803,23 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7"
   },
   {
+   "id": "bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
+   "name": "Friday Superstack Turbo",
+   "color": "#d8282e",
+   "guaranteed": null,
+   "buyIn": 150,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "Friday Superstack Turbo|#d8282e|ven. 1.01 | 19:30||150|Texas Hold em No Limit|false",
+   "start": "2027-01-01T19:30",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "startingStack": 100000,
+   "lateReg": "7 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5"
+  },
+  {
    "id": "840301c0-03e9-cfdb-fee2-3a254e2a629e",
    "name": "🥂 NEW YEAR DEEPSTACK",
    "color": "#d8282e",
@@ -748,6 +837,42 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/840301c0-03e9-cfdb-fee2-3a254e2a629e",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/840301c0-03e9-cfdb-fee2-3a254e2a629e"
+  },
+  {
+   "id": "fab99ccc-bc05-110a-57bf-3a258285b74a",
+   "name": "#New Year Sunday Deep'",
+   "color": "#d8282e",
+   "guaranteed": 5000,
+   "buyIn": 125,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "#New Year Sunday Deep'|#d8282e|dim. 3.01 | 15:30|5000|125|Texas Hold em No Limit|false",
+   "start": "2027-01-03T15:30",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 5000,
+   "startingStack": 50000,
+   "lateReg": "10 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/fab99ccc-bc05-110a-57bf-3a258285b74a",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/fab99ccc-bc05-110a-57bf-3a258285b74a"
+  },
+  {
+   "id": "724dbd6a-7b56-4a4d-3de6-3a258285b630",
+   "name": "#Circus Monday - Double Chance - Self-Deal",
+   "color": "#E02125",
+   "guaranteed": 1000,
+   "buyIn": 30,
+   "game": "Texas Hold'em No Limit",
+   "live": false,
+   "listSig": "#Circus Monday - Double Chance - Self-Deal|#E02125|lun. 4.01 | 18:00|1000|30|Texas Hold em No Limit|false",
+   "start": "2027-01-04T18:00",
+   "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 1000,
+   "startingStack": 25000,
+   "lateReg": "8 Levels",
+   "kind": "Multiple entries",
+   "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/724dbd6a-7b56-4a4d-3de6-3a258285b630",
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/724dbd6a-7b56-4a4d-3de6-3a258285b630"
   },
   {
    "id": "b8247c38-a9d6-6dec-c777-3a2414ee52f3",
@@ -2029,6 +2154,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 101,
- "archived": 6
+ "online": 106,
+ "archived": 8
 }
