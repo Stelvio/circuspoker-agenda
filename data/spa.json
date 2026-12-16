@@ -1,11 +1,11 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-16T08:40:14.330Z",
+ "updatedAt": "2026-12-16T19:29:42.404Z",
  "fullSyncAt": "2026-12-10T15:56:59.191Z",
  "mode": "incremental",
- "requests": 3,
- "detailsFetched": 1,
- "detailsReused": 10,
+ "requests": 1,
+ "detailsFetched": 0,
+ "detailsReused": 11,
  "count": 13,
  "expected": 11,
  "events": [
