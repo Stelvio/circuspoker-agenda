@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-15T15:28:21.275Z",
+ "updatedAt": "2026-12-16T08:40:11.574Z",
  "fullSyncAt": "2026-12-10T15:46:56.027Z",
  "mode": "incremental",
- "requests": 21,
- "detailsFetched": 7,
- "detailsReused": 98,
+ "requests": 23,
+ "detailsFetched": 8,
+ "detailsReused": 95,
  "count": 114,
- "expected": 105,
+ "expected": 103,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -203,7 +203,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/51bf6e86-b082-39da-965a-3a2512138c30",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/51bf6e86-b082-39da-965a-3a2512138c30"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/51bf6e86-b082-39da-965a-3a2512138c30",
+   "archived": true
   },
   {
    "id": "89877e0b-6518-a5a1-1c0d-3a23f1443f69",
@@ -222,7 +223,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/89877e0b-6518-a5a1-1c0d-3a23f1443f69",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/89877e0b-6518-a5a1-1c0d-3a23f1443f69"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/89877e0b-6518-a5a1-1c0d-3a23f1443f69",
+   "archived": true
   },
   {
    "id": "ff74a531-abe5-8871-ce4f-3a242eaefa89",
@@ -265,12 +267,12 @@
   {
    "id": "d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
    "name": "#Christmas | In The Money @ 180K Day 1",
-   "color": "#d8282e",
+   "color": "#E66651",
    "guaranteed": 15000,
    "buyIn": 300,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Christmas | In The Money @ 180K Day 1|#d8282e|mer. 16.12 | 19:00|15000|300|Texas Hold em No Limit|false",
+   "listSig": "#Christmas | In The Money @ 180K Day 1|#E66651|mer. 16.12 | 19:00|15000|300|Texas Hold em No Limit|false",
    "start": "2026-12-16T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 15000,
@@ -2156,6 +2158,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 105,
- "archived": 9
+ "online": 103,
+ "archived": 11
 }
