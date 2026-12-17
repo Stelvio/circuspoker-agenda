@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-16T19:29:40.382Z",
+ "updatedAt": "2026-12-17T01:48:24.809Z",
  "fullSyncAt": "2026-12-10T15:46:56.027Z",
  "mode": "incremental",
- "requests": 22,
- "detailsFetched": 9,
- "detailsReused": 94,
+ "requests": 21,
+ "detailsFetched": 7,
+ "detailsReused": 92,
  "count": 114,
- "expected": 103,
+ "expected": 99,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -243,7 +243,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/ff74a531-abe5-8871-ce4f-3a242eaefa89",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/ff74a531-abe5-8871-ce4f-3a242eaefa89"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/ff74a531-abe5-8871-ce4f-3a242eaefa89",
+   "archived": true
   },
   {
    "id": "a98901c7-e4a2-6225-8006-3a235fff0ced",
@@ -262,7 +263,8 @@
    "lateReg": "10 Levels",
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a98901c7-e4a2-6225-8006-3a235fff0ced",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a98901c7-e4a2-6225-8006-3a235fff0ced"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a98901c7-e4a2-6225-8006-3a235fff0ced",
+   "archived": true
   },
   {
    "id": "d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
@@ -281,7 +283,8 @@
    "lateReg": "10 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
+   "archived": true
   },
   {
    "id": "f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
@@ -300,7 +303,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f5a3a6e6-770e-214a-26d2-3a242eaefa3b"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
+   "archived": true
   },
   {
    "id": "810a5aa0-286c-3300-5184-3a223fd1a727",
@@ -2158,6 +2162,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 103,
- "archived": 11
+ "online": 99,
+ "archived": 15
 }
