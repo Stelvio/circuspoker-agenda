@@ -1,9 +1,9 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-18T09:42:35.869Z",
+ "updatedAt": "2026-12-18T12:55:32.570Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 35,
+ "requests": 22,
  "detailsFetched": 6,
  "detailsReused": 89,
  "count": 114,
@@ -447,7 +447,7 @@
     "entries": 42,
     "prizePool": 15000,
     "lastUpdate": "2026-12-17T17:22:44",
-    "fetchedAt": "2026-12-18T09:42:40.783Z",
+    "fetchedAt": "2026-12-18T12:55:33.975Z",
     "final": false
    }
   },
@@ -476,7 +476,7 @@
     "entries": 269,
     "prizePool": 200000,
     "lastUpdate": "2026-12-18T03:27:09",
-    "fetchedAt": "2026-12-18T09:42:41.625Z",
+    "fetchedAt": "2026-12-18T12:55:34.183Z",
     "final": false
    }
   },
@@ -505,7 +505,7 @@
     "entries": 69,
     "prizePool": 8450,
     "lastUpdate": "2026-12-18T02:48:02",
-    "fetchedAt": "2026-12-18T09:42:41.402Z",
+    "fetchedAt": "2026-12-18T12:55:34.145Z",
     "final": false
    }
   },
@@ -534,7 +534,7 @@
     "entries": 56,
     "prizePool": 200000,
     "lastUpdate": "2026-12-18T03:09:42",
-    "fetchedAt": "2026-12-18T09:42:41.885Z",
+    "fetchedAt": "2026-12-18T12:55:34.291Z",
     "final": false
    }
   },
