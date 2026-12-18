@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-17T22:11:50.394Z",
+ "updatedAt": "2026-12-18T05:32:04.178Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 21,
- "detailsFetched": 9,
- "detailsReused": 90,
+ "requests": 18,
+ "detailsFetched": 6,
+ "detailsReused": 89,
  "count": 114,
- "expected": 99,
+ "expected": 95,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -322,7 +322,8 @@
    "blindMinutes": 14,
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/810a5aa0-286c-3300-5184-3a223fd1a727",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/810a5aa0-286c-3300-5184-3a223fd1a727"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/810a5aa0-286c-3300-5184-3a223fd1a727",
+   "archived": true
   },
   {
    "id": "a6685539-7ad3-08f5-db04-3a235fff0d44",
@@ -341,7 +342,8 @@
    "lateReg": "10 Levels",
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a6685539-7ad3-08f5-db04-3a235fff0d44",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a6685539-7ad3-08f5-db04-3a235fff0d44"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a6685539-7ad3-08f5-db04-3a235fff0d44",
+   "archived": true
   },
   {
    "id": "a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
@@ -360,7 +362,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
+   "archived": true
   },
   {
    "id": "9c022268-807c-fef1-42ea-3a235fff0d92",
@@ -379,7 +382,8 @@
    "lateReg": "10 Levels",
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/9c022268-807c-fef1-42ea-3a235fff0d92",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c022268-807c-fef1-42ea-3a235fff0d92"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c022268-807c-fef1-42ea-3a235fff0d92",
+   "archived": true
   },
   {
    "id": "4f28935b-5b17-26ed-69cc-3a235fff0de3",
@@ -388,8 +392,8 @@
    "guaranteed": 200000,
    "buyIn": 250,
    "game": "Texas Hold'em No Limit",
-   "live": false,
-   "listSig": "#Christmas Festival | Main Event Day 1/E|#8B1417|ven. 18.12 | 14:00|200000|250|Texas Hold em No Limit|false",
+   "live": true,
+   "listSig": "#Christmas Festival | Main Event Day 1/E|#8B1417|ven. 18.12 | 14:00|200000|250|Texas Hold em No Limit|true",
    "start": "2026-12-18T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 200000,
@@ -2167,6 +2171,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 99,
- "archived": 15
+ "online": 95,
+ "archived": 19
 }
