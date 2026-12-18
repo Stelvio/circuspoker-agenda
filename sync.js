@@ -6,7 +6,7 @@
 // (structures des blinds, pour la version en ligne qui n'a pas de serveur).
 const fs = require('fs');
 const path = require('path');
-const { scrapeVenue, fetchBlinds, mergePast, VENUES, requestCount } = require('./scraper');
+const { scrapeVenue, fetchBlinds, mergePast, updateResults, VENUES, requestCount } = require('./scraper');
 
 const DATA = path.join(__dirname, 'data');
 fs.mkdirSync(DATA, { recursive: true });
@@ -21,6 +21,7 @@ async function syncVenue(venue) {
   const fetchedIds = new Set(r.fetchedIds);
   delete r.fetchedIds;
   const kept = mergePast(previous, r);
+  const results = await updateResults(venue, r);
 
   // blinds : on relit celles des tournois à venir dont la fiche vient d'être relue, et celles qui manquent
   const blinds = readJson(blindsPath, {});
@@ -38,7 +39,7 @@ async function syncVenue(venue) {
   r.requests = requestCount();
   fs.writeFileSync(file, JSON.stringify(r, null, 1));
   fs.writeFileSync(blindsPath, JSON.stringify(blinds));
-  console.log(`[${venue}] ${r.mode} · ${r.requests} requêtes · ${r.count} tournois (${kept} passés conservés) · fiches relues ${r.detailsFetched} · blinds relues ${todo.length - failed}${failed ? ` (${failed} échecs)` : ''}`);
+  console.log(`[${venue}] ${r.mode} · ${r.requests} requêtes · ${r.count} tournois (${kept} passés conservés) · fiches relues ${r.detailsFetched} · blinds relues ${todo.length - failed}${failed ? ` (${failed} échecs)` : ''} · résultats lus ${results}`);
 }
 
 (async () => {

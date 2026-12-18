@@ -239,3 +239,15 @@ tr.lr td { background: rgba(224,80,90,.08); }
 
 /* version en ligne (GitHub Pages) : synchro automatique, pas de bouton actif */
 .btn.sync.static, .btn.sync.static:disabled { cursor: default; opacity: 1; filter: none; }
+
+/* résultats */
+.res-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text, #eee); font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.res-btn:hover, .btn.is-done:hover { border-color: var(--gold); color: var(--gold); }
+.res-btn.is-done, .btn.is-done { color: var(--gold); }
+.res-btn.is-live, .btn.is-live { color: #ff6b6b; border-color: rgba(255,107,107,.45); }
+.btn.is-done, .btn.is-live { display: inline-flex; align-items: center; gap: 8px; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff4d4d; box-shadow: 0 0 0 0 rgba(255,77,77,.6); animation: livepulse 1.6s infinite; }
+@keyframes livepulse { 0% { box-shadow: 0 0 0 0 rgba(255,77,77,.6); } 70% { box-shadow: 0 0 0 7px rgba(255,77,77,0); } 100% { box-shadow: 0 0 0 0 rgba(255,77,77,0); } }
+.res-sum { font-size: 12px; color: var(--gold); font-weight: 600; align-self: center; }
+/* un tournoi passé reste lisible quand il a des résultats à consulter */
+.ev.past:has(.res-btn) { opacity: .8; }

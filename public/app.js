@@ -236,10 +236,10 @@ function renderList(list) {
       html += `<article class="ev${e.date < now ? ' past' : ''}" data-id="${e.id}" style="--c:${esc(e.color || '')}">
         <div class="time">${pad(e.date.getHours())}:${pad(e.date.getMinutes())}</div>
         <div class="stripe"></div>
-        <div><div class="name">${esc(e.title)}</div><div class="meta">${tags(e)}</div></div>
+        <div><div class="name">${esc(e.title)}</div><div class="meta">${tags(e)}${resultsSummary(e) ? `<span class="res-sum">${resultsSummary(e)}</span>` : ''}</div></div>
         <div class="money gtd">${e.guaranteed ? `<div class="k">Garanti</div><div class="v">${fmtMoney(e.guaranteed)}</div>` : ''}</div>
         <div class="money"><div class="k">Buy-in</div><div class="v">${fmtMoney(e.buyIn)}</div></div>
-        <div class="cal-btns">${gcalLink(e)}${outlookLink(e)}</div>
+        <div class="cal-btns">${phase(e) === 'upcoming' ? gcalLink(e) + outlookLink(e) : resultsLink(e)}</div>
       </article>`;
     }
     html += '</section>';
@@ -248,6 +248,31 @@ function renderList(list) {
 }
 
 function startOfWeek(d) { const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
+
+// ---------- résultats ----------
+// Avant le début : rien. Du début au lendemain 6 h : « Classement live ». Ensuite : « Résultats ».
+const VENUE_IDS = { namur: 1, spa: 2, paris: 3 };
+const resultsUrl = (e) => `https://www.circus-poker.com/fr/ranking/result/details/${VENUE_IDS[state.venue]}?ticketId=${e.id}`;
+function phase(e) {
+  const now = new Date();
+  if (e.date > now) return 'upcoming';
+  const end = new Date(e.date.getFullYear(), e.date.getMonth(), e.date.getDate() + 1, 6, 0);
+  return now < end ? 'live' : 'done';
+}
+const ICON_TROPHY = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V18h3v3H8v-3h3v-3.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3zm0 4H6v1a2 2 0 0 0 1 1.7zm10 0v2.7A2 2 0 0 0 18 8V7z"/></svg>';
+function resultsLink(e, big = false) {
+  const p = phase(e);
+  if (p === 'upcoming') return '';
+  const label = p === 'live' ? '<span class="live-dot"></span> Classement live' : `${ICON_TROPHY} Résultats`;
+  return `<a class="${big ? 'btn' : 'res-btn'} ${p === 'live' ? 'is-live' : 'is-done'}" href="${esc(resultsUrl(e))}" target="_blank" rel="noopener" title="Voir le classement sur circus-poker.com">${label}${big ? ' ↗' : ''}</a>`;
+}
+// résumé lu pendant la synchro : « 168 entrées · prize pool 200 000 € »
+function resultsSummary(e) {
+  const r = e.results;
+  if (!r?.available || !r.entries) return '';
+  const pp = r.prizePool || e.prizePool;
+  return `${r.entries} entrée${r.entries > 1 ? 's' : ''}${pp ? ` · ${fmtMoney(pp)}` : ''}`;
+}
 
 const weekEvent = (e) => `<div class="wev${e.date < new Date() ? ' past' : ''}" data-id="${e.id}" style="--c:${esc(e.color || '')}"><div class="t">${pad(e.date.getHours())}:${pad(e.date.getMinutes())}${e.festival ? ` <span class="wf">${esc(e.festival)}</span>` : ''}</div><div class="n">${esc(e.title)}</div><div class="b">${fmtMoney(e.buyIn)}${e.guaranteed ? ` · <span class="g">${fmtMoney(e.guaranteed)} GTD</span>` : ''}</div></div>`;
 
@@ -308,13 +333,16 @@ async function openEvent(id) {
       <div class="cell"><div class="k">Niveaux</div><div class="v">${e.blindMinutes ? e.blindMinutes + ' min' : '—'}</div></div>
       <div class="cell"><div class="k">Fin des inscriptions</div><div class="v" id="lateReg">${esc(e.lateReg || '—')}${lateEst ? ` <small style="color:var(--muted);font-weight:500">≈ ${lateEst}</small>` : ''}</div></div>
       <div class="cell"><div class="k">Format</div><div class="v">${esc(e.kind || '—')}</div></div>
-      ${e.prizePool ? `<div class="cell"><div class="k">Prize pool</div><div class="v">${fmtMoney(e.prizePool)}</div></div>` : ''}
+      ${e.results?.available && e.results.entries ? `<div class="cell"><div class="k">Entrées</div><div class="v">${e.results.entries}</div></div>` : ''}
+      ${phase(e) === 'live' && e.results?.available && e.results.remaining ? `<div class="cell"><div class="k">Joueurs restants</div><div class="v">${e.results.remaining}</div></div>` : ''}
+      ${(e.results?.prizePool || e.prizePool) ? `<div class="cell"><div class="k">Prize pool</div><div class="v">${fmtMoney(e.results?.prizePool || e.prizePool)}</div></div>` : ''}
       ${e.earlyBird ? `<div class="cell"><div class="k">Early bird</div><div class="v">${esc(e.earlyBird)}</div></div>` : ''}
     </div>
     <div class="actions">
-      <a class="btn primary" href="${esc(e.url)}" target="_blank" rel="noopener">S'inscrire ↗</a>
-      <a class="btn btn-ico" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">${ICON_GCAL} Google Agenda</a>
-      <a class="btn btn-ico" href="#" data-ics="${esc(e.id)}" download="tournoi-circus.ics">${ICON_OUTLOOK} Outlook</a>
+      ${resultsLink(e, true)}
+      ${phase(e) !== 'done' ? `<a class="btn primary" href="${esc(e.url)}" target="_blank" rel="noopener">S'inscrire ↗</a>` : ''}
+      ${phase(e) === 'upcoming' ? `<a class="btn btn-ico" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">${ICON_GCAL} Google Agenda</a>
+      <a class="btn btn-ico" href="#" data-ics="${esc(e.id)}" download="tournoi-circus.ics">${ICON_OUTLOOK} Outlook</a>` : ''}
     </div>
     <div class="blinds" id="blinds"><h3>Structure des blinds</h3><div class="empty" style="padding:20px">Chargement…</div></div>`;
   $('#drawer').classList.add('on');

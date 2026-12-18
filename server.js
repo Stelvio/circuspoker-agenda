@@ -2,7 +2,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { scrapeVenue, fetchBlinds, mergePast, VENUES } = require('./scraper');
+const { scrapeVenue, fetchBlinds, mergePast, updateResults, VENUES } = require('./scraper');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC = path.join(__dirname, 'public');
@@ -25,8 +25,9 @@ function startUpdate(venue, full = false) {
   let previous = null;
   try { previous = JSON.parse(fs.readFileSync(dataFile(venue), 'utf8')); } catch {}
   scrapeVenue(venue, (p) => Object.assign(status[venue], p), { previous, full })
-    .then((r) => {
+    .then(async (r) => {
       const kept = mergePast(previous, r);
+      await updateResults(venue, r);
       fs.writeFileSync(dataFile(venue), JSON.stringify(r, null, 1));
       const mode = r.mode === 'full' ? 'synchro complète' : `${r.detailsFetched} fiche${r.detailsFetched > 1 ? 's' : ''} relue${r.detailsFetched > 1 ? 's' : ''}`;
       status[venue] = { running: false, phase: 'done', message: `${r.count} tournois mis à jour (${mode}, ${r.requests} requêtes)${kept ? ` · ${kept} passés conservés` : ''}`, finishedAt: Date.now() };

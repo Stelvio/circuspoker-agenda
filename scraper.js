@@ -191,6 +191,7 @@ async function scrapeVenue(venue = 'namur', onProgress = () => {}, { previous = 
     const old = prevById.get(e.id);
     const ok = !full && old && old.listSig === e.listSig && !old.detailError
       && old.start && new Date(old.start) > soon;
+    if (old?.results) e.results = old.results;
     if (ok) {
       for (const k of DETAIL_KEYS) if (old[k] != null && old[k] !== '') e[k] = old[k];
       reused++;
@@ -238,6 +239,46 @@ async function fetchBlinds(id) {
   return rows;
 }
 
+// ---------- résultats ----------
+// Page /fr/ranking/result/details/<lieu>?ticketId=<id> : entrées, prize pool, joueurs restants.
+// On ne garde que ce résumé (pas les noms des joueurs) ; la liste complète reste sur le site du Circus.
+const resultsUrl = (venue, id) => `${BASE}/fr/ranking/result/details/${VENUES[venue] ?? venue}?ticketId=${id}`;
+
+function parseResults(html) {
+  if (!html.includes('results-detail__toolbar')) return { available: false }; // « Aucun classement disponible »
+  const st = html.match(/results-detail__stat">\s*<strong>(\d+)<\/strong>\s*<span>\s*\/\s*(\d+)/);
+  const pp = html.match(/Prize pool\s*:\s*<\/strong>\s*<span class="price__integer">([^<]*)</);
+  const up = html.match(/results-detail__updated">[\s\S]*?<time datetime="([^"]+)"/);
+  return {
+    available: true,
+    remaining: st ? Number(st[1]) : null,
+    entries: st ? Number(st[2]) : null,
+    prizePool: pp ? money(pp[1]) : null,
+    lastUpdate: up ? up[1] : null,
+  };
+}
+
+// Relit les résultats des tournois commencés depuis moins de 7 jours, jusqu'à ce qu'ils soient
+// définitifs : lus plus de 36 h après le début (le lendemain, le tournoi est terminé).
+// Retourne le nombre de pages lues.
+async function updateResults(venue, r) {
+  const now = Date.now();
+  const todo = r.events.filter((e) => {
+    if (!e.start) return false;
+    const t = new Date(e.start).getTime();
+    return t < now && now - t < 7 * 864e5 && !e.results?.final;
+  });
+  await pool(todo, 4, async (e) => {
+    try {
+      const res = parseResults(await get(resultsUrl(venue, e.id)));
+      res.fetchedAt = new Date().toISOString();
+      res.final = now - new Date(e.start).getTime() > 36 * 3600e3;
+      e.results = res;
+    } catch { /* on réessaiera à la prochaine synchro */ }
+  });
+  return todo.length;
+}
+
 // Le Circus retire les tournois passés de son agenda : on reprend ceux de la synchro précédente
 // qui ont déjà commencé et ne sont plus en ligne. (Un tournoi futur qui disparaît est
 // considéré comme annulé et n'est pas gardé.) Retourne le nombre de tournois conservés.
@@ -253,7 +294,7 @@ function mergePast(previous, r) {
   return past.length;
 }
 
-module.exports = { scrapeVenue, fetchBlinds, mergePast, parseList, parseDetail, VENUES, requestCount: () => requests };
+module.exports = { scrapeVenue, fetchBlinds, mergePast, updateResults, parseResults, parseList, parseDetail, VENUES, requestCount: () => requests };
 
 if (require.main === module) {
   // node scraper.js namur [chemin/ancien.json] [--full]

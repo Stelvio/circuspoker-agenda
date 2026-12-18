@@ -1,9 +1,9 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-18T05:32:04.178Z",
+ "updatedAt": "2026-12-18T09:42:35.869Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 18,
+ "requests": 35,
  "detailsFetched": 6,
  "detailsReused": 89,
  "count": 114,
@@ -66,7 +66,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/d376c57e-6d03-8e37-99b8-3a2512138cd6",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/d376c57e-6d03-8e37-99b8-3a2512138cd6",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 10,
+    "prizePool": 500,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:37.136Z",
+    "final": true
+   }
   },
   {
    "id": "ec657de8-4987-9634-a087-3a2512138c88",
@@ -85,7 +94,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/ec657de8-4987-9634-a087-3a2512138c88",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/ec657de8-4987-9634-a087-3a2512138c88",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 15,
+    "prizePool": 1488,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:37.132Z",
+    "final": true
+   }
   },
   {
    "id": "b677b2dd-f546-4bb7-0cd2-3a251264d324",
@@ -105,7 +123,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/b677b2dd-f546-4bb7-0cd2-3a251264d324",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/b677b2dd-f546-4bb7-0cd2-3a251264d324",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 21,
+    "prizePool": 1050,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:37.190Z",
+    "final": true
+   }
   },
   {
    "id": "9c262065-356a-4694-a4aa-3a251264d278",
@@ -124,7 +151,16 @@
    "kind": "Freeze out",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/9c262065-356a-4694-a4aa-3a251264d278",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c262065-356a-4694-a4aa-3a251264d278",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 22,
+    "prizePool": 3498,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:37.167Z",
+    "final": true
+   }
   },
   {
    "id": "39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
@@ -144,7 +180,16 @@
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/39c40e6c-e0cd-35d0-d7d4-3a235fff0c9f",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 39,
+    "entries": 258,
+    "prizePool": 200000,
+    "lastUpdate": "2026-12-14T01:40:52",
+    "fetchedAt": "2026-12-18T09:42:38.521Z",
+    "final": true
+   }
   },
   {
    "id": "3be12b0e-e9df-92b9-4bb6-3a242eaef970",
@@ -163,7 +208,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/3be12b0e-e9df-92b9-4bb6-3a242eaef970",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/3be12b0e-e9df-92b9-4bb6-3a242eaef970",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 37,
+    "prizePool": 3265,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:38.335Z",
+    "final": true
+   }
   },
   {
    "id": "bb1087d2-1967-b21e-717c-3a242eaef912",
@@ -184,7 +238,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/bb1087d2-1967-b21e-717c-3a242eaef912",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/bb1087d2-1967-b21e-717c-3a242eaef912",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 83,
+    "prizePool": 4150,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:38.401Z",
+    "final": true
+   }
   },
   {
    "id": "51bf6e86-b082-39da-965a-3a2512138c30",
@@ -204,7 +267,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/51bf6e86-b082-39da-965a-3a2512138c30",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/51bf6e86-b082-39da-965a-3a2512138c30",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 28,
+    "prizePool": 770,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:38.696Z",
+    "final": true
+   }
   },
   {
    "id": "89877e0b-6518-a5a1-1c0d-3a23f1443f69",
@@ -224,7 +296,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/89877e0b-6518-a5a1-1c0d-3a23f1443f69",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/89877e0b-6518-a5a1-1c0d-3a23f1443f69",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 97,
+    "prizePool": 11408,
+    "lastUpdate": "2026-12-15T21:19:49",
+    "fetchedAt": "2026-12-18T09:42:39.586Z",
+    "final": true
+   }
   },
   {
    "id": "ff74a531-abe5-8871-ce4f-3a242eaefa89",
@@ -244,7 +325,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/ff74a531-abe5-8871-ce4f-3a242eaefa89",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/ff74a531-abe5-8871-ce4f-3a242eaefa89",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 34,
+    "prizePool": 2040,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:39.514Z",
+    "final": true
+   }
   },
   {
    "id": "a98901c7-e4a2-6225-8006-3a235fff0ced",
@@ -264,7 +354,16 @@
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a98901c7-e4a2-6225-8006-3a235fff0ced",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a98901c7-e4a2-6225-8006-3a235fff0ced",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 25,
+    "entries": 168,
+    "prizePool": 200000,
+    "lastUpdate": "2026-12-17T02:39:47",
+    "fetchedAt": "2026-12-18T09:42:40.157Z",
+    "final": true
+   }
   },
   {
    "id": "d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
@@ -284,7 +383,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/d01f5c79-f3d9-f1a8-6d07-3a223fd1a6d9",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 6,
+    "entries": 42,
+    "prizePool": 15000,
+    "lastUpdate": "2026-12-17T03:54:21",
+    "fetchedAt": "2026-12-18T09:42:40.155Z",
+    "final": true
+   }
   },
   {
    "id": "f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
@@ -304,7 +412,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f5a3a6e6-770e-214a-26d2-3a242eaefa3b",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 17,
+    "prizePool": 850,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-18T09:42:40.780Z",
+    "final": true
+   }
   },
   {
    "id": "810a5aa0-286c-3300-5184-3a223fd1a727",
@@ -323,7 +440,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/810a5aa0-286c-3300-5184-3a223fd1a727",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/810a5aa0-286c-3300-5184-3a223fd1a727",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 42,
+    "prizePool": 15000,
+    "lastUpdate": "2026-12-17T17:22:44",
+    "fetchedAt": "2026-12-18T09:42:40.783Z",
+    "final": false
+   }
   },
   {
    "id": "a6685539-7ad3-08f5-db04-3a235fff0d44",
@@ -343,7 +469,16 @@
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a6685539-7ad3-08f5-db04-3a235fff0d44",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a6685539-7ad3-08f5-db04-3a235fff0d44",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 40,
+    "entries": 269,
+    "prizePool": 200000,
+    "lastUpdate": "2026-12-18T03:27:09",
+    "fetchedAt": "2026-12-18T09:42:41.625Z",
+    "final": false
+   }
   },
   {
    "id": "a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
@@ -363,7 +498,16 @@
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a2a753cf-fa03-8f3b-4d7c-3a23f634a7ed",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 69,
+    "prizePool": 8450,
+    "lastUpdate": "2026-12-18T02:48:02",
+    "fetchedAt": "2026-12-18T09:42:41.402Z",
+    "final": false
+   }
   },
   {
    "id": "9c022268-807c-fef1-42ea-3a235fff0d92",
@@ -383,7 +527,16 @@
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/9c022268-807c-fef1-42ea-3a235fff0d92",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/9c022268-807c-fef1-42ea-3a235fff0d92",
-   "archived": true
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 8,
+    "entries": 56,
+    "prizePool": 200000,
+    "lastUpdate": "2026-12-18T03:09:42",
+    "fetchedAt": "2026-12-18T09:42:41.885Z",
+    "final": false
+   }
   },
   {
    "id": "4f28935b-5b17-26ed-69cc-3a235fff0de3",
