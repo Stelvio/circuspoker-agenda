@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-19T00:37:14.671Z",
+ "updatedAt": "2026-12-19T09:21:33.535Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 29,
@@ -447,8 +447,8 @@
     "entries": 42,
     "prizePool": 15000,
     "lastUpdate": "2026-12-17T17:22:44",
-    "fetchedAt": "2026-12-19T00:37:16.111Z",
-    "final": false
+    "fetchedAt": "2026-12-19T09:21:34.942Z",
+    "final": true
    }
   },
   {
@@ -472,12 +472,12 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 40,
+    "remaining": 39,
     "entries": 269,
     "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:27:09",
-    "fetchedAt": "2026-12-19T00:37:16.246Z",
-    "final": false
+    "fetchedAt": "2026-12-19T09:21:35.459Z",
+    "final": true
    }
   },
   {
@@ -505,8 +505,8 @@
     "entries": 69,
     "prizePool": 8450,
     "lastUpdate": "2026-12-18T02:48:02",
-    "fetchedAt": "2026-12-19T00:37:16.199Z",
-    "final": false
+    "fetchedAt": "2026-12-19T09:21:35.012Z",
+    "final": true
    }
   },
   {
@@ -534,7 +534,7 @@
     "entries": 56,
     "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:09:42",
-    "fetchedAt": "2026-12-19T00:37:16.187Z",
+    "fetchedAt": "2026-12-19T09:21:34.948Z",
     "final": false
    }
   },
@@ -558,11 +558,11 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4f28935b-5b17-26ed-69cc-3a235fff0de3",
    "results": {
     "available": true,
-    "remaining": 83,
+    "remaining": 81,
     "entries": 542,
     "prizePool": 306810,
-    "lastUpdate": "2026-12-18T22:14:23",
-    "fetchedAt": "2026-12-19T00:37:18.429Z",
+    "lastUpdate": "2026-12-19T02:16:01",
+    "fetchedAt": "2026-12-19T09:21:37.779Z",
     "final": false
    },
    "archived": true
@@ -592,7 +592,7 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T00:37:17.333Z",
+    "fetchedAt": "2026-12-19T09:21:36.191Z",
     "final": false
    }
   },
@@ -617,11 +617,11 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 71,
+    "remaining": 36,
     "entries": 238,
     "prizePool": 306810,
-    "lastUpdate": null,
-    "fetchedAt": "2026-12-19T00:37:17.721Z",
+    "lastUpdate": "2026-12-19T03:33:13",
+    "fetchedAt": "2026-12-19T09:21:36.552Z",
     "final": false
    }
   },
@@ -632,8 +632,8 @@
    "guaranteed": 200000,
    "buyIn": 250,
    "game": "Texas Hold'em No Limit",
-   "live": false,
-   "listSig": "#Christmas Festival | Main Event Day 2|#8B1417|sam. 19.12 | 14:00|200000|250|Texas Hold em No Limit|false",
+   "live": true,
+   "listSig": "#Christmas Festival | Main Event Day 2|#8B1417|sam. 19.12 | 14:00|200000|250|Texas Hold em No Limit|true",
    "start": "2026-12-19T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 306810,
