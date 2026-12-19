@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-19T15:04:34.917Z",
+ "updatedAt": "2026-12-19T19:09:08.767Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
  "requests": 3,
@@ -79,13 +79,23 @@
    "listSig": "Saturday Freezeout|#d8282e|sam. 19.12 | 17:00||80|Texas Hold em No Limit|false",
    "start": "2026-12-19T17:00",
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
+   "prizePool": 2538,
    "startingStack": 110000,
    "earlyBird": "5000 Chips",
    "blindMinutes": 25,
    "lateReg": "9 Levels",
    "kind": "Freeze out",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/eece8307-aea3-8514-989c-3a24fd5df9bf",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/eece8307-aea3-8514-989c-3a24fd5df9bf"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/eece8307-aea3-8514-989c-3a24fd5df9bf",
+   "results": {
+    "available": true,
+    "remaining": 35,
+    "entries": 39,
+    "prizePool": 2538,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-19T19:09:10.246Z",
+    "final": false
+   }
   },
   {
    "id": "1caeebaf-4079-25a8-f4e6-3a24fda88392",
