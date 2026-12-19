@@ -1,9 +1,9 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-19T09:21:33.535Z",
+ "updatedAt": "2026-12-19T15:04:26.803Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 29,
+ "requests": 26,
  "detailsFetched": 8,
  "detailsReused": 85,
  "count": 115,
@@ -534,8 +534,8 @@
     "entries": 56,
     "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:09:42",
-    "fetchedAt": "2026-12-19T09:21:34.948Z",
-    "final": false
+    "fetchedAt": "2026-12-19T15:04:28.458Z",
+    "final": true
    }
   },
   {
@@ -562,7 +562,7 @@
     "entries": 542,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T02:16:01",
-    "fetchedAt": "2026-12-19T09:21:37.779Z",
+    "fetchedAt": "2026-12-19T15:04:31.064Z",
     "final": false
    },
    "archived": true
@@ -592,7 +592,7 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T09:21:36.191Z",
+    "fetchedAt": "2026-12-19T15:04:28.617Z",
     "final": false
    }
   },
@@ -621,7 +621,7 @@
     "entries": 238,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T03:33:13",
-    "fetchedAt": "2026-12-19T09:21:36.552Z",
+    "fetchedAt": "2026-12-19T15:04:29.850Z",
     "final": false
    }
   },
@@ -641,7 +641,16 @@
    "blindMinutes": 40,
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/664c727f-cc1d-df05-a2cf-3a235fff0e90",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/664c727f-cc1d-df05-a2cf-3a235fff0e90"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/664c727f-cc1d-df05-a2cf-3a235fff0e90",
+   "results": {
+    "available": true,
+    "remaining": 127,
+    "entries": 1531,
+    "prizePool": 306810,
+    "lastUpdate": "2026-12-19T13:40:42",
+    "fetchedAt": "2026-12-19T15:04:31.881Z",
+    "final": false
+   }
   },
   {
    "id": "007cc086-b09f-b3f0-7e47-3a242eaefad7",
@@ -654,13 +663,22 @@
    "listSig": "Qualifier to €550 High Roller - Seat @ 50K Chips|#d8282e|sam. 19.12 | 15:00|1650|125|Texas Hold em No Limit|false",
    "start": "2026-12-19T15:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 1650,
+   "prizePool": 14208,
    "startingStack": 10000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/007cc086-b09f-b3f0-7e47-3a242eaefad7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/007cc086-b09f-b3f0-7e47-3a242eaefad7"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/007cc086-b09f-b3f0-7e47-3a242eaefad7",
+   "results": {
+    "available": true,
+    "remaining": 98,
+    "entries": 128,
+    "prizePool": 14208,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-19T15:04:31.232Z",
+    "final": false
+   }
   },
   {
    "id": "52729496-b709-de9c-02cb-3a235fff0b02",
@@ -693,6 +711,7 @@
    "listSig": "#Christmas | Midnight Express|#d8282e|sam. 19.12 | 23:00||100|Texas Hold em No Limit|false",
    "start": "2026-12-19T23:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 171,
    "startingStack": 30000,
    "blindMinutes": 8,
    "lateReg": "12 Levels",
