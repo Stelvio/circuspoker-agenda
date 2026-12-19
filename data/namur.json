@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-18T19:49:04.194Z",
+ "updatedAt": "2026-12-19T00:37:14.671Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 30,
- "detailsFetched": 10,
- "detailsReused": 86,
+ "requests": 29,
+ "detailsFetched": 8,
+ "detailsReused": 85,
  "count": 115,
- "expected": 96,
+ "expected": 93,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -447,7 +447,7 @@
     "entries": 42,
     "prizePool": 15000,
     "lastUpdate": "2026-12-17T17:22:44",
-    "fetchedAt": "2026-12-18T19:49:05.490Z",
+    "fetchedAt": "2026-12-19T00:37:16.111Z",
     "final": false
    }
   },
@@ -474,9 +474,9 @@
     "available": true,
     "remaining": 40,
     "entries": 269,
-    "prizePool": 263120,
+    "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:27:09",
-    "fetchedAt": "2026-12-18T19:49:05.887Z",
+    "fetchedAt": "2026-12-19T00:37:16.246Z",
     "final": false
    }
   },
@@ -505,7 +505,7 @@
     "entries": 69,
     "prizePool": 8450,
     "lastUpdate": "2026-12-18T02:48:02",
-    "fetchedAt": "2026-12-18T19:49:05.540Z",
+    "fetchedAt": "2026-12-19T00:37:16.199Z",
     "final": false
    }
   },
@@ -532,9 +532,9 @@
     "available": true,
     "remaining": 8,
     "entries": 56,
-    "prizePool": 263120,
+    "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:09:42",
-    "fetchedAt": "2026-12-18T19:49:05.478Z",
+    "fetchedAt": "2026-12-19T00:37:16.187Z",
     "final": false
    }
   },
@@ -558,13 +558,14 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4f28935b-5b17-26ed-69cc-3a235fff0de3",
    "results": {
     "available": true,
-    "remaining": 278,
-    "entries": 525,
-    "prizePool": 263120,
-    "lastUpdate": "2026-12-18T19:48:14",
-    "fetchedAt": "2026-12-18T19:49:07.914Z",
+    "remaining": 83,
+    "entries": 542,
+    "prizePool": 306810,
+    "lastUpdate": "2026-12-18T22:14:23",
+    "fetchedAt": "2026-12-19T00:37:18.429Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "a3e772f7-33b6-00d4-7944-3a23f634a89a",
@@ -583,7 +584,17 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a3e772f7-33b6-00d4-7944-3a23f634a89a",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a3e772f7-33b6-00d4-7944-3a23f634a89a"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a3e772f7-33b6-00d4-7944-3a23f634a89a",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 22,
+    "prizePool": 2420,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-19T00:37:17.333Z",
+    "final": false
+   }
   },
   {
    "id": "24431687-7dc8-446c-f123-3a235fff0e41",
@@ -602,7 +613,17 @@
    "lateReg": "10 Levels",
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/24431687-7dc8-446c-f123-3a235fff0e41",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/24431687-7dc8-446c-f123-3a235fff0e41"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/24431687-7dc8-446c-f123-3a235fff0e41",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 71,
+    "entries": 238,
+    "prizePool": 306810,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-19T00:37:17.721Z",
+    "final": false
+   }
   },
   {
    "id": "664c727f-cc1d-df05-a2cf-3a235fff0e90",
@@ -615,7 +636,7 @@
    "listSig": "#Christmas Festival | Main Event Day 2|#8B1417|sam. 19.12 | 14:00|200000|250|Texas Hold em No Limit|false",
    "start": "2026-12-19T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 263120,
+   "prizePool": 306810,
    "startingStack": 50000,
    "blindMinutes": 40,
    "kind": "Stack choice",
@@ -710,7 +731,7 @@
    "listSig": "#Christmas Festival | Main Event Final|#8B1417|dim. 20.12 | 14:00|200000|250|Texas Hold em No Limit|false",
    "start": "2026-12-20T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 263120,
+   "prizePool": 306810,
    "startingStack": 50000,
    "blindMinutes": 40,
    "kind": "Stack choice",
@@ -2353,6 +2374,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 96,
- "archived": 19
+ "online": 93,
+ "archived": 22
 }
