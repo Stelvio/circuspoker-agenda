@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-19T19:08:58.649Z",
+ "updatedAt": "2026-12-19T23:54:48.516Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 44,
- "detailsFetched": 17,
- "detailsReused": 84,
+ "requests": 24,
+ "detailsFetched": 5,
+ "detailsReused": 92,
  "count": 123,
- "expected": 101,
+ "expected": 97,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -562,7 +562,7 @@
     "entries": 542,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T02:16:01",
-    "fetchedAt": "2026-12-19T19:09:01.054Z",
+    "fetchedAt": "2026-12-19T23:54:51.153Z",
     "final": false
    },
    "archived": true
@@ -592,7 +592,7 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T19:08:59.645Z",
+    "fetchedAt": "2026-12-19T23:54:49.773Z",
     "final": false
    }
   },
@@ -621,7 +621,7 @@
     "entries": 238,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T03:33:13",
-    "fetchedAt": "2026-12-19T19:09:00.573Z",
+    "fetchedAt": "2026-12-19T23:54:50.463Z",
     "final": false
    }
   },
@@ -637,11 +637,11 @@
    "start": "2026-12-19T14:00",
    "results": {
     "available": true,
-    "remaining": 48,
+    "remaining": 16,
     "entries": 1531,
     "prizePool": 306810,
-    "lastUpdate": "2026-12-19T18:49:10",
-    "fetchedAt": "2026-12-19T19:09:01.335Z",
+    "lastUpdate": "2026-12-19T23:46:30",
+    "fetchedAt": "2026-12-19T23:54:50.485Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -650,7 +650,8 @@
    "blindMinutes": 40,
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/664c727f-cc1d-df05-a2cf-3a235fff0e90",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/664c727f-cc1d-df05-a2cf-3a235fff0e90"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/664c727f-cc1d-df05-a2cf-3a235fff0e90",
+   "archived": true
   },
   {
    "id": "007cc086-b09f-b3f0-7e47-3a242eaefad7",
@@ -668,7 +669,7 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T19:09:03.693Z",
+    "fetchedAt": "2026-12-19T23:54:51.456Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -678,7 +679,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/007cc086-b09f-b3f0-7e47-3a242eaefad7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/007cc086-b09f-b3f0-7e47-3a242eaefad7"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/007cc086-b09f-b3f0-7e47-3a242eaefad7",
+   "archived": true
   },
   {
    "id": "52729496-b709-de9c-02cb-3a235fff0b02",
@@ -701,13 +703,14 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/52729496-b709-de9c-02cb-3a235fff0b02",
    "results": {
     "available": true,
-    "remaining": 128,
-    "entries": 136,
+    "remaining": 83,
+    "entries": 179,
     "prizePool": 50000,
-    "lastUpdate": null,
-    "fetchedAt": "2026-12-19T19:09:04.759Z",
+    "lastUpdate": "2026-12-20T00:53:28",
+    "fetchedAt": "2026-12-19T23:54:51.920Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "81e423bc-e6e0-d654-bfc4-3a23f634a79f",
@@ -726,7 +729,17 @@
    "lateReg": "12 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/81e423bc-e6e0-d654-bfc4-3a23f634a79f",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/81e423bc-e6e0-d654-bfc4-3a23f634a79f"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/81e423bc-e6e0-d654-bfc4-3a23f634a79f",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 48,
+    "entries": 61,
+    "prizePool": 5215,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-19T23:54:51.835Z",
+    "final": false
+   }
   },
   {
    "id": "3f23b7ba-93b3-d8f7-7c12-3a235fff0bfd",
@@ -2549,6 +2562,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 101,
- "archived": 22
+ "online": 97,
+ "archived": 26
 }
