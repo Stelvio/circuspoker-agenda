@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-19T23:54:48.516Z",
+ "updatedAt": "2026-12-20T05:12:53.915Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 24,
@@ -562,8 +562,8 @@
     "entries": 542,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T02:16:01",
-    "fetchedAt": "2026-12-19T23:54:51.153Z",
-    "final": false
+    "fetchedAt": "2026-12-20T05:12:56.896Z",
+    "final": true
    },
    "archived": true
   },
@@ -592,7 +592,7 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T23:54:49.773Z",
+    "fetchedAt": "2026-12-20T05:12:55.366Z",
     "final": false
    }
   },
@@ -621,7 +621,7 @@
     "entries": 238,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T03:33:13",
-    "fetchedAt": "2026-12-19T23:54:50.463Z",
+    "fetchedAt": "2026-12-20T05:12:55.850Z",
     "final": false
    }
   },
@@ -640,8 +640,8 @@
     "remaining": 16,
     "entries": 1531,
     "prizePool": 306810,
-    "lastUpdate": "2026-12-19T23:46:30",
-    "fetchedAt": "2026-12-19T23:54:50.485Z",
+    "lastUpdate": "2026-12-20T01:09:52",
+    "fetchedAt": "2026-12-20T05:12:55.796Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -669,7 +669,7 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T23:54:51.456Z",
+    "fetchedAt": "2026-12-20T05:12:57.145Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -704,10 +704,10 @@
    "results": {
     "available": true,
     "remaining": 83,
-    "entries": 179,
+    "entries": 183,
     "prizePool": 50000,
-    "lastUpdate": "2026-12-20T00:53:28",
-    "fetchedAt": "2026-12-19T23:54:51.920Z",
+    "lastUpdate": "2026-12-20T01:04:08",
+    "fetchedAt": "2026-12-20T05:12:57.583Z",
     "final": false
    },
    "archived": true
@@ -733,11 +733,11 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 48,
-    "entries": 61,
-    "prizePool": 5215,
+    "remaining": 0,
+    "entries": 90,
+    "prizePool": 7515,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T23:54:51.835Z",
+    "fetchedAt": "2026-12-20T05:12:57.422Z",
     "final": false
    }
   },
@@ -768,13 +768,13 @@
    "guaranteed": 200000,
    "buyIn": 250,
    "game": "Texas Hold'em No Limit",
-   "live": false,
-   "listSig": "#Christmas Festival | Main Event Final|#8B1417|dim. 20.12 | 14:00|200000|250|Texas Hold em No Limit|false",
+   "live": true,
+   "listSig": "#Christmas Festival | Main Event Final|#8B1417|dim. 20.12 | 14:00|200000|250|Texas Hold em No Limit|true",
    "start": "2026-12-20T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 306810,
    "startingStack": 50000,
-   "blindMinutes": 40,
+   "blindMinutes": 14,
    "kind": "Stack choice",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/11d2d4be-8290-3413-0468-3a235fff0ede",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/11d2d4be-8290-3413-0468-3a235fff0ede"

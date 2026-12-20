@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-19T23:54:53.689Z",
+ "updatedAt": "2026-12-20T05:12:59.447Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
  "requests": 2,
@@ -89,11 +89,11 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/eece8307-aea3-8514-989c-3a24fd5df9bf",
    "results": {
     "available": true,
-    "remaining": 12,
+    "remaining": 0,
     "entries": 40,
     "prizePool": 2604,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-19T23:54:54.879Z",
+    "fetchedAt": "2026-12-20T05:13:00.766Z",
     "final": false
    },
    "archived": true
