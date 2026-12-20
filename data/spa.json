@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-20T05:12:59.447Z",
+ "updatedAt": "2026-12-20T12:30:22.343Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
  "requests": 2,
@@ -93,7 +93,7 @@
     "entries": 40,
     "prizePool": 2604,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T05:13:00.766Z",
+    "fetchedAt": "2026-12-20T12:30:23.713Z",
     "final": false
    },
    "archived": true

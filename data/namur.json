@@ -1,9 +1,9 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-20T05:12:53.915Z",
+ "updatedAt": "2026-12-20T12:30:16.417Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 24,
+ "requests": 23,
  "detailsFetched": 5,
  "detailsReused": 92,
  "count": 123,
@@ -592,8 +592,8 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T05:12:55.366Z",
-    "final": false
+    "fetchedAt": "2026-12-20T12:30:18.137Z",
+    "final": true
    }
   },
   {
@@ -621,8 +621,8 @@
     "entries": 238,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T03:33:13",
-    "fetchedAt": "2026-12-20T05:12:55.850Z",
-    "final": false
+    "fetchedAt": "2026-12-20T12:30:19.040Z",
+    "final": true
    }
   },
   {
@@ -641,7 +641,7 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T01:09:52",
-    "fetchedAt": "2026-12-20T05:12:55.796Z",
+    "fetchedAt": "2026-12-20T12:30:19.223Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -669,7 +669,7 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T05:12:57.145Z",
+    "fetchedAt": "2026-12-20T12:30:18.928Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -707,7 +707,7 @@
     "entries": 183,
     "prizePool": 50000,
     "lastUpdate": "2026-12-20T01:04:08",
-    "fetchedAt": "2026-12-20T05:12:57.583Z",
+    "fetchedAt": "2026-12-20T12:30:20.588Z",
     "final": false
    },
    "archived": true
@@ -737,7 +737,7 @@
     "entries": 90,
     "prizePool": 7515,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T05:12:57.422Z",
+    "fetchedAt": "2026-12-20T12:30:20.671Z",
     "final": false
    }
   },
