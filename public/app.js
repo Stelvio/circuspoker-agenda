@@ -504,6 +504,12 @@ $('#views').onclick = (ev) => {
   state.view = b.dataset.view; state.festivals.clear(); $$('#festivals input').forEach((i) => { i.checked = false; }); clearSearch();
 };
 $('#q').oninput = (ev) => { state.q = ev.target.value; render(); };
+// recherche d'un joueur : ouvre la recherche de The Hendon Mob (rien n'est enregistré chez nous)
+$('#hmForm').onsubmit = (ev) => {
+  ev.preventDefault();
+  const name = $('#hm').value.trim();
+  if (name) window.open(`https://www.thehendonmob.com/search/?q=${encodeURIComponent(name)}`, '_blank', 'noopener');
+};
 $('#q').onkeydown = (ev) => { if (ev.key === 'Escape') clearSearch(); };
 function clearSearch() { state.q = ''; $('#q').value = ''; render(); }
 $('#festivals').onchange = (ev) => {

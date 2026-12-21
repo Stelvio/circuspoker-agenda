@@ -71,6 +71,9 @@ a.btn.primary { color: #fff; }
 .views { display: flex; gap: 2px; background: var(--panel); padding: 4px; border-radius: 999px; border: 1px solid var(--line); }
 #q, select { background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 9px 12px; font: inherit; font-size: 14px; }
 #q { width: 240px; }
+.hm { display: flex; gap: 6px; }
+#hm { width: 220px; background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 10px; padding: 9px 12px; font: inherit; font-size: 14px; }
+#hm:focus { outline: none; border-color: var(--gold); }
 #q:focus, select:focus { outline: none; border-color: var(--gold); }
 
 .fchecks { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -205,6 +208,8 @@ tr.lr td { background: rgba(224,80,90,.08); }
   .views { width: 100%; justify-content: space-between; }
   .views button { flex: 1; }
   #q { width: 100%; }
+  .hm { width: 100%; }
+  #hm { flex: 1; width: auto; }
   .ev { grid-template-columns: 54px 4px 1fr; }
   .ev .money, .ev .cal-btns { grid-column: 3; text-align: left; justify-self: start; }
   .ev .cal-btns { flex-direction: row; }
