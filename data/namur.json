@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-20T19:22:47.571Z",
+ "updatedAt": "2026-12-21T00:27:41.111Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 45,
- "detailsFetched": 17,
- "detailsReused": 90,
+ "requests": 47,
+ "detailsFetched": 16,
+ "detailsReused": 87,
  "count": 133,
- "expected": 107,
+ "expected": 103,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -641,7 +641,7 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T01:09:52",
-    "fetchedAt": "2026-12-20T19:22:49.179Z",
+    "fetchedAt": "2026-12-21T00:27:42.661Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -669,7 +669,7 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T19:22:49.226Z",
+    "fetchedAt": "2026-12-21T00:27:42.880Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -707,7 +707,7 @@
     "entries": 215,
     "prizePool": 53492,
     "lastUpdate": "2026-12-20T01:04:08",
-    "fetchedAt": "2026-12-20T19:22:49.247Z",
+    "fetchedAt": "2026-12-21T00:27:42.870Z",
     "final": false
    },
    "archived": true
@@ -737,7 +737,7 @@
     "entries": 90,
     "prizePool": 7515,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T19:22:49.154Z",
+    "fetchedAt": "2026-12-21T00:27:42.715Z",
     "final": false
    }
   },
@@ -762,13 +762,14 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/3f23b7ba-93b3-d8f7-7c12-3a235fff0bfd",
    "results": {
     "available": true,
-    "remaining": 24,
+    "remaining": 8,
     "entries": 215,
     "prizePool": 53492,
-    "lastUpdate": "2026-12-20T18:31:02",
-    "fetchedAt": "2026-12-20T19:22:50.746Z",
+    "lastUpdate": "2026-12-20T23:16:29",
+    "fetchedAt": "2026-12-21T00:27:44.410Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "11d2d4be-8290-3413-0468-3a235fff0ede",
@@ -789,13 +790,14 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/11d2d4be-8290-3413-0468-3a235fff0ede",
    "results": {
     "available": true,
-    "remaining": 3,
+    "remaining": 0,
     "entries": 1531,
     "prizePool": 306810,
-    "lastUpdate": "2026-12-20T18:38:08",
-    "fetchedAt": "2026-12-20T19:22:50.503Z",
+    "lastUpdate": "2026-12-20T20:41:17",
+    "fetchedAt": "2026-12-21T00:27:44.272Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "f0ec48c7-f4a1-9a4a-a02a-3a23f634a84c",
@@ -817,13 +819,14 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f0ec48c7-f4a1-9a4a-a02a-3a23f634a84c",
    "results": {
     "available": true,
-    "remaining": 59,
+    "remaining": 9,
     "entries": 216,
     "prizePool": 25400,
-    "lastUpdate": null,
-    "fetchedAt": "2026-12-20T19:22:51.121Z",
+    "lastUpdate": "2026-12-21T00:57:43",
+    "fetchedAt": "2026-12-21T00:27:44.871Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "f7cd8dba-7a1e-52e7-39d3-3a23f634a751",
@@ -842,7 +845,17 @@
    "lateReg": "10 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/f7cd8dba-7a1e-52e7-39d3-3a23f634a751",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f7cd8dba-7a1e-52e7-39d3-3a23f634a751"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f7cd8dba-7a1e-52e7-39d3-3a23f634a751",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 27,
+    "prizePool": 2255,
+    "lastUpdate": null,
+    "fetchedAt": "2026-12-21T00:27:44.335Z",
+    "final": false
+   }
   },
   {
    "id": "844e007c-548f-c4f9-0609-3a23f1443fb7",
@@ -1428,12 +1441,12 @@
   {
    "id": "93b92879-e260-dafa-cff9-3a24ddf60db8",
    "name": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips",
-   "color": "#d8282e",
+   "color": "#E75B82",
    "guaranteed": 300,
    "buyIn": 60,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips|#d8282e|mar. 12.01 | 21:00|300|60|Texas Hold em No Limit|false",
+   "listSig": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips|#E75B82|mar. 12.01 | 21:00|300|60|Texas Hold em No Limit|false",
    "start": "2027-01-12T21:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 300,
@@ -1447,12 +1460,12 @@
   {
    "id": "112d0e47-5d20-217d-bb25-3a24ddf60d5a",
    "name": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips",
-   "color": "#d8282e",
+   "color": "#E75B82",
    "guaranteed": 600,
    "buyIn": 60,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips|#d8282e|mer. 13.01 | 15:30|600|60|Texas Hold em No Limit|false",
+   "listSig": "Qualifier to €300 Mystery Bounty - Seat @ 60K Chips|#E75B82|mer. 13.01 | 15:30|600|60|Texas Hold em No Limit|false",
    "start": "2027-01-13T15:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 600,
@@ -1601,12 +1614,12 @@
   {
    "id": "df531f33-68be-dd37-9aeb-3a24ddf60e06",
    "name": "Qualifier to €550 High Roller - Seat @ 50K Chips",
-   "color": "#d8282e",
+   "color": "#E75B82",
    "guaranteed": 550,
    "buyIn": 125,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Qualifier to €550 High Roller - Seat @ 50K Chips|#d8282e|ven. 15.01 | 20:00|550|125|Texas Hold em No Limit|false",
+   "listSig": "Qualifier to €550 High Roller - Seat @ 50K Chips|#E75B82|ven. 15.01 | 20:00|550|125|Texas Hold em No Limit|false",
    "start": "2027-01-15T20:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 550,
@@ -1657,12 +1670,12 @@
   {
    "id": "e16e4dc5-f497-27b2-0bcf-3a24ddf60e63",
    "name": "Qualifier to €550 High Roller - Seat @ 50K Chips",
-   "color": "#d8282e",
+   "color": "#E75B82",
    "guaranteed": 2750,
    "buyIn": 125,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Qualifier to €550 High Roller - Seat @ 50K Chips|#d8282e|sam. 16.01 | 15:00|2750|125|Texas Hold em No Limit|false",
+   "listSig": "Qualifier to €550 High Roller - Seat @ 50K Chips|#E75B82|sam. 16.01 | 15:00|2750|125|Texas Hold em No Limit|false",
    "start": "2027-01-16T15:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 2750,
@@ -1676,12 +1689,12 @@
   {
    "id": "20b06382-5928-8fcb-ee16-3a24d3400fb2",
    "name": "#The Opener | High Roller Day 1",
-   "color": "#d8282e",
+   "color": "#0B0202",
    "guaranteed": 50000,
    "buyIn": 550,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#The Opener | High Roller Day 1|#d8282e|sam. 16.01 | 18:00|50000|550|Texas Hold em No Limit|false",
+   "listSig": "#The Opener | High Roller Day 1|#0B0202|sam. 16.01 | 18:00|50000|550|Texas Hold em No Limit|false",
    "start": "2027-01-16T18:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 50000,
@@ -1712,12 +1725,12 @@
   {
    "id": "dd715f41-ed75-7811-d033-3a24d3401000",
    "name": "#The Opener | High Roller Final",
-   "color": "#d8282e",
+   "color": "#0B0202",
    "guaranteed": 50000,
    "buyIn": 550,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#The Opener | High Roller Final|#d8282e|dim. 17.01 | 14:00|50000|550|Texas Hold em No Limit|false",
+   "listSig": "#The Opener | High Roller Final|#0B0202|dim. 17.01 | 14:00|50000|550|Texas Hold em No Limit|false",
    "start": "2027-01-17T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 50000,
@@ -1880,13 +1893,13 @@
   },
   {
    "id": "11adc99e-a2eb-0456-1fb1-3a25a70020aa",
-   "name": "Winter Bankroll Booster [1,00€ Tournament Credit] - Self Deal",
+   "name": "Winter Bankroll Booster [1,000€ Tournament Credit] - Self Deal",
    "color": "#E75B82",
    "guaranteed": 1000,
    "buyIn": 150,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "Winter Bankroll Booster [1,00€ Tournament Credit] - Self Deal|#E75B82|ven. 22.01 | 19:15|1000|150|Texas Hold em No Limit|false",
+   "listSig": "Winter Bankroll Booster [1,000€ Tournament Credit] - Self Deal|#E75B82|ven. 22.01 | 19:15|1000|150|Texas Hold em No Limit|false",
    "start": "2027-01-22T19:15",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 1000,
@@ -1975,12 +1988,12 @@
   {
    "id": "14ffbec8-fdd8-d139-f678-3a253ab7f77b",
    "name": "#Winter - Warm-Up Track Day 1/A",
-   "color": "#d8282e",
+   "color": "#C0C0C0",
    "guaranteed": 25000,
    "buyIn": 200,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - Warm-Up Track Day 1/A|#d8282e|jeu. 28.01 | 17:00|25000|200|Texas Hold em No Limit|false",
+   "listSig": "#Winter - Warm-Up Track Day 1/A|#C0C0C0|jeu. 28.01 | 17:00|25000|200|Texas Hold em No Limit|false",
    "start": "2027-01-28T17:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2032,12 +2045,12 @@
   {
    "id": "defac502-5e73-da14-9b8c-3a253ab7f837",
    "name": "#Winter - Warm-Up Track Day 1/B",
-   "color": "#d8282e",
+   "color": "#C0C0C0",
    "guaranteed": 25000,
    "buyIn": 200,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - Warm-Up Track Day 1/B|#d8282e|ven. 29.01 | 16:00|25000|200|Texas Hold em No Limit|false",
+   "listSig": "#Winter - Warm-Up Track Day 1/B|#C0C0C0|ven. 29.01 | 16:00|25000|200|Texas Hold em No Limit|false",
    "start": "2027-01-29T16:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2069,12 +2082,12 @@
   {
    "id": "bb0651fd-e856-26d3-9536-3a253ab7f8c3",
    "name": "#Winter - Warm-Up Track Day 1/C",
-   "color": "#d8282e",
+   "color": "#C0C0C0",
    "guaranteed": 25000,
    "buyIn": 200,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - Warm-Up Track Day 1/C|#d8282e|ven. 29.01 | 21:30|25000|200|Texas Hold em No Limit|false",
+   "listSig": "#Winter - Warm-Up Track Day 1/C|#C0C0C0|ven. 29.01 | 21:30|25000|200|Texas Hold em No Limit|false",
    "start": "2027-01-29T21:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2088,12 +2101,12 @@
   {
    "id": "5efe3412-ab8a-37cb-6906-3a253ab7f911",
    "name": "#Winter - Warm-Up Track Final",
-   "color": "#d8282e",
+   "color": "#C0C0C0",
    "guaranteed": 25000,
    "buyIn": 200,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - Warm-Up Track Final|#d8282e|sam. 30.01 | 14:00|25000|200|Texas Hold em No Limit|false",
+   "listSig": "#Winter - Warm-Up Track Final|#C0C0C0|sam. 30.01 | 14:00|25000|200|Texas Hold em No Limit|false",
    "start": "2027-01-30T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2426,12 +2439,12 @@
   {
    "id": "0dcb8ae4-ff53-fce6-c80f-3a255319d214",
    "name": "#Winter - The Avalanche - Mystery Bounty Day 1",
-   "color": "#d8282e",
+   "color": "#E66651",
    "guaranteed": 25000,
    "buyIn": 550,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - The Avalanche - Mystery Bounty Day 1|#d8282e|mer. 3.02 | 19:00|25000|550|Texas Hold em No Limit|false",
+   "listSig": "#Winter - The Avalanche - Mystery Bounty Day 1|#E66651|mer. 3.02 | 19:00|25000|550|Texas Hold em No Limit|false",
    "start": "2027-02-03T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2464,12 +2477,12 @@
   {
    "id": "a91a5ea6-8285-208b-5f62-3a255319d272",
    "name": "#Winter - The Avalanche - Mystery Bounty Final",
-   "color": "#d8282e",
+   "color": "#E66651",
    "guaranteed": 25000,
    "buyIn": 550,
    "game": "Texas Hold'em No Limit",
    "live": false,
-   "listSig": "#Winter - The Avalanche - Mystery Bounty Final|#d8282e|jeu. 4.02 | 14:00|25000|550|Texas Hold em No Limit|false",
+   "listSig": "#Winter - The Avalanche - Mystery Bounty Final|#E66651|jeu. 4.02 | 14:00|25000|550|Texas Hold em No Limit|false",
    "start": "2027-02-04T14:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 25000,
@@ -2780,6 +2793,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 107,
- "archived": 26
+ "online": 103,
+ "archived": 30
 }
