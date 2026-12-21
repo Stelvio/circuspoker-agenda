@@ -9,7 +9,8 @@ const dayKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDa
 
 const state = {
   venue: localStorage.getItem('venue') || 'namur',
-  view: 'week', // vue par défaut
+  view: matchMedia('(max-width: 700px)').matches ? 'list' : 'week', // mobile : liste ; PC : semaine
+  showPast: false, // vue Agenda : tournois passés masqués par défaut
   q: '',
   festivals: new Set(), // festivals cochés
   data: null,
@@ -55,22 +56,33 @@ function renderCasino() {
   const c = CASINOS[state.venue];
   if (!c) { $('#casino').innerHTML = ''; return; }
   const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.name + ', ' + c.address)}`;
+  const city = c.address.split(',').slice(-2, -1)[0].replace(/^\s*\d+\s*/, '').trim();
+  const open = localStorage.getItem('casinoOpen') === '1';
   $('#casino').innerHTML = `
-    <div class="casino-photo" style="background-image:url('${c.photo}')"></div>
-    <div class="casino-body">
-      <h2>${esc(c.name)}</h2>
-      <p class="casino-tag">${esc(c.tagline)}</p>
-      <ul class="casino-info">
-        ${c.hours ? `<li><span>🕒</span>${esc(c.hours)}</li>` : ''}
-        <li><span>📍</span>${esc(c.address)}</li>
-        <li><span>📞</span><a href="tel:${c.phone.replace(/[^+\d]/g, '')}">${esc(c.phone)}</a></li>
-        <li><span>♠</span>${esc(c.poker)}</li>
-      </ul>
-      <div class="casino-actions">
-        <a class="btn" href="${esc(maps)}" target="_blank" rel="noopener">Itinéraire ↗</a>
-        <a class="btn" href="${esc(c.site)}" target="_blank" rel="noopener">Site officiel ↗</a>
+    <div class="casino-line">
+      <button class="casino-toggle" id="casinoToggle" aria-expanded="${open}" title="Afficher / masquer les infos du casino"><b>${esc(c.name)}</b><span class="chev">▾</span></button>
+      ${c.hours ? `<span class="ci">🕒 ${esc(c.hours)}</span>` : ''}
+      <a class="ci" href="${esc(maps)}" target="_blank" rel="noopener" title="Itinéraire">📍 ${esc(city)}</a>
+      <a class="ci" href="tel:${c.phone.replace(/[^+\d]/g, '')}">📞 ${esc(c.phone)}</a>
+      <a class="ci" href="${esc(c.site)}" target="_blank" rel="noopener">Site ↗</a>
+    </div>
+    <div class="casino-more"${open ? '' : ' hidden'}>
+      <div class="casino-photo" style="background-image:url('${c.photo}')"></div>
+      <div class="casino-body">
+        <p class="casino-tag">${esc(c.tagline)}</p>
+        <ul class="casino-info">
+          <li><span>📍</span>${esc(c.address)}</li>
+          <li><span>♠</span>${esc(c.poker)}</li>
+        </ul>
+        <div class="casino-actions"><a class="btn" href="${esc(maps)}" target="_blank" rel="noopener">Itinéraire ↗</a></div>
       </div>
     </div>`;
+  $('#casinoToggle').onclick = () => {
+    const more = $('#casino .casino-more');
+    more.hidden = !more.hidden;
+    $('#casinoToggle').setAttribute('aria-expanded', String(!more.hidden));
+    localStorage.setItem('casinoOpen', more.hidden ? '0' : '1');
+  };
 }
 
 // ---------- données ----------
@@ -112,11 +124,19 @@ async function load() {
   if (!STATIC && !(r && r.ok && (r.headers.get('content-type') || '').includes('json'))) enterStaticMode();
   if (STATIC) r = await fetch(fresh(`data/${state.venue}.json`));
   state.data = r.ok ? await r.json() : { events: [] };
-  state.events = (state.data.events || []).map(enrich).filter((e) => e.date);
+  // les « Cash Game // 19:00 - 4:00 » ne sont pas des tournois : on ne les affiche pas
+  state.events = (state.data.events || []).filter((e) => !/^\s*cash\s*game/i.test(e.name)).map(enrich).filter((e) => e.date);
   // un préfixe « #X - » n'est un festival que s'il revient souvent (sinon c'est juste le nom du tournoi)
-  const freq = {};
-  for (const e of state.events) if (e.festival) freq[e.festival] = (freq[e.festival] || 0) + 1;
-  for (const e of state.events) if (e.festival && freq[e.festival] < 4 && !/\|/.test(e.name)) { e.festival = null; e.title = e.name.replace(/^#\s*/, '').trim(); }
+  // Un vrai festival (Christmas, Winter…) regroupe au moins 3 tournois différents. Une série
+  // hebdomadaire (« #Circus Monday - Double Chance », toujours le même tournoi) n'en est pas un.
+  const byFest = {};
+  for (const e of state.events) if (e.festival) (byFest[e.festival] ??= new Set()).add(e.title);
+  for (const e of state.events) {
+    const titles = e.festival && byFest[e.festival];
+    if (titles && (titles.size < 3 || state.events.filter((x) => x.festival === e.festival).length < 3)) {
+      e.festival = null; e.title = e.name.replace(/^#\s*/, '').trim();
+    }
+  }
   // festivals
   const fests = [...new Set(state.events.map((e) => e.festival).filter(Boolean))]
     .map((f) => ({ f, ...festivalRange(f) }))
@@ -157,9 +177,9 @@ function renderStats(list) {
   const next = upcoming[0];
   const last = list[list.length - 1];
   $('#stats').innerHTML = `
-    <div class="stat"><div class="k">Tournois</div><div class="v">${list.length} <small>/ ${state.events.length}</small></div></div>
-    <div class="stat"><div class="k">Prochain</div><div class="v">${next ? `${next.date.toLocaleDateString('fr-BE', { weekday: 'short', day: 'numeric', month: 'short' })} ${pad(next.date.getHours())}:${pad(next.date.getMinutes())} <small>${esc(next.title)}</small>` : '—'}</div></div>
-    <div class="stat"><div class="k">Jusqu'au</div><div class="v">${last ? last.date.toLocaleDateString('fr-BE', { day: 'numeric', month: 'long', year: 'numeric' }) : '—'}</div></div>`;
+    <span class="st"><b>${list.length}</b>${list.length !== state.events.length ? ` / ${state.events.length}` : ''} tournois</span>
+    ${next ? `<button class="st st-next" data-open="${next.id}" title="Ouvrir le prochain tournoi">Prochain : <b>${next.date.toLocaleDateString('fr-BE', { weekday: 'short', day: 'numeric', month: 'short' })} ${pad(next.date.getHours())}:${pad(next.date.getMinutes())}</b> <span class="st-name">${esc(next.title)}</span></button>` : ''}
+    ${last ? `<span class="st">Jusqu'au <b>${last.date.toLocaleDateString('fr-BE', { day: 'numeric', month: 'short', year: 'numeric' })}</b></span>` : ''}`;
 }
 
 function render() {
@@ -173,7 +193,7 @@ function render() {
   if (!state.events.length) { $('#main').innerHTML = '<div class="empty">Aucune donnée. Cliquez sur « Mettre à jour le calendrier ».</div>'; return; }
   if (searching) return renderSearch(list);
   if (state.festivals.size) return renderFestival(list);
-  ({ list: renderList, week: renderWeek, month: renderMonth })[state.view](list);
+  ({ list: renderAgenda, week: renderWeek, month: renderMonth })[state.view](list);
 }
 
 // période couverte par un festival (tous ses tournois, indépendamment des filtres)
@@ -215,6 +235,14 @@ function renderFestival(list) {
 function clearFestival() { state.festivals.clear(); $$('#festivals input').forEach((i) => { i.checked = false; }); render(); }
 
 // écran de recherche : toujours en liste, quelle que soit la vue choisie
+// vue Agenda : commence aujourd'hui ; les tournois déjà passés s'affichent sur demande
+function renderAgenda(list) {
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const past = list.filter((e) => e.date < today).length;
+  renderList(state.showPast ? list : list.filter((e) => e.date >= today));
+  if (past) $('#main').insertAdjacentHTML('afterbegin', `<button class="btn ghost past-toggle" data-show-past>${state.showPast ? '↓ Masquer les tournois passés' : `↑ Afficher les ${past} tournois passés`}</button>`);
+}
+
 function renderSearch(list) {
   const head = `<div class="search-h"><h2>${list.length} résultat${list.length > 1 ? 's' : ''} pour « ${esc(state.q.trim())} »</h2><button class="btn ghost" data-clear-search>✕ Effacer la recherche</button></div>`;
   if (!list.length) { $('#main').innerHTML = head + '<div class="empty">Aucun tournoi ne correspond à cette recherche.</div>'; return; }
@@ -263,7 +291,7 @@ const ICON_TROPHY = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden
 function resultsLink(e, big = false) {
   const p = phase(e);
   if (p === 'upcoming') return '';
-  const label = p === 'live' ? '<span class="live-dot"></span> Classement live' : `${ICON_TROPHY} Résultats`;
+  const label = p === 'live' ? '<span class="live-dot"></span><span class="lbl">Classement live</span>' : `${ICON_TROPHY}<span class="lbl">Résultats</span>`;
   return `<a class="${big ? 'btn' : 'res-btn'} ${p === 'live' ? 'is-live' : 'is-done'}" href="${esc(resultsUrl(e))}" target="_blank" rel="noopener" title="Voir le classement sur circus-poker.com">${label}${big ? ' ↗' : ''}</a>`;
 }
 // résumé lu pendant la synchro : « 168 entrées · prize pool 200 000 € »
@@ -466,7 +494,7 @@ function renderLastSync() {
   if (!at) { $('#lastSync').textContent = 'Jamais synchronisé'; return; }
   const min = Math.round((Date.now() - at) / 60000);
   const ago = min < 1 ? "à l'instant" : min < 60 ? `il y a ${min} min` : min < 1440 ? `il y a ${Math.floor(min / 60)} h` : `il y a ${Math.floor(min / 1440)} j`;
-  $('#lastSync').textContent = `Dernière synchro : ${at.toLocaleDateString('fr-BE', { day: '2-digit', month: '2-digit', year: 'numeric' })} à ${at.toLocaleTimeString('fr-BE', { hour: '2-digit', minute: '2-digit' })} · ${ago}`;
+  $('#lastSync').innerHTML = `<span class="ls-long">Dernière synchro : ${at.toLocaleDateString('fr-BE', { day: '2-digit', month: '2-digit', year: 'numeric' })} à ${at.toLocaleTimeString('fr-BE', { hour: '2-digit', minute: '2-digit' })} · ${ago}</span><span class="ls-short">↻ ${ago}</span>`;
 }
 setInterval(renderLastSync, 60000);
 
@@ -529,11 +557,34 @@ $('#main').onclick = (ev) => {
   }
   if (ev.target.closest('[data-clear-search]')) return clearSearch();
   if (ev.target.closest('[data-clear-festival]')) return clearFestival();
+  if (ev.target.closest('[data-show-past]')) { state.showPast = !state.showPast; return render(); }
   if (ev.target.closest('a')) return;
   const card = ev.target.closest('[data-id]');
   if (card) openEvent(card.dataset.id);
 };
 $('#scrim').onclick = closeDrawer;
+
+$('#stats').onclick = (ev) => { const b = ev.target.closest('[data-open]'); if (b) openEvent(b.dataset.open); };
+
+// mobile : glisser à gauche / à droite pour changer de semaine ou de mois
+let touch = null;
+$('#main').addEventListener('touchstart', (ev) => { const t = ev.touches[0]; touch = { x: t.clientX, y: t.clientY }; }, { passive: true });
+$('#main').addEventListener('touchend', (ev) => {
+  if (!touch) return;
+  const t = ev.changedTouches[0]; const dx = t.clientX - touch.x; const dy = t.clientY - touch.y; touch = null;
+  if (Math.abs(dx) < 70 || Math.abs(dy) > 50) return;
+  if (state.q.trim() || state.festivals.size || state.view === 'list') return;
+  const c = new Date(state.cursor);
+  if (state.view === 'week') c.setDate(c.getDate() + (dx < 0 ? 7 : -7));
+  else c.setMonth(c.getMonth() + (dx < 0 ? 1 : -1), 1);
+  state.cursor = c; render();
+}, { passive: true });
+
+// hauteur de la barre collante (pour placer les titres de jour juste en dessous)
+new ResizeObserver(() => document.documentElement.style.setProperty('--stick', `${$('#sticky').offsetHeight}px`)).observe($('#sticky'));
+
+// site installable (icône sur l'écran d'accueil, fonctionne hors connexion)
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') closeDrawer(); });
 
 load().then(() => pollStatus(true));

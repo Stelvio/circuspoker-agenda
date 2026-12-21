@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agenda Circus Poker</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♠</text></svg>">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d1412">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Circus Poker">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="sticky" id="sticky">
 <header class="top">
   <div class="brand">
     <span class="spade">♠</span>
@@ -26,10 +33,7 @@
     <div class="progress" id="progress" hidden><div class="bar"><i id="progressBar"></i></div><span id="progressText"></span></div>
   </div>
 </header>
-
-<div class="intro">
-  <div class="intro-left">
-    <section class="toolbar">
+<section class="toolbar">
       <div class="views" id="views">
         <button data-view="list">Agenda</button>
         <button data-view="week" class="on">Semaine</button>
@@ -40,12 +44,15 @@
         <input id="hm" type="search" placeholder="Joueur sur The Hendon Mob…" autocomplete="off" aria-label="Nom du joueur à chercher sur The Hendon Mob">
         <button type="submit" class="btn">Chercher ↗</button>
       </form>
-      <div class="fchecks" id="festivals" aria-label="Festivals"></div>
-    </section>
+</section>
+</div>
 
-    <section class="stats" id="stats"></section>
-  </div>
-  <aside class="casino" id="casino"></aside>
+<div class="intro">
+  <div class="fchecks" id="festivals" aria-label="Festivals"></div>
+  <section class="infobar">
+    <aside class="casino" id="casino"></aside>
+    <div class="stats" id="stats"></div>
+  </section>
 </div>
 
 <main id="main"></main>

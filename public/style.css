@@ -44,27 +44,37 @@ a.btn.primary { color: #fff; }
 .progress .bar { width: 160px; height: 6px; background: var(--panel2); border-radius: 99px; overflow: hidden; }
 .progress .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .25s; }
 
-/* en-tête de page : filtres + stats à gauche, casino à droite */
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(520px, 640px); gap: 16px; padding: 16px 28px 4px; align-items: stretch; }
-.intro-left { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.intro .toolbar { padding: 0; }
-.intro .stats { padding: 0; flex: 1; display: grid; grid-template-columns: 140px minmax(0, 1fr) 180px; gap: 12px; }
-.intro .stat { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
-.intro .stat .v { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-.casino { display: grid; grid-template-columns: 200px minmax(0, 1fr); background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+/* barre collante (en-tête + outils) puis bandeau compact : casino + chiffres */
+.sticky { position: sticky; top: 0; z-index: 20; background: rgba(13,20,18,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.sticky .top { position: static; border-bottom: 0; background: none; backdrop-filter: none; padding-top: 12px; padding-bottom: 8px; }
+.sticky .toolbar { padding: 0 28px 10px; }
+.intro { display: flex; flex-direction: column; gap: 10px; padding: 12px 28px 4px; }
+.infobar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-start; justify-content: space-between; }
+.casino { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; flex: 1 1 520px; min-width: 0; }
 .casino:empty { display: none; }
-.casino-photo { background-size: cover; background-position: center; min-height: 100%; }
-.casino-body { padding: 12px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.casino-body h2 { margin: 0; font-size: 16px; }
-.casino-tag { margin: -4px 0 0; font-size: 12px; color: var(--muted); }
-.casino-info { list-style: none; margin: 2px 0 0; padding: 0; display: grid; gap: 3px; font-size: 13px; }
+.casino-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 8px 14px; font-size: 13px; }
+.casino-toggle { background: none; border: 0; color: var(--text); font: inherit; font-size: 14px; padding: 0; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.casino-toggle .chev { color: var(--muted); transition: transform .15s; }
+.casino-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.casino-toggle:hover b { color: var(--gold); }
+.ci { color: var(--muted); text-decoration: none; white-space: nowrap; }
+a.ci:hover { color: var(--gold); }
+.casino-more { display: grid; grid-template-columns: 200px minmax(0, 1fr); border-top: 1px solid var(--line); }
+.casino-more[hidden] { display: none; }
+.casino-photo { background-size: cover; background-position: center; min-height: 120px; }
+.casino-body { padding: 10px 14px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.casino-tag { margin: 0; font-size: 13px; color: var(--muted); }
+.casino-info { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: 13px; }
 .casino-info li { display: flex; gap: 6px; min-width: 0; }
 .casino-info li span { width: 16px; flex: none; text-align: center; color: var(--gold); }
-.casino-info a { color: var(--text); text-decoration: none; }
-.casino-info a:hover { color: var(--gold); }
 .casino-actions { display: flex; gap: 8px; margin-top: auto; }
 .casino-actions .btn { padding: 6px 12px; font-size: 13px; }
+/* chiffres en une ligne */
+.intro .stats { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding: 8px 0; font-size: 13px; color: var(--muted); min-width: 0; }
+.st b { color: var(--text); }
+.st-next { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-next:hover, .st-next:hover b { color: var(--gold); }
+.ls-short { display: none; }
 
 /* toolbar */
 .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; padding: 16px 28px 8px; }
@@ -101,7 +111,7 @@ main { padding: 12px 28px 60px; }
 
 /* list view */
 .day { margin-top: 22px; }
-.day-h { position: sticky; top: 77px; z-index: 5; display: flex; align-items: baseline; gap: 12px; padding: 8px 0; background: linear-gradient(var(--bg) 70%, transparent); }
+.day-h { position: sticky; top: var(--stick, 120px); z-index: 5; display: flex; align-items: baseline; gap: 12px; padding: 8px 0; background: linear-gradient(var(--bg) 70%, transparent); }
 .day-h h2 { margin: 0; font-size: 17px; text-transform: capitalize; }
 .day-h .count { color: var(--muted); font-size: 13px; }
 .day-h .today { background: var(--gold); color: #1a1406; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; text-transform: uppercase; }
@@ -190,9 +200,6 @@ tr.brk td { color: var(--gold); text-align: center; font-style: italic; }
 tr.lr td { background: rgba(224,80,90,.08); }
 
 /* ---------- écrans réduits ---------- */
-@media (max-width: 1200px) {
-  .intro { grid-template-columns: 1fr; }
-}
 /* tablette : les jours se rangent en tuiles sur plusieurs lignes */
 @media (max-width: 1100px) {
   .week { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
@@ -200,8 +207,9 @@ tr.lr td { background: rgba(224,80,90,.08); }
   .wcol:not(:has(.wev)) { opacity: .6; }
 }
 @media (max-width: 900px) {
-  .top, .toolbar, .stats, main, .intro { padding-left: 14px; padding-right: 14px; }
-  .top { position: static; gap: 12px; }
+  .top, .toolbar, main, .intro { padding-left: 14px; padding-right: 14px; }
+  .sticky .toolbar { padding: 0 14px 10px; }
+  .top { gap: 10px; }
   .update { margin-left: 0; width: 100%; }
   .update .btn { width: 100%; }
   .toolbar { gap: 8px; }
@@ -230,13 +238,45 @@ tr.lr td { background: rgba(224,80,90,.08); }
   .wcol:not(:has(.wev)) { display: none; }
   .wcol h3 { display: flex; gap: 8px; align-items: baseline; }
   .wcol h3 b { display: inline; font-size: 15px; }
-  .casino { grid-template-columns: 1fr; }
-  .casino-photo { height: 130px; }
-  .intro .stats { grid-template-columns: 1fr 1fr; }
-  .intro .stats .stat:nth-child(2) { grid-column: 1 / -1; order: 3; }
-  .stat .v { font-size: 16px; }
-  .venues { width: 100%; }
+  .casino-more { grid-template-columns: 1fr; }
+  .casino-photo { height: 120px; }
+  .casino-line .ci:not(a) { display: none; }
+  /* en-tête mobile compact : marque + synchro sur une ligne, lieux en dessous */
+  .sticky { position: static; }
+  .top { display: grid; grid-template-columns: minmax(0, 1fr) auto; padding-top: 10px; }
+  .brand h1 { font-size: 17px; }
+  .brand .spade { font-size: 24px; }
+  .update { width: auto; grid-column: 2; grid-row: 1; }
+  .update .btn { width: auto; }
+  .btn.sync { padding: 6px 12px; }
+  .btn.sync.static .sync-main { display: none; }
+  .btn.sync.static .ls-long { display: none; }
+  .btn.sync.static .ls-short { display: inline; font-size: 12px; font-weight: 600; }
+  .venues { width: 100%; grid-column: 1 / -1; }
   .venues button { flex: 1; }
+  .intro .stats { padding: 0 2px; gap: 4px 12px; }
+  .intro .stats .st:last-child { display: none; }
+  /* festivals sur une ligne qui défile horizontalement */
+  .fchecks { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 0 14px; }
+  .fchecks::-webkit-scrollbar { display: none; }
+  .fcheck { flex: none; }
+  /* cartes de tournoi compactes : heure | nom, puis buy-in · garanti et boutons sur une ligne */
+  .ev { grid-template-columns: 46px 3px auto minmax(0, 1fr) auto; gap: 6px 10px; padding: 10px 12px; }
+  .ev .time { font-size: 15px; grid-row: span 2; }
+  .ev .stripe { grid-row: span 2; }
+  .ev > div:nth-child(3) { grid-column: 3 / -1; }
+  .ev .money { grid-column: auto; display: flex; gap: 6px; align-items: baseline; }
+  .ev .money.gtd:empty { display: none; }
+  .ev .money .k { display: none; }
+  .ev .money { order: 1; }
+  .ev .money.gtd { order: 2; }
+  .ev .money.gtd .v { color: var(--gold); }
+  .ev .money .v { font-size: 14px; }
+  .ev .cal-btns { grid-column: 5; grid-row: 2; justify-self: end; }
+  .ev .cal-ico, .ev .res-btn { width: 32px; height: 32px; }
+  .ev .res-btn { width: 32px; height: 32px; padding: 0; justify-content: center; }
+  .ev .res-btn .lbl { display: none; }
+  .ev .meta { margin-top: 4px; }
   .fchecks { width: 100%; }
   .fest-h .btn { margin-left: 0; }
   .drawer-inner { padding: 18px; }
@@ -256,3 +296,5 @@ tr.lr td { background: rgba(224,80,90,.08); }
 .res-sum { font-size: 12px; color: var(--gold); font-weight: 600; align-self: center; }
 /* un tournoi passé reste lisible quand il a des résultats à consulter */
 .ev.past:has(.res-btn) { opacity: .8; }
+
+.past-toggle { margin: 4px 0 10px; }
