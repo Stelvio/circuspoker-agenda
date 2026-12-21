@@ -294,6 +294,20 @@ function resultsLink(e, big = false) {
   const label = p === 'live' ? '<span class="live-dot"></span><span class="lbl">Classement live</span>' : `${ICON_TROPHY}<span class="lbl">Résultats</span>`;
   return `<a class="${big ? 'btn' : 'res-btn'} ${p === 'live' ? 'is-live' : 'is-done'}" href="${esc(resultsUrl(e))}" target="_blank" rel="noopener" title="Voir le classement sur circus-poker.com">${label}${big ? ' ↗' : ''}</a>`;
 }
+// places payées, lues pendant la synchro
+function paidTable(e) {
+  const r = e.results;
+  if (phase(e) === 'upcoming' || !r?.available) return '';
+  const head = `<h3>Places payées${r.paid?.length ? ` <small>${r.paid.length}${r.entries ? ` sur ${r.entries} entrées` : ''}</small>` : ''}</h3>`;
+  if (!r.paid?.length) {
+    return `<div class="paid">${head}<p class="paid-none">${phase(e) === 'live' ? 'Tournoi en cours : les gains apparaîtront à la fin.' : 'Aucune place payée publiée pour ce tournoi (ex. Day 1 : les gains sont sur la journée finale).'} <a href="${esc(resultsUrl(e))}" target="_blank" rel="noopener">Classement complet ↗</a></p></div>`;
+  }
+  const at = r.fetchedAt ? new Date(r.fetchedAt).toLocaleString('fr-BE', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+  return `<div class="paid">${head}<table><thead><tr><th>Place</th><th>Joueur</th><th>Gain</th></tr></thead><tbody>${r.paid.map((p) =>
+    `<tr${p.pos === 1 ? ' class="win"' : ''}><td>${p.pos === 1 ? '🏆' : p.pos ?? ''}</td><td>${esc(p.name)}</td><td>${fmtMoney(p.prize)}</td></tr>`).join('')}</tbody></table>
+    <p class="paid-src">Source : circus-poker.com${at ? ` · lu le ${at}` : ''} · <a href="${esc(resultsUrl(e))}" target="_blank" rel="noopener">page officielle ↗</a></p></div>`;
+}
+
 // résumé lu pendant la synchro : « 168 entrées · prize pool 200 000 € »
 function resultsSummary(e) {
   const r = e.results;
@@ -372,6 +386,7 @@ async function openEvent(id) {
       ${phase(e) === 'upcoming' ? `<a class="btn btn-ico" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">${ICON_GCAL} Google Agenda</a>
       <a class="btn btn-ico" href="#" data-ics="${esc(e.id)}" download="tournoi-circus.ics">${ICON_OUTLOOK} Outlook</a>` : ''}
     </div>
+    ${paidTable(e)}
     <div class="blinds" id="blinds"><h3>Structure des blinds</h3><div class="empty" style="padding:20px">Chargement…</div></div>`;
   $('#drawer').classList.add('on');
   $('#scrim').classList.add('on');

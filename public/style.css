@@ -298,3 +298,15 @@ tr.lr td { background: rgba(224,80,90,.08); }
 .ev.past:has(.res-btn) { opacity: .8; }
 
 .past-toggle { margin: 4px 0 10px; }
+
+/* places payées */
+.paid { margin-top: 22px; }
+.paid h3 small { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.paid table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.paid th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.paid td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.paid td:first-child { width: 52px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.paid td:last-child, .paid th:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.paid tr.win td { color: var(--gold); font-weight: 700; }
+.paid-none, .paid-src { font-size: 13px; color: var(--muted); }
+.paid-none a, .paid-src a { color: var(--gold); }

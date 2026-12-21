@@ -1,9 +1,9 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-21T09:11:50.604Z",
+ "updatedAt": "2026-12-21T09:16:31.933Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
- "requests": 4,
+ "requests": 6,
  "detailsFetched": 1,
  "detailsReused": 9,
  "count": 13,
@@ -35,7 +35,34 @@
     "entries": 20,
     "prizePool": 1116,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:45.538Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Alfred Bacquelaine",
+      "prize": 266
+     },
+     {
+      "pos": 2,
+      "name": "Didier Heuse",
+      "prize": 250
+     },
+     {
+      "pos": 3,
+      "name": "Morgan Quaas",
+      "prize": 200
+     },
+     {
+      "pos": 4,
+      "name": "Bert Liekens",
+      "prize": 200
+     },
+     {
+      "pos": 5,
+      "name": "Philippe De Jonghe",
+      "prize": 200
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:33.544Z",
     "final": true
    }
   },
@@ -64,7 +91,34 @@
     "entries": 26,
     "prizePool": 967,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:45.524Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Samuel Livreri",
+      "prize": 400
+     },
+     {
+      "pos": 2,
+      "name": "thuzakio",
+      "prize": 280
+     },
+     {
+      "pos": 3,
+      "name": "Didier Heuse",
+      "prize": 145
+     },
+     {
+      "pos": 4,
+      "name": "Alain Hendrickx",
+      "prize": 100
+     },
+     {
+      "pos": 5,
+      "name": "Cyril Visconti",
+      "prize": 42
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:33.592Z",
     "final": true
    }
   },
@@ -93,7 +147,39 @@
     "entries": 40,
     "prizePool": 2604,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T09:11:52.193Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Christian Boniver",
+      "prize": 593
+     },
+     {
+      "pos": 2,
+      "name": "Philippe Drossard",
+      "prize": 548
+     },
+     {
+      "pos": 3,
+      "name": "Fréderic Peterges",
+      "prize": 451
+     },
+     {
+      "pos": 4,
+      "name": "Lucas Campisi",
+      "prize": 392
+     },
+     {
+      "pos": 5,
+      "name": "SD",
+      "prize": 320
+     },
+     {
+      "pos": 6,
+      "name": "Hussein Bader",
+      "prize": 300
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:33.462Z",
     "final": true
    },
    "archived": true

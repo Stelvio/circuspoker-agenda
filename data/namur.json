@@ -1,9 +1,9 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-21T09:11:42.761Z",
+ "updatedAt": "2026-12-21T09:16:18.123Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 21,
+ "requests": 41,
  "detailsFetched": 3,
  "detailsReused": 100,
  "count": 133,
@@ -73,7 +73,19 @@
     "entries": 10,
     "prizePool": 500,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:37.136Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Matrix",
+      "prize": 1
+     },
+     {
+      "pos": 2,
+      "name": "Steven Rothheut",
+      "prize": 1
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:19.322Z",
     "final": true
    }
   },
@@ -101,7 +113,29 @@
     "entries": 15,
     "prizePool": 1488,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:37.132Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Quentin Louppe",
+      "prize": 683
+     },
+     {
+      "pos": 2,
+      "name": "Matrix",
+      "prize": 405
+     },
+     {
+      "pos": 3,
+      "name": "Oleg Rezabek",
+      "prize": 275
+     },
+     {
+      "pos": 4,
+      "name": "Maxime Andre",
+      "prize": 125
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:19.376Z",
     "final": true
    }
   },
@@ -130,7 +164,34 @@
     "entries": 21,
     "prizePool": 1050,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:37.190Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Logan De Baets",
+      "prize": 1
+     },
+     {
+      "pos": 2,
+      "name": "Germain Petrot",
+      "prize": 1
+     },
+     {
+      "pos": 3,
+      "name": "Pietro Sibilla",
+      "prize": 1
+     },
+     {
+      "pos": 4,
+      "name": "Marco Sangiovanni",
+      "prize": 1
+     },
+     {
+      "pos": 5,
+      "name": "Luisa Stagnitta",
+      "prize": 50
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:19.420Z",
     "final": true
    }
   },
@@ -158,7 +219,29 @@
     "entries": 22,
     "prizePool": 3498,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:37.167Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Francesco Lauria",
+      "prize": 1204
+     },
+     {
+      "pos": 2,
+      "name": "famajoco",
+      "prize": 1204
+     },
+     {
+      "pos": 3,
+      "name": "Lagdar Sadoudi",
+      "prize": 645
+     },
+     {
+      "pos": 4,
+      "name": "Kristiaan Van De Velde",
+      "prize": 445
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:19.382Z",
     "final": true
    }
   },
@@ -185,9 +268,206 @@
     "available": true,
     "remaining": 39,
     "entries": 258,
-    "prizePool": 200000,
+    "prizePool": 306810,
     "lastUpdate": "2026-12-14T01:40:52",
-    "fetchedAt": "2026-12-18T09:42:38.521Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Abdel le Belge",
+      "prize": 645
+     },
+     {
+      "pos": 2,
+      "name": "Rosario Agosta",
+      "prize": 9910
+     },
+     {
+      "pos": 3,
+      "name": "Somsong Intharanop",
+      "prize": 890
+     },
+     {
+      "pos": 4,
+      "name": "Jason Granata",
+      "prize": 645
+     },
+     {
+      "pos": 5,
+      "name": "Ralph Martinetti",
+      "prize": 540
+     },
+     {
+      "pos": 6,
+      "name": "Kevin Duhem",
+      "prize": 990
+     },
+     {
+      "pos": 7,
+      "name": "Attila Toeroek",
+      "prize": 540
+     },
+     {
+      "pos": 8,
+      "name": "Harun Karakus",
+      "prize": 800
+     },
+     {
+      "pos": 9,
+      "name": "Jonathan Felizietti",
+      "prize": 28250
+     },
+     {
+      "pos": 10,
+      "name": "Lagdar Sadoudi",
+      "prize": 585
+     },
+     {
+      "pos": 11,
+      "name": "Stefan Beyer",
+      "prize": 585
+     },
+     {
+      "pos": 12,
+      "name": "Noud Bemelen",
+      "prize": 800
+     },
+     {
+      "pos": 13,
+      "name": "Jason Thonus",
+      "prize": 540
+     },
+     {
+      "pos": 14,
+      "name": "famajoco",
+      "prize": 645
+     },
+     {
+      "pos": 15,
+      "name": "Ck.One",
+      "prize": 645
+     },
+     {
+      "pos": 16,
+      "name": "Roger Edain",
+      "prize": 720
+     },
+     {
+      "pos": 17,
+      "name": "Dennis Lavigne",
+      "prize": 800
+     },
+     {
+      "pos": 18,
+      "name": "Nick Machon",
+      "prize": 540
+     },
+     {
+      "pos": 19,
+      "name": "Angelo Mantegna",
+      "prize": 720
+     },
+     {
+      "pos": 20,
+      "name": "Kulasek Jean",
+      "prize": 1250
+     },
+     {
+      "pos": 21,
+      "name": "Philippe Cocquyt",
+      "prize": 540
+     },
+     {
+      "pos": 22,
+      "name": "Layslight",
+      "prize": 720
+     },
+     {
+      "pos": 23,
+      "name": "Gael Lesage",
+      "prize": 585
+     },
+     {
+      "pos": 24,
+      "name": "Picsou",
+      "prize": 585
+     },
+     {
+      "pos": 25,
+      "name": "Miguel Coussement",
+      "prize": 800
+     },
+     {
+      "pos": 26,
+      "name": "Stefan Albu",
+      "prize": 540
+     },
+     {
+      "pos": 27,
+      "name": "Sabahattin Kokturk",
+      "prize": 540
+     },
+     {
+      "pos": 28,
+      "name": "Jamis Martinelli",
+      "prize": 540
+     },
+     {
+      "pos": 29,
+      "name": "Steven Rothheut",
+      "prize": 990
+     },
+     {
+      "pos": 30,
+      "name": "Hichem El Hammouchi",
+      "prize": 585
+     },
+     {
+      "pos": 31,
+      "name": "Laurent Colet",
+      "prize": 500
+     },
+     {
+      "pos": 32,
+      "name": "Ludo Schouwaerts",
+      "prize": 500
+     },
+     {
+      "pos": 33,
+      "name": "Stephane Blaser",
+      "prize": 500
+     },
+     {
+      "pos": 34,
+      "name": "Myza",
+      "prize": 800
+     },
+     {
+      "pos": 35,
+      "name": "Daniel Domb",
+      "prize": 585
+     },
+     {
+      "pos": 36,
+      "name": "A.C",
+      "prize": 500
+     },
+     {
+      "pos": 37,
+      "name": "Pascal Claes",
+      "prize": 540
+     },
+     {
+      "pos": 38,
+      "name": "Lorenzo Di Benedetto",
+      "prize": 540
+     },
+     {
+      "pos": 39,
+      "name": "Damien Batot",
+      "prize": 500
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:21.097Z",
     "final": true
    }
   },
@@ -215,7 +495,34 @@
     "entries": 37,
     "prizePool": 3265,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:38.335Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Mohamed Ishak",
+      "prize": 755
+     },
+     {
+      "pos": 2,
+      "name": "Viorel Merisan",
+      "prize": 900
+     },
+     {
+      "pos": 3,
+      "name": "Demir Ismail",
+      "prize": 900
+     },
+     {
+      "pos": 4,
+      "name": "Luke Acar",
+      "prize": 390
+     },
+     {
+      "pos": 5,
+      "name": "Matrix",
+      "prize": 320
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:20.653Z",
     "final": true
    }
   },
@@ -245,7 +552,64 @@
     "entries": 83,
     "prizePool": 4150,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:38.401Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Axel Coupe",
+      "prize": 3815
+     },
+     {
+      "pos": 2,
+      "name": "Li Chen",
+      "prize": 1565
+     },
+     {
+      "pos": 3,
+      "name": "Ioannis Sideris",
+      "prize": 720
+     },
+     {
+      "pos": 4,
+      "name": "Anonyme",
+      "prize": 410
+     },
+     {
+      "pos": 5,
+      "name": "Christophe Joncquel",
+      "prize": 320
+     },
+     {
+      "pos": 6,
+      "name": "Matrix",
+      "prize": 260
+     },
+     {
+      "pos": 7,
+      "name": "Igor Gonzalez Hernaez",
+      "prize": 320
+     },
+     {
+      "pos": 8,
+      "name": "Le Banquier",
+      "prize": 480
+     },
+     {
+      "pos": 9,
+      "name": "Romain Demarche",
+      "prize": 150
+     },
+     {
+      "pos": 10,
+      "name": "Gabriel Noe",
+      "prize": 130
+     },
+     {
+      "pos": 11,
+      "name": "Demir Ismail",
+      "prize": 130
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:20.952Z",
     "final": true
    }
   },
@@ -274,7 +638,39 @@
     "entries": 28,
     "prizePool": 770,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:38.696Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Michael Gobbe",
+      "prize": 1
+     },
+     {
+      "pos": 2,
+      "name": "Yves Seghers",
+      "prize": 1
+     },
+     {
+      "pos": 3,
+      "name": "Naim Saif",
+      "prize": 1
+     },
+     {
+      "pos": 4,
+      "name": "Steven Rothheut",
+      "prize": 1
+     },
+     {
+      "pos": 5,
+      "name": "Marc Laborie",
+      "prize": 1
+     },
+     {
+      "pos": 6,
+      "name": "Clement Bertrand",
+      "prize": 20
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:20.936Z",
     "final": true
    }
   },
@@ -303,7 +699,74 @@
     "entries": 97,
     "prizePool": 11408,
     "lastUpdate": "2026-12-15T21:19:49",
-    "fetchedAt": "2026-12-18T09:42:39.586Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Steven Rothheut",
+      "prize": 3033
+     },
+     {
+      "pos": 2,
+      "name": "Jorge Moraneros",
+      "prize": 1965
+     },
+     {
+      "pos": 3,
+      "name": "Logan De Baets",
+      "prize": 1400
+     },
+     {
+      "pos": 4,
+      "name": "Quentin Louppe",
+      "prize": 1080
+     },
+     {
+      "pos": 5,
+      "name": "Tony Vannerum",
+      "prize": 865
+     },
+     {
+      "pos": 6,
+      "name": "Martin Opitz",
+      "prize": 690
+     },
+     {
+      "pos": 7,
+      "name": "Martin Gillis",
+      "prize": 550
+     },
+     {
+      "pos": 8,
+      "name": "Thomas Delvaux",
+      "prize": 440
+     },
+     {
+      "pos": 9,
+      "name": "Clement Bertrand",
+      "prize": 355
+     },
+     {
+      "pos": 10,
+      "name": "Samuel Casas Ocana",
+      "prize": 285
+     },
+     {
+      "pos": 11,
+      "name": "Nicolas Steils",
+      "prize": 285
+     },
+     {
+      "pos": 12,
+      "name": "Romain Demarche",
+      "prize": 230
+     },
+     {
+      "pos": 13,
+      "name": "Marc Laborie",
+      "prize": 230
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:22.215Z",
     "final": true
    }
   },
@@ -332,7 +795,44 @@
     "entries": 34,
     "prizePool": 2040,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:39.514Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Stephane Seredynski",
+      "prize": 240
+     },
+     {
+      "pos": 4,
+      "name": "Vincenzo Malvetti",
+      "prize": 1
+     },
+     {
+      "pos": 6,
+      "name": "Matrix",
+      "prize": 1
+     },
+     {
+      "pos": 8,
+      "name": "Stefan Keirsschieter",
+      "prize": 1
+     },
+     {
+      "pos": 12,
+      "name": "Madeline Henseval",
+      "prize": 1
+     },
+     {
+      "pos": 17,
+      "name": "Marsel Stankovic",
+      "prize": 1
+     },
+     {
+      "pos": 20,
+      "name": "Franciscus Liekens",
+      "prize": 1
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:22.350Z",
     "final": true
    }
   },
@@ -359,9 +859,136 @@
     "available": true,
     "remaining": 25,
     "entries": 168,
-    "prizePool": 200000,
+    "prizePool": 306810,
     "lastUpdate": "2026-12-17T02:39:47",
-    "fetchedAt": "2026-12-18T09:42:40.157Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Alain Fleurent",
+      "prize": 720
+     },
+     {
+      "pos": 2,
+      "name": "Mathieu Gallois",
+      "prize": 645
+     },
+     {
+      "pos": 3,
+      "name": "Stelvio Iovine",
+      "prize": 4080
+     },
+     {
+      "pos": 4,
+      "name": "Jonathan Dartevelle",
+      "prize": 720
+     },
+     {
+      "pos": 5,
+      "name": "Jeremi Pillault Angelier",
+      "prize": 3280
+     },
+     {
+      "pos": 6,
+      "name": "Nicola Di Fazio",
+      "prize": 645
+     },
+     {
+      "pos": 7,
+      "name": "Bacho76",
+      "prize": 645
+     },
+     {
+      "pos": 8,
+      "name": "Giovanni Di Fato",
+      "prize": 645
+     },
+     {
+      "pos": 9,
+      "name": "Samir Simmou",
+      "prize": 645
+     },
+     {
+      "pos": 10,
+      "name": "Eric Mangeard",
+      "prize": 990
+     },
+     {
+      "pos": 11,
+      "name": "C.M",
+      "prize": 720
+     },
+     {
+      "pos": 12,
+      "name": "Alessandro Buzon",
+      "prize": 890
+     },
+     {
+      "pos": 13,
+      "name": "Antonino Guida",
+      "prize": 1660
+     },
+     {
+      "pos": 14,
+      "name": "Heiko Emde",
+      "prize": 540
+     },
+     {
+      "pos": 15,
+      "name": "Mario Laterza",
+      "prize": 540
+     },
+     {
+      "pos": 16,
+      "name": "Francois Depasse",
+      "prize": 26250
+     },
+     {
+      "pos": 17,
+      "name": "Levent Efe",
+      "prize": 890
+     },
+     {
+      "pos": 18,
+      "name": "Wijnand Sloos",
+      "prize": 585
+     },
+     {
+      "pos": 19,
+      "name": "Jorge Moraneros",
+      "prize": 540
+     },
+     {
+      "pos": 20,
+      "name": "Benoit De Simone",
+      "prize": 890
+     },
+     {
+      "pos": 21,
+      "name": "Tim Boesmans",
+      "prize": 645
+     },
+     {
+      "pos": 22,
+      "name": "Philippe Caboni",
+      "prize": 500
+     },
+     {
+      "pos": 23,
+      "name": "Benoit Coquette",
+      "prize": 500
+     },
+     {
+      "pos": 24,
+      "name": "Thomas Daix",
+      "prize": 500
+     },
+     {
+      "pos": 25,
+      "name": "molenbeersel",
+      "prize": 500
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:22.854Z",
     "final": true
    }
   },
@@ -390,7 +1017,39 @@
     "entries": 42,
     "prizePool": 15000,
     "lastUpdate": "2026-12-17T03:54:21",
-    "fetchedAt": "2026-12-18T09:42:40.155Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Laurent Leclercq",
+      "prize": 2325
+     },
+     {
+      "pos": 2,
+      "name": "Dennis Jacobs",
+      "prize": 5175
+     },
+     {
+      "pos": 3,
+      "name": "Matrix",
+      "prize": 1050
+     },
+     {
+      "pos": 4,
+      "name": "Sergey Padaryan",
+      "prize": 1350
+     },
+     {
+      "pos": 5,
+      "name": "Esteban Devresse",
+      "prize": 3375
+     },
+     {
+      "pos": 6,
+      "name": "Valentin Mahaut",
+      "prize": 1725
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:22.727Z",
     "final": true
    }
   },
@@ -419,7 +1078,29 @@
     "entries": 17,
     "prizePool": 850,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-18T09:42:40.780Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Theo Boudalia",
+      "prize": 100
+     },
+     {
+      "pos": 2,
+      "name": "Mustafa Capan",
+      "prize": 1
+     },
+     {
+      "pos": 6,
+      "name": "Andre Remacle",
+      "prize": 1
+     },
+     {
+      "pos": 11,
+      "name": "Laura Ruzzu",
+      "prize": 1
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:23.516Z",
     "final": true
    }
   },
@@ -447,7 +1128,39 @@
     "entries": 42,
     "prizePool": 15000,
     "lastUpdate": "2026-12-17T17:22:44",
-    "fetchedAt": "2026-12-19T09:21:34.942Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Dennis Jacobs",
+      "prize": 5175
+     },
+     {
+      "pos": 2,
+      "name": "Esteban Devresse",
+      "prize": 3375
+     },
+     {
+      "pos": 3,
+      "name": "Laurent Leclercq",
+      "prize": 2325
+     },
+     {
+      "pos": 4,
+      "name": "Valentin Mahaut",
+      "prize": 1725
+     },
+     {
+      "pos": 5,
+      "name": "Sergey Padaryan",
+      "prize": 1350
+     },
+     {
+      "pos": 6,
+      "name": "Matrix",
+      "prize": 1050
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:23.588Z",
     "final": true
    }
   },
@@ -476,7 +1189,204 @@
     "entries": 269,
     "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:27:09",
-    "fetchedAt": "2026-12-19T09:21:35.459Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Jhonn Lienard",
+      "prize": 800
+     },
+     {
+      "pos": 2,
+      "name": "Mickael Vieira",
+      "prize": 720
+     },
+     {
+      "pos": 3,
+      "name": "Nathanael Mizrah",
+      "prize": 990
+     },
+     {
+      "pos": 4,
+      "name": "Davy Jones",
+      "prize": 645
+     },
+     {
+      "pos": 5,
+      "name": "Barham Majid",
+      "prize": 720
+     },
+     {
+      "pos": 6,
+      "name": "Leroy Van Der Weert",
+      "prize": 720
+     },
+     {
+      "pos": 7,
+      "name": "Claudio Tullii",
+      "prize": 645
+     },
+     {
+      "pos": 8,
+      "name": "Jerry Martin",
+      "prize": 890
+     },
+     {
+      "pos": 9,
+      "name": "Lorenzo Furia",
+      "prize": 1110
+     },
+     {
+      "pos": 10,
+      "name": "Tom Seck",
+      "prize": 890
+     },
+     {
+      "pos": 11,
+      "name": "Simon Vleminckx",
+      "prize": 540
+     },
+     {
+      "pos": 12,
+      "name": "Gilles Guignard",
+      "prize": 540
+     },
+     {
+      "pos": 13,
+      "name": "Eddy Sebastianutti",
+      "prize": 585
+     },
+     {
+      "pos": 14,
+      "name": "Sajjad Miah",
+      "prize": 720
+     },
+     {
+      "pos": 15,
+      "name": "Yves Senterre",
+      "prize": 990
+     },
+     {
+      "pos": 16,
+      "name": "Pierre Fesler",
+      "prize": 720
+     },
+     {
+      "pos": 17,
+      "name": "Marcel",
+      "prize": 500
+     },
+     {
+      "pos": 18,
+      "name": "Luc Gillard",
+      "prize": 500
+     },
+     {
+      "pos": 19,
+      "name": "Francis Gaspard",
+      "prize": 585
+     },
+     {
+      "pos": 20,
+      "name": "Patrick Prijot",
+      "prize": 500
+     },
+     {
+      "pos": 21,
+      "name": "Kay Fjeldstad",
+      "prize": 800
+     },
+     {
+      "pos": 22,
+      "name": "Benjamin Narbonne",
+      "prize": 5260
+     },
+     {
+      "pos": 23,
+      "name": "Stephane Garcia",
+      "prize": 645
+     },
+     {
+      "pos": 24,
+      "name": "Nessym Guetat",
+      "prize": 1110
+     },
+     {
+      "pos": 25,
+      "name": "Michael Richardon",
+      "prize": 645
+     },
+     {
+      "pos": 26,
+      "name": "Charles Van Den Brink",
+      "prize": 645
+     },
+     {
+      "pos": 27,
+      "name": "Paul Chum",
+      "prize": 500
+     },
+     {
+      "pos": 28,
+      "name": "Steven Krzonkalla",
+      "prize": 1110
+     },
+     {
+      "pos": 29,
+      "name": "Baptiste Watrin",
+      "prize": 500
+     },
+     {
+      "pos": 30,
+      "name": "Herve Monneau",
+      "prize": 990
+     },
+     {
+      "pos": 31,
+      "name": "Christian Staar",
+      "prize": 500
+     },
+     {
+      "pos": 32,
+      "name": "Thomas Narbonne",
+      "prize": 720
+     },
+     {
+      "pos": 33,
+      "name": "Maurice Cohen",
+      "prize": 500
+     },
+     {
+      "pos": 34,
+      "name": "SuperSuper",
+      "prize": 500
+     },
+     {
+      "pos": 35,
+      "name": "David Konieczny",
+      "prize": 540
+     },
+     {
+      "pos": 36,
+      "name": "Damien Miesse",
+      "prize": 500
+     },
+     {
+      "pos": 37,
+      "name": "Jeremie Sugic",
+      "prize": 500
+     },
+     {
+      "pos": 38,
+      "name": "Wilhelmus Crolla",
+      "prize": 540
+     },
+     {
+      "pos": 39,
+      "name": "Servane Barrault",
+      "prize": 500
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:24.645Z",
     "final": true
    }
   },
@@ -505,7 +1415,54 @@
     "entries": 69,
     "prizePool": 8450,
     "lastUpdate": "2026-12-18T02:48:02",
-    "fetchedAt": "2026-12-19T09:21:35.012Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Yannick Loddo",
+      "prize": 1630
+     },
+     {
+      "pos": 2,
+      "name": "Matthias Filippone",
+      "prize": 1555
+     },
+     {
+      "pos": 3,
+      "name": "Ronnie Mohan",
+      "prize": 1510
+     },
+     {
+      "pos": 4,
+      "name": "Dennis Jacobs",
+      "prize": 1325
+     },
+     {
+      "pos": 5,
+      "name": "Mihai Stinca",
+      "prize": 715
+     },
+     {
+      "pos": 6,
+      "name": "Hamza Hakimi",
+      "prize": 570
+     },
+     {
+      "pos": 7,
+      "name": "famajoco",
+      "prize": 460
+     },
+     {
+      "pos": 8,
+      "name": "Espen Hammersvik",
+      "prize": 375
+     },
+     {
+      "pos": 9,
+      "name": "Martin Opitz",
+      "prize": 310
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:24.226Z",
     "final": true
    }
   },
@@ -534,7 +1491,49 @@
     "entries": 56,
     "prizePool": 306810,
     "lastUpdate": "2026-12-18T03:09:42",
-    "fetchedAt": "2026-12-19T15:04:28.458Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Matthias Gude",
+      "prize": 800
+     },
+     {
+      "pos": 2,
+      "name": "Joel Timmermans",
+      "prize": 645
+     },
+     {
+      "pos": 3,
+      "name": "Thomas Barbier",
+      "prize": 585
+     },
+     {
+      "pos": 4,
+      "name": "Vincenzo Malvetti",
+      "prize": 500
+     },
+     {
+      "pos": 5,
+      "name": "Jonathan Firmin",
+      "prize": 890
+     },
+     {
+      "pos": 6,
+      "name": "Dylan Dereuddre",
+      "prize": 720
+     },
+     {
+      "pos": 7,
+      "name": "Laurent Chiaramonte",
+      "prize": 585
+     },
+     {
+      "pos": 8,
+      "name": "Maxime Landerieux",
+      "prize": 585
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:24.880Z",
     "final": true
    }
   },
@@ -562,7 +1561,414 @@
     "entries": 542,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T02:16:01",
-    "fetchedAt": "2026-12-20T05:12:56.896Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Kamel Djemai",
+      "prize": 1420
+     },
+     {
+      "pos": 2,
+      "name": "Ronnie Mohan",
+      "prize": 2280
+     },
+     {
+      "pos": 3,
+      "name": "Kobe",
+      "prize": 890
+     },
+     {
+      "pos": 4,
+      "name": "Pieterjan Nonneman",
+      "prize": 890
+     },
+     {
+      "pos": 5,
+      "name": "David Debue",
+      "prize": 1420
+     },
+     {
+      "pos": 6,
+      "name": "Abo Xalo",
+      "prize": 585
+     },
+     {
+      "pos": 7,
+      "name": "Sebastian Meesters",
+      "prize": 890
+     },
+     {
+      "pos": 8,
+      "name": "Simon Delhuille",
+      "prize": 1420
+     },
+     {
+      "pos": 9,
+      "name": "Willem De Jong",
+      "prize": 12400
+     },
+     {
+      "pos": 10,
+      "name": "Everardus Zwartjens",
+      "prize": 1660
+     },
+     {
+      "pos": 11,
+      "name": "Sandro Pitzanti",
+      "prize": 2280
+     },
+     {
+      "pos": 12,
+      "name": "Marco Guldenaar",
+      "prize": 720
+     },
+     {
+      "pos": 13,
+      "name": "Yves Terrier",
+      "prize": 645
+     },
+     {
+      "pos": 14,
+      "name": "Filip Debaedts",
+      "prize": 890
+     },
+     {
+      "pos": 15,
+      "name": "Mark Fredmark",
+      "prize": 720
+     },
+     {
+      "pos": 16,
+      "name": "Karim Aouam",
+      "prize": 890
+     },
+     {
+      "pos": 17,
+      "name": "Laurent Degros",
+      "prize": 1660
+     },
+     {
+      "pos": 18,
+      "name": "Claude De Simpelaere",
+      "prize": 645
+     },
+     {
+      "pos": 19,
+      "name": "Sylvie Rohart",
+      "prize": 800
+     },
+     {
+      "pos": 20,
+      "name": "Jonkers Kevin",
+      "prize": 540
+     },
+     {
+      "pos": 21,
+      "name": "Giovanni Mavilio",
+      "prize": 800
+     },
+     {
+      "pos": 22,
+      "name": "Michael Arnold",
+      "prize": 645
+     },
+     {
+      "pos": 23,
+      "name": "Maxence Orlans",
+      "prize": 585
+     },
+     {
+      "pos": 24,
+      "name": "Valentin Tanski",
+      "prize": 720
+     },
+     {
+      "pos": 25,
+      "name": "Mohamed Gezaoui Azrak",
+      "prize": 540
+     },
+     {
+      "pos": 26,
+      "name": "Nicolas Lebon",
+      "prize": 33420
+     },
+     {
+      "pos": 27,
+      "name": "Benjamin Maassen",
+      "prize": 585
+     },
+     {
+      "pos": 28,
+      "name": "Julien Etheve",
+      "prize": 585
+     },
+     {
+      "pos": 29,
+      "name": "Frederic Peterges",
+      "prize": 500
+     },
+     {
+      "pos": 30,
+      "name": "Vanessa Ponchant",
+      "prize": 540
+     },
+     {
+      "pos": 31,
+      "name": "Jules Naessens",
+      "prize": 540
+     },
+     {
+      "pos": 32,
+      "name": "Nicolas Fridman",
+      "prize": 645
+     },
+     {
+      "pos": 33,
+      "name": "Jimmy Praet",
+      "prize": 585
+     },
+     {
+      "pos": 34,
+      "name": "Eric Boge",
+      "prize": 1250
+     },
+     {
+      "pos": 35,
+      "name": "Alexandre Mebs",
+      "prize": 540
+     },
+     {
+      "pos": 36,
+      "name": "Christoph Zimmermann",
+      "prize": 645
+     },
+     {
+      "pos": 37,
+      "name": "Adil Elmazli",
+      "prize": 800
+     },
+     {
+      "pos": 38,
+      "name": "Sion Madar",
+      "prize": 585
+     },
+     {
+      "pos": 39,
+      "name": "Natascha Zijlstra",
+      "prize": 585
+     },
+     {
+      "pos": 40,
+      "name": "Papa Joe",
+      "prize": 500
+     },
+     {
+      "pos": 41,
+      "name": "Mark Voges",
+      "prize": 645
+     },
+     {
+      "pos": 42,
+      "name": "Frederic Madeleine",
+      "prize": 540
+     },
+     {
+      "pos": 43,
+      "name": "Matrix",
+      "prize": 990
+     },
+     {
+      "pos": 44,
+      "name": "Gerard Pietrzyk",
+      "prize": 1940
+     },
+     {
+      "pos": 45,
+      "name": "Pudi",
+      "prize": 540
+     },
+     {
+      "pos": 46,
+      "name": "Sean Wuyts",
+      "prize": 1110
+     },
+     {
+      "pos": 47,
+      "name": "Kristof Huys",
+      "prize": 500
+     },
+     {
+      "pos": 48,
+      "name": "Tarek Bekkai",
+      "prize": 540
+     },
+     {
+      "pos": 49,
+      "name": "Jonathan Chaumeau",
+      "prize": 6740
+     },
+     {
+      "pos": 50,
+      "name": "Jean Vandendooren",
+      "prize": 500
+     },
+     {
+      "pos": 51,
+      "name": "Blearte Durmishaj",
+      "prize": 720
+     },
+     {
+      "pos": 52,
+      "name": "Marc Franchi",
+      "prize": 500
+     },
+     {
+      "pos": 53,
+      "name": "The Eagles",
+      "prize": 720
+     },
+     {
+      "pos": 54,
+      "name": "Samuel Colin",
+      "prize": 540
+     },
+     {
+      "pos": 55,
+      "name": "Jody Hanegraaf",
+      "prize": 540
+     },
+     {
+      "pos": 56,
+      "name": "Tsering Phurbu Tsering",
+      "prize": 585
+     },
+     {
+      "pos": 57,
+      "name": "R T",
+      "prize": 15600
+     },
+     {
+      "pos": 58,
+      "name": "Rudy Rohart",
+      "prize": 645
+     },
+     {
+      "pos": 59,
+      "name": "Sébastien Huet",
+      "prize": 500
+     },
+     {
+      "pos": 60,
+      "name": "Franck Rene",
+      "prize": 1940
+     },
+     {
+      "pos": 61,
+      "name": "Damien Calando",
+      "prize": 890
+     },
+     {
+      "pos": 62,
+      "name": "Nickey Heeren",
+      "prize": 500
+     },
+     {
+      "pos": 63,
+      "name": "Gregory Remy",
+      "prize": 500
+     },
+     {
+      "pos": 64,
+      "name": "Emile Van Irsen",
+      "prize": 540
+     },
+     {
+      "pos": 65,
+      "name": "Simon Ebhomeya",
+      "prize": 645
+     },
+     {
+      "pos": 66,
+      "name": "Tore Hillesvik Amdam",
+      "prize": 500
+     },
+     {
+      "pos": 67,
+      "name": "Ludovic Lefer",
+      "prize": 540
+     },
+     {
+      "pos": 68,
+      "name": "Boris Terzic",
+      "prize": 3280
+     },
+     {
+      "pos": 69,
+      "name": "Bjoern Tvedt",
+      "prize": 585
+     },
+     {
+      "pos": 70,
+      "name": "Stephane Seredynski",
+      "prize": 500
+     },
+     {
+      "pos": 71,
+      "name": "Joachim Vermeersch",
+      "prize": 1250
+     },
+     {
+      "pos": 72,
+      "name": "Mohamed Hammouti",
+      "prize": 540
+     },
+     {
+      "pos": 73,
+      "name": "Amand Gillade",
+      "prize": 720
+     },
+     {
+      "pos": 74,
+      "name": "Kevin Laplace",
+      "prize": 500
+     },
+     {
+      "pos": 75,
+      "name": "Sean Zamanian",
+      "prize": 800
+     },
+     {
+      "pos": 76,
+      "name": "King Draga",
+      "prize": 500
+     },
+     {
+      "pos": 77,
+      "name": "Konrad Frank",
+      "prize": 500
+     },
+     {
+      "pos": 78,
+      "name": "Olivier Muhire",
+      "prize": 500
+     },
+     {
+      "pos": 79,
+      "name": "Marinus Willemse",
+      "prize": 500
+     },
+     {
+      "pos": 80,
+      "name": "Joao Ribeiro Bacelar",
+      "prize": 500
+     },
+     {
+      "pos": 81,
+      "name": "Maxime Groud",
+      "prize": 500
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:26.083Z",
     "final": true
    },
    "archived": true
@@ -592,7 +1998,34 @@
     "entries": 22,
     "prizePool": 2420,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-20T12:30:18.137Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Hicham Benhayoune",
+      "prize": 220
+     },
+     {
+      "pos": 2,
+      "name": "Kay Fjeldstad",
+      "prize": 1
+     },
+     {
+      "pos": 4,
+      "name": "Tom Triepels",
+      "prize": 1
+     },
+     {
+      "pos": 6,
+      "name": "SuperSuper",
+      "prize": 1
+     },
+     {
+      "pos": 7,
+      "name": "Steven Rothheut",
+      "prize": 1
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:25.456Z",
     "final": true
    }
   },
@@ -621,7 +2054,189 @@
     "entries": 238,
     "prizePool": 306810,
     "lastUpdate": "2026-12-19T03:33:13",
-    "fetchedAt": "2026-12-20T12:30:19.040Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Fabien Visse",
+      "prize": 890
+     },
+     {
+      "pos": 2,
+      "name": "Wuen-Tse Chang",
+      "prize": 2680
+     },
+     {
+      "pos": 3,
+      "name": "Hovsep Tsaturyan",
+      "prize": 990
+     },
+     {
+      "pos": 4,
+      "name": "Mathieu Raibaud",
+      "prize": 720
+     },
+     {
+      "pos": 5,
+      "name": "Onno Van Lier",
+      "prize": 800
+     },
+     {
+      "pos": 6,
+      "name": "Hacine Chatteur",
+      "prize": 720
+     },
+     {
+      "pos": 7,
+      "name": "Cedric Huysmans",
+      "prize": 890
+     },
+     {
+      "pos": 8,
+      "name": "Killcut",
+      "prize": 800
+     },
+     {
+      "pos": 9,
+      "name": "Farukh Tach",
+      "prize": 2680
+     },
+     {
+      "pos": 10,
+      "name": "Nicola Gaillet",
+      "prize": 500
+     },
+     {
+      "pos": 11,
+      "name": "Nathan Bilijam",
+      "prize": 720
+     },
+     {
+      "pos": 12,
+      "name": "Heisenberg",
+      "prize": 585
+     },
+     {
+      "pos": 13,
+      "name": "Victor Kuyl",
+      "prize": 540
+     },
+     {
+      "pos": 14,
+      "name": "Henrica Van Wordragen",
+      "prize": 500
+     },
+     {
+      "pos": 15,
+      "name": "Axel Ben Hamou",
+      "prize": 540
+     },
+     {
+      "pos": 16,
+      "name": "Aksel Aygun",
+      "prize": 540
+     },
+     {
+      "pos": 17,
+      "name": "Samuel Bovy",
+      "prize": 585
+     },
+     {
+      "pos": 18,
+      "name": "Ryad Azazi",
+      "prize": 720
+     },
+     {
+      "pos": 19,
+      "name": "Ole Eidsheim",
+      "prize": 540
+     },
+     {
+      "pos": 20,
+      "name": "Theo",
+      "prize": 890
+     },
+     {
+      "pos": 21,
+      "name": "Wijnand Wieling",
+      "prize": 500
+     },
+     {
+      "pos": 22,
+      "name": "Alexis Court",
+      "prize": 540
+     },
+     {
+      "pos": 23,
+      "name": "Ricardo Abma",
+      "prize": 720
+     },
+     {
+      "pos": 24,
+      "name": "Gil Bonvini",
+      "prize": 1250
+     },
+     {
+      "pos": 25,
+      "name": "AL",
+      "prize": 500
+     },
+     {
+      "pos": 26,
+      "name": "Sofian Slila",
+      "prize": 585
+     },
+     {
+      "pos": 27,
+      "name": "Max Dohme",
+      "prize": 500
+     },
+     {
+      "pos": 28,
+      "name": "Frederic Ogorzaly",
+      "prize": 500
+     },
+     {
+      "pos": 29,
+      "name": "Joker",
+      "prize": 540
+     },
+     {
+      "pos": 30,
+      "name": "Miss Parker",
+      "prize": 540
+     },
+     {
+      "pos": 31,
+      "name": "Vincenzo Tarantino",
+      "prize": 500
+     },
+     {
+      "pos": 32,
+      "name": "Farid Azarkan",
+      "prize": 540
+     },
+     {
+      "pos": 33,
+      "name": "Gabin Nicolas",
+      "prize": 800
+     },
+     {
+      "pos": 34,
+      "name": "Jean-Baptiste Di Vaira",
+      "prize": 800
+     },
+     {
+      "pos": 35,
+      "name": "Yassine Amir",
+      "prize": 540
+     },
+     {
+      "pos": 36,
+      "name": "Sebastien Hebette",
+      "prize": 540
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:26.369Z",
     "final": true
    }
   },
@@ -641,7 +2256,1149 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T01:09:52",
-    "fetchedAt": "2026-12-21T09:11:45.824Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Francois Depasse",
+      "prize": 26250
+     },
+     {
+      "pos": 2,
+      "name": "Rosario Agosta",
+      "prize": 9910
+     },
+     {
+      "pos": 3,
+      "name": "Nicolas Lebon",
+      "prize": 33420
+     },
+     {
+      "pos": 4,
+      "name": "Farukh Tach",
+      "prize": 2680
+     },
+     {
+      "pos": 5,
+      "name": "Benjamin Narbonne",
+      "prize": 5260
+     },
+     {
+      "pos": 6,
+      "name": "Jonathan Felizietti",
+      "prize": 28250
+     },
+     {
+      "pos": 7,
+      "name": "Jeremi Pillault Angelier",
+      "prize": 3280
+     },
+     {
+      "pos": 8,
+      "name": "Boris Terzic",
+      "prize": 3280
+     },
+     {
+      "pos": 9,
+      "name": "Stelvio Iovine",
+      "prize": 4080
+     },
+     {
+      "pos": 10,
+      "name": "Jonathan Chaumeau",
+      "prize": 6740
+     },
+     {
+      "pos": 11,
+      "name": "R T",
+      "prize": 15600
+     },
+     {
+      "pos": 12,
+      "name": "Willem De Jong",
+      "prize": 12400
+     },
+     {
+      "pos": 13,
+      "name": "Sandro Pitzanti",
+      "prize": 2280
+     },
+     {
+      "pos": 14,
+      "name": "Ronnie Mohan",
+      "prize": 2280
+     },
+     {
+      "pos": 15,
+      "name": "Wuen-Tse Chang",
+      "prize": 2680
+     },
+     {
+      "pos": 16,
+      "name": "Gerard Pietrzyk",
+      "prize": 1940
+     },
+     {
+      "pos": 17,
+      "name": "Franck Rene",
+      "prize": 1940
+     },
+     {
+      "pos": 18,
+      "name": "Antonino Guida",
+      "prize": 1660
+     },
+     {
+      "pos": 19,
+      "name": "Everardus Zwartjens",
+      "prize": 1660
+     },
+     {
+      "pos": 20,
+      "name": "Laurent Degros",
+      "prize": 1660
+     },
+     {
+      "pos": 21,
+      "name": "Simon Delhuille",
+      "prize": 1420
+     },
+     {
+      "pos": 22,
+      "name": "David Debue",
+      "prize": 1420
+     },
+     {
+      "pos": 23,
+      "name": "Kamel Djemai",
+      "prize": 1420
+     },
+     {
+      "pos": 24,
+      "name": "Eric Boge",
+      "prize": 1250
+     },
+     {
+      "pos": 25,
+      "name": "Kulasek Jean",
+      "prize": 1250
+     },
+     {
+      "pos": 26,
+      "name": "Joachim Vermeersch",
+      "prize": 1250
+     },
+     {
+      "pos": 27,
+      "name": "Gil Bonvini",
+      "prize": 1250
+     },
+     {
+      "pos": 28,
+      "name": "Sean Wuyts",
+      "prize": 1110
+     },
+     {
+      "pos": 29,
+      "name": "Steven Krzonkalla",
+      "prize": 1110
+     },
+     {
+      "pos": 30,
+      "name": "Lorenzo Furia",
+      "prize": 1110
+     },
+     {
+      "pos": 31,
+      "name": "Nessym Guetat",
+      "prize": 1110
+     },
+     {
+      "pos": 32,
+      "name": "Eric Mangeard",
+      "prize": 990
+     },
+     {
+      "pos": 33,
+      "name": "Matrix",
+      "prize": 990
+     },
+     {
+      "pos": 34,
+      "name": "Nathanael Mizrah",
+      "prize": 990
+     },
+     {
+      "pos": 35,
+      "name": "Steven Rothheut",
+      "prize": 990
+     },
+     {
+      "pos": 36,
+      "name": "Hovsep Tsaturyan",
+      "prize": 990
+     },
+     {
+      "pos": 37,
+      "name": "Herve Monneau",
+      "prize": 990
+     },
+     {
+      "pos": 38,
+      "name": "Yves Senterre",
+      "prize": 990
+     },
+     {
+      "pos": 39,
+      "name": "Kevin Duhem",
+      "prize": 990
+     },
+     {
+      "pos": 40,
+      "name": "Filip Debaedts",
+      "prize": 890
+     },
+     {
+      "pos": 41,
+      "name": "Karim Aouam",
+      "prize": 890
+     },
+     {
+      "pos": 42,
+      "name": "Theo",
+      "prize": 890
+     },
+     {
+      "pos": 43,
+      "name": "Levent Efe",
+      "prize": 890
+     },
+     {
+      "pos": 44,
+      "name": "Pieterjan Nonneman",
+      "prize": 890
+     },
+     {
+      "pos": 45,
+      "name": "Tom Seck",
+      "prize": 890
+     },
+     {
+      "pos": 46,
+      "name": "Benoit De Simone",
+      "prize": 890
+     },
+     {
+      "pos": 47,
+      "name": "Somsong Intharanop",
+      "prize": 890
+     },
+     {
+      "pos": 48,
+      "name": "Kobe",
+      "prize": 890
+     },
+     {
+      "pos": 49,
+      "name": "Cedric Huysmans",
+      "prize": 890
+     },
+     {
+      "pos": 50,
+      "name": "Jonathan Firmin",
+      "prize": 890
+     },
+     {
+      "pos": 51,
+      "name": "Jerry Martin",
+      "prize": 890
+     },
+     {
+      "pos": 52,
+      "name": "Damien Calando",
+      "prize": 890
+     },
+     {
+      "pos": 53,
+      "name": "Sebastian Meesters",
+      "prize": 890
+     },
+     {
+      "pos": 54,
+      "name": "Alessandro Buzon",
+      "prize": 890
+     },
+     {
+      "pos": 55,
+      "name": "Fabien Visse",
+      "prize": 890
+     },
+     {
+      "pos": 56,
+      "name": "Giovanni Mavilio",
+      "prize": 800
+     },
+     {
+      "pos": 57,
+      "name": "Sean Zamanian",
+      "prize": 800
+     },
+     {
+      "pos": 58,
+      "name": "Dennis Lavigne",
+      "prize": 800
+     },
+     {
+      "pos": 59,
+      "name": "Harun Karakus",
+      "prize": 800
+     },
+     {
+      "pos": 60,
+      "name": "Sylvie Rohart",
+      "prize": 800
+     },
+     {
+      "pos": 61,
+      "name": "Adil Elmazli",
+      "prize": 800
+     },
+     {
+      "pos": 62,
+      "name": "Onno Van Lier",
+      "prize": 800
+     },
+     {
+      "pos": 63,
+      "name": "Jhonn Lienard",
+      "prize": 800
+     },
+     {
+      "pos": 64,
+      "name": "Kay Fjeldstad",
+      "prize": 800
+     },
+     {
+      "pos": 65,
+      "name": "Killcut",
+      "prize": 800
+     },
+     {
+      "pos": 66,
+      "name": "Jean-Baptiste Di Vaira",
+      "prize": 800
+     },
+     {
+      "pos": 67,
+      "name": "Myza",
+      "prize": 800
+     },
+     {
+      "pos": 68,
+      "name": "Matthias Gude",
+      "prize": 800
+     },
+     {
+      "pos": 69,
+      "name": "Gabin Nicolas",
+      "prize": 800
+     },
+     {
+      "pos": 70,
+      "name": "Noud Bemelen",
+      "prize": 800
+     },
+     {
+      "pos": 71,
+      "name": "Miguel Coussement",
+      "prize": 800
+     },
+     {
+      "pos": 72,
+      "name": "Leroy Van Der Weert",
+      "prize": 720
+     },
+     {
+      "pos": 73,
+      "name": "Mickael Vieira",
+      "prize": 720
+     },
+     {
+      "pos": 74,
+      "name": "Barham Majid",
+      "prize": 720
+     },
+     {
+      "pos": 75,
+      "name": "Pierre Fesler",
+      "prize": 720
+     },
+     {
+      "pos": 76,
+      "name": "Mark Fredmark",
+      "prize": 720
+     },
+     {
+      "pos": 77,
+      "name": "Sajjad Miah",
+      "prize": 720
+     },
+     {
+      "pos": 78,
+      "name": "Ryad Azazi",
+      "prize": 720
+     },
+     {
+      "pos": 79,
+      "name": "Ricardo Abma",
+      "prize": 720
+     },
+     {
+      "pos": 80,
+      "name": "Dylan Dereuddre",
+      "prize": 720
+     },
+     {
+      "pos": 81,
+      "name": "Amand Gillade",
+      "prize": 720
+     },
+     {
+      "pos": 82,
+      "name": "Marco Guldenaar",
+      "prize": 720
+     },
+     {
+      "pos": 83,
+      "name": "Blearte Durmishaj",
+      "prize": 720
+     },
+     {
+      "pos": 84,
+      "name": "Roger Edain",
+      "prize": 720
+     },
+     {
+      "pos": 85,
+      "name": "Hacine Chatteur",
+      "prize": 720
+     },
+     {
+      "pos": 86,
+      "name": "Jonathan Dartevelle",
+      "prize": 720
+     },
+     {
+      "pos": 87,
+      "name": "C.M",
+      "prize": 720
+     },
+     {
+      "pos": 88,
+      "name": "Angelo Mantegna",
+      "prize": 720
+     },
+     {
+      "pos": 89,
+      "name": "Layslight",
+      "prize": 720
+     },
+     {
+      "pos": 90,
+      "name": "Nathan Bilijam",
+      "prize": 720
+     },
+     {
+      "pos": 91,
+      "name": "Thomas Narbonne",
+      "prize": 720
+     },
+     {
+      "pos": 92,
+      "name": "Mathieu Raibaud",
+      "prize": 720
+     },
+     {
+      "pos": 93,
+      "name": "The Eagles",
+      "prize": 720
+     },
+     {
+      "pos": 94,
+      "name": "Alain Fleurent",
+      "prize": 720
+     },
+     {
+      "pos": 95,
+      "name": "Valentin Tanski",
+      "prize": 720
+     },
+     {
+      "pos": 96,
+      "name": "Yves Terrier",
+      "prize": 645
+     },
+     {
+      "pos": 97,
+      "name": "Stephane Garcia",
+      "prize": 645
+     },
+     {
+      "pos": 98,
+      "name": "Michael Richardon",
+      "prize": 645
+     },
+     {
+      "pos": 99,
+      "name": "Abdel le Belge",
+      "prize": 645
+     },
+     {
+      "pos": 100,
+      "name": "Charles Van Den Brink",
+      "prize": 645
+     },
+     {
+      "pos": 101,
+      "name": "Nicolas Fridman",
+      "prize": 645
+     },
+     {
+      "pos": 102,
+      "name": "famajoco",
+      "prize": 645
+     },
+     {
+      "pos": 103,
+      "name": "Mark Voges",
+      "prize": 645
+     },
+     {
+      "pos": 104,
+      "name": "Davy Jones",
+      "prize": 645
+     },
+     {
+      "pos": 105,
+      "name": "Claude De Simpelaere",
+      "prize": 645
+     },
+     {
+      "pos": 106,
+      "name": "Ck.One",
+      "prize": 645
+     },
+     {
+      "pos": 107,
+      "name": "Samir Simmou",
+      "prize": 645
+     },
+     {
+      "pos": 108,
+      "name": "Joel Timmermans",
+      "prize": 645
+     },
+     {
+      "pos": 109,
+      "name": "Rudy Rohart",
+      "prize": 645
+     },
+     {
+      "pos": 110,
+      "name": "Mathieu Gallois",
+      "prize": 645
+     },
+     {
+      "pos": 111,
+      "name": "Giovanni Di Fato",
+      "prize": 645
+     },
+     {
+      "pos": 112,
+      "name": "Claudio Tullii",
+      "prize": 645
+     },
+     {
+      "pos": 113,
+      "name": "Christoph Zimmermann",
+      "prize": 645
+     },
+     {
+      "pos": 114,
+      "name": "Michael Arnold",
+      "prize": 645
+     },
+     {
+      "pos": 115,
+      "name": "Tim Boesmans",
+      "prize": 645
+     },
+     {
+      "pos": 116,
+      "name": "Bacho76",
+      "prize": 645
+     },
+     {
+      "pos": 117,
+      "name": "Jason Granata",
+      "prize": 645
+     },
+     {
+      "pos": 118,
+      "name": "Simon Ebhomeya",
+      "prize": 645
+     },
+     {
+      "pos": 119,
+      "name": "Nicola Di Fazio",
+      "prize": 645
+     },
+     {
+      "pos": 120,
+      "name": "Jimmy Praet",
+      "prize": 585
+     },
+     {
+      "pos": 121,
+      "name": "Maxime Landerieux",
+      "prize": 585
+     },
+     {
+      "pos": 122,
+      "name": "Heisenberg",
+      "prize": 585
+     },
+     {
+      "pos": 123,
+      "name": "Wijnand Sloos",
+      "prize": 585
+     },
+     {
+      "pos": 124,
+      "name": "Benjamin Maassen",
+      "prize": 585
+     },
+     {
+      "pos": 125,
+      "name": "Hichem El Hammouchi",
+      "prize": 585
+     },
+     {
+      "pos": 126,
+      "name": "Sion Madar",
+      "prize": 585
+     },
+     {
+      "pos": 127,
+      "name": "Bjoern Tvedt",
+      "prize": 585
+     },
+     {
+      "pos": 128,
+      "name": "Gael Lesage",
+      "prize": 585
+     },
+     {
+      "pos": 129,
+      "name": "Lagdar Sadoudi",
+      "prize": 585
+     },
+     {
+      "pos": 130,
+      "name": "Laurent Chiaramonte",
+      "prize": 585
+     },
+     {
+      "pos": 131,
+      "name": "Thomas Barbier",
+      "prize": 585
+     },
+     {
+      "pos": 132,
+      "name": "Picsou",
+      "prize": 585
+     },
+     {
+      "pos": 133,
+      "name": "Samuel Bovy",
+      "prize": 585
+     },
+     {
+      "pos": 134,
+      "name": "Sofian Slila",
+      "prize": 585
+     },
+     {
+      "pos": 135,
+      "name": "Abo Xalo",
+      "prize": 585
+     },
+     {
+      "pos": 136,
+      "name": "Natascha Zijlstra",
+      "prize": 585
+     },
+     {
+      "pos": 137,
+      "name": "Tsering Phurbu Tsering",
+      "prize": 585
+     },
+     {
+      "pos": 138,
+      "name": "Francis Gaspard",
+      "prize": 585
+     },
+     {
+      "pos": 139,
+      "name": "Julien Etheve",
+      "prize": 585
+     },
+     {
+      "pos": 140,
+      "name": "Stefan Beyer",
+      "prize": 585
+     },
+     {
+      "pos": 141,
+      "name": "Maxence Orlans",
+      "prize": 585
+     },
+     {
+      "pos": 142,
+      "name": "Daniel Domb",
+      "prize": 585
+     },
+     {
+      "pos": 143,
+      "name": "Eddy Sebastianutti",
+      "prize": 585
+     },
+     {
+      "pos": 144,
+      "name": "Aksel Aygun",
+      "prize": 540
+     },
+     {
+      "pos": 145,
+      "name": "Simon Vleminckx",
+      "prize": 540
+     },
+     {
+      "pos": 146,
+      "name": "Frederic Madeleine",
+      "prize": 540
+     },
+     {
+      "pos": 147,
+      "name": "Sebastien Hebette",
+      "prize": 540
+     },
+     {
+      "pos": 148,
+      "name": "Farid Azarkan",
+      "prize": 540
+     },
+     {
+      "pos": 149,
+      "name": "Axel Ben Hamou",
+      "prize": 540
+     },
+     {
+      "pos": 150,
+      "name": "Miss Parker",
+      "prize": 540
+     },
+     {
+      "pos": 151,
+      "name": "Philippe Cocquyt",
+      "prize": 540
+     },
+     {
+      "pos": 152,
+      "name": "Sabahattin Kokturk",
+      "prize": 540
+     },
+     {
+      "pos": 153,
+      "name": "Alexis Court",
+      "prize": 540
+     },
+     {
+      "pos": 154,
+      "name": "Vanessa Ponchant",
+      "prize": 540
+     },
+     {
+      "pos": 155,
+      "name": "Ralph Martinetti",
+      "prize": 540
+     },
+     {
+      "pos": 156,
+      "name": "Jules Naessens",
+      "prize": 540
+     },
+     {
+      "pos": 157,
+      "name": "Alexandre Mebs",
+      "prize": 540
+     },
+     {
+      "pos": 158,
+      "name": "Jamis Martinelli",
+      "prize": 540
+     },
+     {
+      "pos": 159,
+      "name": "Lorenzo Di Benedetto",
+      "prize": 540
+     },
+     {
+      "pos": 160,
+      "name": "Mario Laterza",
+      "prize": 540
+     },
+     {
+      "pos": 161,
+      "name": "Victor Kuyl",
+      "prize": 540
+     },
+     {
+      "pos": 162,
+      "name": "Jason Thonus",
+      "prize": 540
+     },
+     {
+      "pos": 163,
+      "name": "Tarek Bekkai",
+      "prize": 540
+     },
+     {
+      "pos": 164,
+      "name": "Ole Eidsheim",
+      "prize": 540
+     },
+     {
+      "pos": 165,
+      "name": "Pudi",
+      "prize": 540
+     },
+     {
+      "pos": 166,
+      "name": "Joker",
+      "prize": 540
+     },
+     {
+      "pos": 167,
+      "name": "David Konieczny",
+      "prize": 540
+     },
+     {
+      "pos": 168,
+      "name": "Yassine Amir",
+      "prize": 540
+     },
+     {
+      "pos": 169,
+      "name": "Stefan Albu",
+      "prize": 540
+     },
+     {
+      "pos": 170,
+      "name": "Ludovic Lefer",
+      "prize": 540
+     },
+     {
+      "pos": 171,
+      "name": "Mohamed Gezaoui Azrak",
+      "prize": 540
+     },
+     {
+      "pos": 172,
+      "name": "Jonkers Kevin",
+      "prize": 540
+     },
+     {
+      "pos": 173,
+      "name": "Jody Hanegraaf",
+      "prize": 540
+     },
+     {
+      "pos": 174,
+      "name": "Attila Toeroek",
+      "prize": 540
+     },
+     {
+      "pos": 175,
+      "name": "Heiko Emde",
+      "prize": 540
+     },
+     {
+      "pos": 176,
+      "name": "Wilhelmus Crolla",
+      "prize": 540
+     },
+     {
+      "pos": 177,
+      "name": "Samuel Colin",
+      "prize": 540
+     },
+     {
+      "pos": 178,
+      "name": "Gilles Guignard",
+      "prize": 540
+     },
+     {
+      "pos": 179,
+      "name": "Pascal Claes",
+      "prize": 540
+     },
+     {
+      "pos": 180,
+      "name": "Mohamed Hammouti",
+      "prize": 540
+     },
+     {
+      "pos": 181,
+      "name": "Emile Van Irsen",
+      "prize": 540
+     },
+     {
+      "pos": 182,
+      "name": "Nick Machon",
+      "prize": 540
+     },
+     {
+      "pos": 183,
+      "name": "Jorge Moraneros",
+      "prize": 540
+     },
+     {
+      "pos": 184,
+      "name": "Marcel",
+      "prize": 500
+     },
+     {
+      "pos": 185,
+      "name": "Vincenzo Tarantino",
+      "prize": 500
+     },
+     {
+      "pos": 186,
+      "name": "Maxime Groud",
+      "prize": 500
+     },
+     {
+      "pos": 187,
+      "name": "Luc Gillard",
+      "prize": 500
+     },
+     {
+      "pos": 188,
+      "name": "Ludo Schouwaerts",
+      "prize": 500
+     },
+     {
+      "pos": 189,
+      "name": "AL",
+      "prize": 500
+     },
+     {
+      "pos": 190,
+      "name": "Nickey Heeren",
+      "prize": 500
+     },
+     {
+      "pos": 191,
+      "name": "Henrica Van Wordragen",
+      "prize": 500
+     },
+     {
+      "pos": 192,
+      "name": "Wijnand Wieling",
+      "prize": 500
+     },
+     {
+      "pos": 193,
+      "name": "Frederic Peterges",
+      "prize": 500
+     },
+     {
+      "pos": 194,
+      "name": "Marinus Willemse",
+      "prize": 500
+     },
+     {
+      "pos": 195,
+      "name": "Damien Batot",
+      "prize": 500
+     },
+     {
+      "pos": 196,
+      "name": "Gregory Remy",
+      "prize": 500
+     },
+     {
+      "pos": 197,
+      "name": "Stephane Blaser",
+      "prize": 500
+     },
+     {
+      "pos": 198,
+      "name": "Baptiste Watrin",
+      "prize": 500
+     },
+     {
+      "pos": 199,
+      "name": "Konrad Frank",
+      "prize": 500
+     },
+     {
+      "pos": 200,
+      "name": "Benoit Coquette",
+      "prize": 500
+     },
+     {
+      "pos": 201,
+      "name": "Nicola Gaillet",
+      "prize": 500
+     },
+     {
+      "pos": 202,
+      "name": "Christian Staar",
+      "prize": 500
+     },
+     {
+      "pos": 203,
+      "name": "Patrick Prijot",
+      "prize": 500
+     },
+     {
+      "pos": 204,
+      "name": "Kristof Huys",
+      "prize": 500
+     },
+     {
+      "pos": 205,
+      "name": "Sébastien Huet",
+      "prize": 500
+     },
+     {
+      "pos": 206,
+      "name": "Marc Franchi",
+      "prize": 500
+     },
+     {
+      "pos": 207,
+      "name": "Jean Vandendooren",
+      "prize": 500
+     },
+     {
+      "pos": 208,
+      "name": "A.C",
+      "prize": 500
+     },
+     {
+      "pos": 209,
+      "name": "Tore Hillesvik Amdam",
+      "prize": 500
+     },
+     {
+      "pos": 210,
+      "name": "Philippe Caboni",
+      "prize": 500
+     },
+     {
+      "pos": 211,
+      "name": "SuperSuper",
+      "prize": 500
+     },
+     {
+      "pos": 212,
+      "name": "Damien Miesse",
+      "prize": 500
+     },
+     {
+      "pos": 213,
+      "name": "Stephane Seredynski",
+      "prize": 500
+     },
+     {
+      "pos": 214,
+      "name": "Max Dohme",
+      "prize": 500
+     },
+     {
+      "pos": 215,
+      "name": "Paul Chum",
+      "prize": 500
+     },
+     {
+      "pos": 216,
+      "name": "King Draga",
+      "prize": 500
+     },
+     {
+      "pos": 217,
+      "name": "Joao Ribeiro Bacelar",
+      "prize": 500
+     },
+     {
+      "pos": 218,
+      "name": "Kevin Laplace",
+      "prize": 500
+     },
+     {
+      "pos": 219,
+      "name": "Laurent Colet",
+      "prize": 500
+     },
+     {
+      "pos": 220,
+      "name": "Maurice Cohen",
+      "prize": 500
+     },
+     {
+      "pos": 221,
+      "name": "Frederic Ogorzaly",
+      "prize": 500
+     },
+     {
+      "pos": 222,
+      "name": "Olivier Muhire",
+      "prize": 500
+     },
+     {
+      "pos": 223,
+      "name": "Servane Barrault",
+      "prize": 500
+     },
+     {
+      "pos": 224,
+      "name": "Thomas Daix",
+      "prize": 500
+     },
+     {
+      "pos": 225,
+      "name": "Papa Joe",
+      "prize": 500
+     },
+     {
+      "pos": 226,
+      "name": "Vincenzo Malvetti",
+      "prize": 500
+     },
+     {
+      "pos": 227,
+      "name": "Jeremie Sugic",
+      "prize": 500
+     },
+     {
+      "pos": 228,
+      "name": "molenbeersel",
+      "prize": 500
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:26.706Z",
     "final": true
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -669,7 +3426,184 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T09:11:45.695Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Antonie Greitemann",
+      "prize": 330
+     },
+     {
+      "pos": 2,
+      "name": "The Eagles",
+      "prize": 1
+     },
+     {
+      "pos": 4,
+      "name": "Mark Voges",
+      "prize": 1
+     },
+     {
+      "pos": 5,
+      "name": "Layslight",
+      "prize": 1
+     },
+     {
+      "pos": 6,
+      "name": "Marcel",
+      "prize": 1
+     },
+     {
+      "pos": 7,
+      "name": "Anthony Deydier",
+      "prize": 1
+     },
+     {
+      "pos": 8,
+      "name": "Julien Pincemaille",
+      "prize": 1
+     },
+     {
+      "pos": 9,
+      "name": "Fabri Cardenia",
+      "prize": 1
+     },
+     {
+      "pos": 11,
+      "name": "Marlon Atallah",
+      "prize": 1
+     },
+     {
+      "pos": 17,
+      "name": "Sander Van Hattem",
+      "prize": 1
+     },
+     {
+      "pos": 19,
+      "name": "Ali Khadar",
+      "prize": 1
+     },
+     {
+      "pos": 21,
+      "name": "Christophe Staes",
+      "prize": 1
+     },
+     {
+      "pos": 26,
+      "name": "Stephane Seredynski",
+      "prize": 1
+     },
+     {
+      "pos": 28,
+      "name": "Mathieu Gallois",
+      "prize": 1
+     },
+     {
+      "pos": 31,
+      "name": "Giuseppe Parlagreco",
+      "prize": 1
+     },
+     {
+      "pos": 32,
+      "name": "Luke Molkenboer",
+      "prize": 1
+     },
+     {
+      "pos": 33,
+      "name": "Nathan Bilijam",
+      "prize": 1
+     },
+     {
+      "pos": 35,
+      "name": "Raffaello Di Benedetto",
+      "prize": 1
+     },
+     {
+      "pos": 37,
+      "name": "Joker",
+      "prize": 1
+     },
+     {
+      "pos": 40,
+      "name": "Alexis Mourier",
+      "prize": 1
+     },
+     {
+      "pos": 53,
+      "name": "Morgan Poisson",
+      "prize": 1
+     },
+     {
+      "pos": 54,
+      "name": "Fernando Pelicano",
+      "prize": 1
+     },
+     {
+      "pos": 59,
+      "name": "Nick Machon",
+      "prize": 1
+     },
+     {
+      "pos": 60,
+      "name": "Jeremie Sugic",
+      "prize": 1
+     },
+     {
+      "pos": 63,
+      "name": "Ambre Luciak",
+      "prize": 1
+     },
+     {
+      "pos": 65,
+      "name": "Li Chen",
+      "prize": 1
+     },
+     {
+      "pos": 66,
+      "name": "Pit Berends",
+      "prize": 1
+     },
+     {
+      "pos": 67,
+      "name": "Sherbil Mouche",
+      "prize": 1
+     },
+     {
+      "pos": 73,
+      "name": "Attila Toeroek",
+      "prize": 1
+     },
+     {
+      "pos": 77,
+      "name": "Erwin Van Den Berg",
+      "prize": 1
+     },
+     {
+      "pos": 94,
+      "name": "Juan Heutte",
+      "prize": 1
+     },
+     {
+      "pos": 97,
+      "name": "Ludwig Noel",
+      "prize": 1
+     },
+     {
+      "pos": 114,
+      "name": "Jeremie Verdonck",
+      "prize": 1
+     },
+     {
+      "pos": 132,
+      "name": "Jorge Moraneros",
+      "prize": 1
+     },
+     {
+      "pos": 149,
+      "name": "Hartmut Dettmar",
+      "prize": 1
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:26.951Z",
     "final": true
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -707,7 +3641,129 @@
     "entries": 215,
     "prizePool": 53492,
     "lastUpdate": "2026-12-20T01:04:08",
-    "fetchedAt": "2026-12-21T09:11:46.205Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Jusef Pahlewani Sarughieh",
+      "prize": 1442
+     },
+     {
+      "pos": 4,
+      "name": "Imad Moumen",
+      "prize": 8650
+     },
+     {
+      "pos": 5,
+      "name": "David Janssen",
+      "prize": 1270
+     },
+     {
+      "pos": 6,
+      "name": "Blearte Durmishaj",
+      "prize": 1880
+     },
+     {
+      "pos": 8,
+      "name": "Damien Podvin",
+      "prize": 3670
+     },
+     {
+      "pos": 12,
+      "name": "Farid Azarkan",
+      "prize": 800
+     },
+     {
+      "pos": 13,
+      "name": "SuperSuper",
+      "prize": 24375
+     },
+     {
+      "pos": 22,
+      "name": "Arnaud Danes",
+      "prize": 720
+     },
+     {
+      "pos": 24,
+      "name": "Jean-Baptiste Di Vaira",
+      "prize": 2390
+     },
+     {
+      "pos": 26,
+      "name": "famajoco",
+      "prize": 650
+     },
+     {
+      "pos": 27,
+      "name": "Achilles",
+      "prize": 1130
+     },
+     {
+      "pos": 28,
+      "name": "Christophe Staes",
+      "prize": 9400
+     },
+     {
+      "pos": 33,
+      "name": "Denneth Rodgers",
+      "prize": 720
+     },
+     {
+      "pos": 34,
+      "name": "Giovanni Ventura",
+      "prize": 800
+     },
+     {
+      "pos": 40,
+      "name": "Jimmy Praet",
+      "prize": 800
+     },
+     {
+      "pos": 42,
+      "name": "Geert Van Hoorn",
+      "prize": 600
+     },
+     {
+      "pos": 46,
+      "name": "Ck.One",
+      "prize": 1130
+     },
+     {
+      "pos": 47,
+      "name": "Alexis",
+      "prize": 600
+     },
+     {
+      "pos": 48,
+      "name": "Morgan Poisson",
+      "prize": 600
+     },
+     {
+      "pos": 49,
+      "name": "Noud Bemelen",
+      "prize": 650
+     },
+     {
+      "pos": 52,
+      "name": "Dominique Meyers",
+      "prize": 5000
+     },
+     {
+      "pos": 65,
+      "name": "Rene Walgraffe",
+      "prize": 1250
+     },
+     {
+      "pos": 67,
+      "name": "Jorge Moraneros",
+      "prize": 8400
+     },
+     {
+      "pos": 71,
+      "name": "Ludwig Noel",
+      "prize": 890
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:27.828Z",
     "final": true
    },
    "archived": true
@@ -737,7 +3793,79 @@
     "entries": 90,
     "prizePool": 7515,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T09:11:45.465Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Anatole Voluer",
+      "prize": 1700
+     },
+     {
+      "pos": 2,
+      "name": "Sion Madar",
+      "prize": 1250
+     },
+     {
+      "pos": 3,
+      "name": "Juan Heutte",
+      "prize": 925
+     },
+     {
+      "pos": 4,
+      "name": "Haavard Kalsaas",
+      "prize": 720
+     },
+     {
+      "pos": 5,
+      "name": "Jonathan Gniadek",
+      "prize": 580
+     },
+     {
+      "pos": 6,
+      "name": "Hovsep Tsaturyan",
+      "prize": 480
+     },
+     {
+      "pos": 7,
+      "name": "Alain Fleurent",
+      "prize": 400
+     },
+     {
+      "pos": 8,
+      "name": "Arthur Renaud",
+      "prize": 330
+     },
+     {
+      "pos": 9,
+      "name": "Noah Mangin",
+      "prize": 270
+     },
+     {
+      "pos": 10,
+      "name": "Raphael Rodts",
+      "prize": 230
+     },
+     {
+      "pos": 11,
+      "name": "Ole Eidsheim",
+      "prize": 230
+     },
+     {
+      "pos": 12,
+      "name": "Quentin Louppe",
+      "prize": 200
+     },
+     {
+      "pos": 13,
+      "name": "Henrica Van Wordragen",
+      "prize": 100
+     },
+     {
+      "pos": 14,
+      "name": "Theodoros Gaidartzis",
+      "prize": 100
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:27.871Z",
     "final": false
    }
   },
@@ -766,7 +3894,164 @@
     "entries": 215,
     "prizePool": 53492,
     "lastUpdate": "2026-12-21T02:03:37",
-    "fetchedAt": "2026-12-21T09:11:47.358Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Yannick Loddo",
+      "prize": 9935
+     },
+     {
+      "pos": 2,
+      "name": "Christophe Staes",
+      "prize": 9400
+     },
+     {
+      "pos": 3,
+      "name": "Jorge Moraneros",
+      "prize": 8400
+     },
+     {
+      "pos": 4,
+      "name": "Dominique Meyers",
+      "prize": 5000
+     },
+     {
+      "pos": 5,
+      "name": "SuperSuper",
+      "prize": 24375
+     },
+     {
+      "pos": 6,
+      "name": "Imad Moumen",
+      "prize": 8650
+     },
+     {
+      "pos": 7,
+      "name": "Kader Slila",
+      "prize": 5120
+     },
+     {
+      "pos": 8,
+      "name": "Blearte Durmishaj",
+      "prize": 1880
+     },
+     {
+      "pos": 9,
+      "name": "Jusef Pahlewani Sarughieh",
+      "prize": 1442
+     },
+     {
+      "pos": 10,
+      "name": "David Janssen",
+      "prize": 1270
+     },
+     {
+      "pos": 11,
+      "name": "Damien Podvin",
+      "prize": 3670
+     },
+     {
+      "pos": 12,
+      "name": "Achilles",
+      "prize": 1130
+     },
+     {
+      "pos": 13,
+      "name": "Ck.One",
+      "prize": 1130
+     },
+     {
+      "pos": 14,
+      "name": "Rene Walgraffe",
+      "prize": 1250
+     },
+     {
+      "pos": 15,
+      "name": "Mohamed Gezaoui Azrak",
+      "prize": 1000
+     },
+     {
+      "pos": 16,
+      "name": "Jean-Baptiste Di Vaira",
+      "prize": 2390
+     },
+     {
+      "pos": 17,
+      "name": "Ludwig Noel",
+      "prize": 890
+     },
+     {
+      "pos": 18,
+      "name": "Farid Azarkan",
+      "prize": 800
+     },
+     {
+      "pos": 19,
+      "name": "Jimmy Praet",
+      "prize": 800
+     },
+     {
+      "pos": 20,
+      "name": "Giovanni Ventura",
+      "prize": 800
+     },
+     {
+      "pos": 21,
+      "name": "Denneth Rodgers",
+      "prize": 720
+     },
+     {
+      "pos": 22,
+      "name": "Arnaud Danes",
+      "prize": 720
+     },
+     {
+      "pos": 23,
+      "name": "Franck Rene",
+      "prize": 720
+     },
+     {
+      "pos": 24,
+      "name": "Ahmed Berkani",
+      "prize": 650
+     },
+     {
+      "pos": 25,
+      "name": "famajoco",
+      "prize": 650
+     },
+     {
+      "pos": 26,
+      "name": "Abdel le Belge",
+      "prize": 650
+     },
+     {
+      "pos": 27,
+      "name": "Noud Bemelen",
+      "prize": 650
+     },
+     {
+      "pos": 28,
+      "name": "Farukh Tach",
+      "prize": 600
+     },
+     {
+      "pos": 29,
+      "name": "Alexis",
+      "prize": 600
+     },
+     {
+      "pos": 30,
+      "name": "Morgan Poisson",
+      "prize": 600
+     },
+     {
+      "pos": 31,
+      "name": "Geert Van Hoorn",
+      "prize": 600
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:28.075Z",
     "final": false
    },
    "archived": true
@@ -794,7 +4079,89 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T20:41:17",
-    "fetchedAt": "2026-12-21T09:11:47.521Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Nicolas Lebon",
+      "prize": 33420
+     },
+     {
+      "pos": 2,
+      "name": "Jonathan Felizietti",
+      "prize": 28250
+     },
+     {
+      "pos": 3,
+      "name": "Francois Depasse",
+      "prize": 26250
+     },
+     {
+      "pos": 4,
+      "name": "R T",
+      "prize": 15600
+     },
+     {
+      "pos": 5,
+      "name": "Willem De Jong",
+      "prize": 12400
+     },
+     {
+      "pos": 6,
+      "name": "Rosario Agosta",
+      "prize": 9910
+     },
+     {
+      "pos": 7,
+      "name": "Jonathan Chaumeau",
+      "prize": 6740
+     },
+     {
+      "pos": 8,
+      "name": "Benjamin Narbonne",
+      "prize": 5260
+     },
+     {
+      "pos": 9,
+      "name": "Stelvio Iovine",
+      "prize": 4080
+     },
+     {
+      "pos": 10,
+      "name": "Boris Terzic",
+      "prize": 3280
+     },
+     {
+      "pos": 11,
+      "name": "Jeremi Pillault Angelier",
+      "prize": 3280
+     },
+     {
+      "pos": 12,
+      "name": "Farukh Tach",
+      "prize": 2680
+     },
+     {
+      "pos": 13,
+      "name": "Wuen-Tse Chang",
+      "prize": 2680
+     },
+     {
+      "pos": 14,
+      "name": "Ronnie Mohan",
+      "prize": 2280
+     },
+     {
+      "pos": 15,
+      "name": "Sandro Pitzanti",
+      "prize": 2280
+     },
+     {
+      "pos": 16,
+      "name": "Gerard Pietrzyk",
+      "prize": 1940
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:28.159Z",
     "final": false
    },
    "archived": true
@@ -823,7 +4190,164 @@
     "entries": 216,
     "prizePool": 25400,
     "lastUpdate": "2026-12-21T00:57:43",
-    "fetchedAt": "2026-12-21T09:11:47.490Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "SBLSS",
+      "prize": 3420
+     },
+     {
+      "pos": 2,
+      "name": "Didier Declerck",
+      "prize": 2855
+     },
+     {
+      "pos": 3,
+      "name": "Stephane Seredynski",
+      "prize": 2385
+     },
+     {
+      "pos": 4,
+      "name": "AAlglatt",
+      "prize": 2345
+     },
+     {
+      "pos": 5,
+      "name": "David Maso",
+      "prize": 2190
+     },
+     {
+      "pos": 6,
+      "name": "Guy Radjiai",
+      "prize": 1080
+     },
+     {
+      "pos": 7,
+      "name": "Francois Pihard",
+      "prize": 915
+     },
+     {
+      "pos": 8,
+      "name": "Mark Fredmark",
+      "prize": 775
+     },
+     {
+      "pos": 9,
+      "name": "Emmanuel Poznanski",
+      "prize": 685
+     },
+     {
+      "pos": 10,
+      "name": "Emanuel Da Silva Rocha",
+      "prize": 605
+     },
+     {
+      "pos": 11,
+      "name": "Armel Dai",
+      "prize": 605
+     },
+     {
+      "pos": 12,
+      "name": "Valentin Mahaut",
+      "prize": 535
+     },
+     {
+      "pos": 13,
+      "name": "Mathias Pamart",
+      "prize": 535
+     },
+     {
+      "pos": 14,
+      "name": "Cecile Dell Agnola",
+      "prize": 475
+     },
+     {
+      "pos": 15,
+      "name": "Maxime Deffontaine",
+      "prize": 475
+     },
+     {
+      "pos": 16,
+      "name": "Haavard Kalsaas",
+      "prize": 425
+     },
+     {
+      "pos": 17,
+      "name": "Mohamed Ishak",
+      "prize": 425
+     },
+     {
+      "pos": 18,
+      "name": "Ryad Azazi",
+      "prize": 380
+     },
+     {
+      "pos": 19,
+      "name": "Yasmina Makhlouf",
+      "prize": 380
+     },
+     {
+      "pos": 20,
+      "name": "Robin Coolen",
+      "prize": 380
+     },
+     {
+      "pos": 21,
+      "name": "Stephane Meo",
+      "prize": 350
+     },
+     {
+      "pos": 22,
+      "name": "Alessia Teppa",
+      "prize": 350
+     },
+     {
+      "pos": 23,
+      "name": "Aurel",
+      "prize": 350
+     },
+     {
+      "pos": 24,
+      "name": "Matrix",
+      "prize": 320
+     },
+     {
+      "pos": 25,
+      "name": "Myza",
+      "prize": 320
+     },
+     {
+      "pos": 26,
+      "name": "Dean Bartusek",
+      "prize": 320
+     },
+     {
+      "pos": 27,
+      "name": "Stephane Josephy",
+      "prize": 320
+     },
+     {
+      "pos": 28,
+      "name": "Sebastien Lecomte",
+      "prize": 300
+     },
+     {
+      "pos": 29,
+      "name": "Laurie Parmentier",
+      "prize": 300
+     },
+     {
+      "pos": 30,
+      "name": "Michael Devillet",
+      "prize": 300
+     },
+     {
+      "pos": 31,
+      "name": "Muhidin Sarajlic",
+      "prize": 300
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:29.380Z",
     "final": false
    },
    "archived": true
@@ -853,7 +4377,29 @@
     "entries": 27,
     "prizePool": 2255,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T09:11:47.750Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Hicham Benhayoune",
+      "prize": 900
+     },
+     {
+      "pos": 2,
+      "name": "Espen Hammersvik",
+      "prize": 680
+     },
+     {
+      "pos": 3,
+      "name": "Joel Even",
+      "prize": 450
+     },
+     {
+      "pos": 4,
+      "name": "Eric Goffin",
+      "prize": 225
+     }
+    ],
+    "fetchedAt": "2026-12-21T09:16:29.181Z",
     "final": false
    }
   },

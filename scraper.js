@@ -240,8 +240,8 @@ async function fetchBlinds(id) {
 }
 
 // ---------- résultats ----------
-// Page /fr/ranking/result/details/<lieu>?ticketId=<id> : entrées, prize pool, joueurs restants.
-// On ne garde que ce résumé (pas les noms des joueurs) ; la liste complète reste sur le site du Circus.
+// Page /fr/ranking/result/details/<lieu>?ticketId=<id> : entrées, prize pool, joueurs restants,
+// et les places payées (place, nom, gain). Les joueurs éliminés sans gain ne sont pas gardés.
 const resultsUrl = (venue, id) => `${BASE}/fr/ranking/result/details/${VENUES[venue] ?? venue}?ticketId=${id}`;
 
 function parseResults(html) {
@@ -249,12 +249,21 @@ function parseResults(html) {
   const st = html.match(/results-detail__stat">\s*<strong>(\d+)<\/strong>\s*<span>\s*\/\s*(\d+)/);
   const pp = html.match(/Prize pool\s*:\s*<\/strong>\s*<span class="price__integer">([^<]*)</);
   const up = html.match(/results-detail__updated">[\s\S]*?<time datetime="([^"]+)"/);
+  const body = (html.match(/<tbody>([\s\S]*?)<\/tbody>/) || [])[1] || '';
+  const paid = [];
+  for (const tr of body.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const c = [...tr[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map((m) => strip(m[1]));
+    const prize = c.length >= 5 && /\d/.test(c[4]) ? money(c[4]) : null;
+    if (prize) paid.push({ pos: Number(c[0]) || null, name: c[1], prize });
+  }
+  paid.sort((a, b) => (a.pos ?? 1e9) - (b.pos ?? 1e9));
   return {
     available: true,
     remaining: st ? Number(st[1]) : null,
     entries: st ? Number(st[2]) : null,
     prizePool: pp ? money(pp[1]) : null,
     lastUpdate: up ? up[1] : null,
+    paid,
   };
 }
 
@@ -266,13 +275,16 @@ async function updateResults(venue, r) {
   const todo = r.events.filter((e) => {
     if (!e.start) return false;
     const t = new Date(e.start).getTime();
-    return t < now && now - t < 7 * 864e5 && !e.results?.final;
+    if (t > now) return false;
+    if (now - t < 7 * 864e5 && !e.results?.final) return true;
+    // rattrapage : résultats déjà lus avant l'ajout des places payées (30 derniers jours)
+    return now - t < 30 * 864e5 && e.results?.available && !Array.isArray(e.results.paid);
   });
   await pool(todo, 4, async (e) => {
     try {
       const res = parseResults(await get(resultsUrl(venue, e.id)));
       res.fetchedAt = new Date().toISOString();
-      res.final = now - new Date(e.start).getTime() > 36 * 3600e3;
+      res.final = e.results?.final || now - new Date(e.start).getTime() > 36 * 3600e3;
       e.results = res;
     } catch { /* on réessaiera à la prochaine synchro */ }
   });
