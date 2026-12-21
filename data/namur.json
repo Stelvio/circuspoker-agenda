@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-21T15:00:46.068Z",
+ "updatedAt": "2026-12-21T19:01:06.431Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 17,
- "detailsFetched": 3,
- "detailsReused": 100,
+ "requests": 19,
+ "detailsFetched": 4,
+ "detailsReused": 99,
  "count": 133,
  "expected": 103,
  "events": [
@@ -4051,7 +4051,7 @@
       "prize": 600
      }
     ],
-    "fetchedAt": "2026-12-21T15:00:47.587Z",
+    "fetchedAt": "2026-12-21T19:01:08.069Z",
     "final": false
    },
    "archived": true
@@ -4161,7 +4161,7 @@
       "prize": 1940
      }
     ],
-    "fetchedAt": "2026-12-21T15:00:47.492Z",
+    "fetchedAt": "2026-12-21T19:01:07.739Z",
     "final": false
    },
    "archived": true
@@ -4347,7 +4347,7 @@
       "prize": 300
      }
     ],
-    "fetchedAt": "2026-12-21T15:00:47.915Z",
+    "fetchedAt": "2026-12-21T19:01:08.223Z",
     "final": false
    },
    "archived": true
@@ -4399,7 +4399,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2026-12-21T15:00:47.608Z",
+    "fetchedAt": "2026-12-21T19:01:07.980Z",
     "final": false
    }
   },
@@ -4414,13 +4414,23 @@
    "listSig": "#Circus Monday - Double Chance - Self-Deal|#E02125|lun. 21.12 | 18:00|1000|30|Texas Hold em No Limit|false",
    "start": "2026-12-21T18:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 1000,
+   "prizePool": 1815,
    "startingStack": 25000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/844e007c-548f-c4f9-0609-3a23f1443fb7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/844e007c-548f-c4f9-0609-3a23f1443fb7"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/844e007c-548f-c4f9-0609-3a23f1443fb7",
+   "results": {
+    "available": true,
+    "remaining": 64,
+    "entries": 66,
+    "prizePool": 1815,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-21T19:01:09.068Z",
+    "final": false
+   }
   },
   {
    "id": "cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
