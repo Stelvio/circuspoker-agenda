@@ -45,7 +45,7 @@ a.btn.primary { color: #fff; }
 .progress .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .25s; }
 
 /* barre collante (en-tête + outils) puis bandeau compact : casino + chiffres */
-.sticky { position: sticky; top: 0; z-index: 20; background: rgba(13,20,18,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.sticky { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
 .sticky .top { position: static; border-bottom: 0; background: none; backdrop-filter: none; padding-top: 12px; padding-bottom: 8px; }
 .sticky .toolbar { padding: 0 28px 10px; }
 .intro { display: flex; flex-direction: column; gap: 10px; padding: 12px 28px 4px; }
@@ -177,7 +177,7 @@ main { padding: 12px 28px 60px; }
 /* drawer */
 .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.5); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 40; }
 .scrim.on { opacity: 1; pointer-events: auto; }
-.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100vw); background: var(--panel); border-left: 1px solid var(--line); transform: translateX(100%); transition: transform .25s ease; z-index: 50; overflow-y: auto; }
+.drawer { isolation: isolate; contain: paint; position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100vw); background: var(--panel); border-left: 1px solid var(--line); transform: translateX(100%); transition: transform .25s ease; z-index: 50; overflow-y: auto; }
 .drawer.on { transform: none; }
 .drawer-inner { padding: 24px; }
 .drawer .close { float: right; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; width: 34px; height: 34px; font-size: 18px; }
@@ -304,9 +304,12 @@ tr.lr td { background: rgba(224,80,90,.08); }
 .paid h3 small { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 6px; }
 .paid table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .paid th { text-align: left; font-size: 12px; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); }
-.paid td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.paid td { padding: 7px 8px; border-bottom: 1px solid var(--line); background: none; }
+.paid td:nth-child(2), .paid th:nth-child(2) { text-align: left; }
+.paid tbody tr:nth-child(even) td { background: rgba(255,255,255,.025); }
 .paid td:first-child { width: 52px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .paid td:last-child, .paid th:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .paid tr.win td { color: var(--gold); font-weight: 700; }
 .paid-none, .paid-src { font-size: 13px; color: var(--muted); }
 .paid-none a, .paid-src a { color: var(--gold); }
+.blinds tbody tr:nth-child(even):not(.brk):not(.lr) td { background: rgba(255,255,255,.025); }
