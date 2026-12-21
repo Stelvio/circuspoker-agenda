@@ -389,6 +389,8 @@ async function openEvent(id) {
     ${paidTable(e)}
     <div class="blinds" id="blinds"><h3>Structure des blinds</h3><div class="empty" style="padding:20px">Chargement…</div></div>`;
   $('#drawer').classList.add('on');
+  document.body.classList.add('drawer-open');
+  $('#drawer').scrollTop = 0;
   $('#scrim').classList.add('on');
   $('#close').onclick = closeDrawer;
   try {
@@ -421,7 +423,7 @@ function estimateLate(e, rows) {
   return `${pad(end.getHours())}:${pad(end.getMinutes())}${dayKey(end) !== dayKey(e.date) ? ' (+1 j)' : ''}`;
 }
 
-function closeDrawer() { $('#drawer').classList.remove('on'); $('#scrim').classList.remove('on'); }
+function closeDrawer() { $('#drawer').classList.remove('on'); $('#scrim').classList.remove('on'); document.body.classList.remove('drawer-open'); }
 
 // ---------- ajout aux agendas (Google / Outlook) ----------
 // mêmes infos pour les deux : début = heure du tournoi, fin = toujours 23:59 le même jour

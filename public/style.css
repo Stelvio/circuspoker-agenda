@@ -175,10 +175,12 @@ main { padding: 12px 28px 60px; }
 .mev span:last-child { overflow: hidden; text-overflow: ellipsis; }
 
 /* drawer */
-.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.5); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 40; }
-.scrim.on { opacity: 1; pointer-events: auto; }
-.drawer { isolation: isolate; contain: paint; position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100vw); background: var(--panel); border-left: 1px solid var(--line); transform: translateX(100%); transition: transform .25s ease; z-index: 50; overflow-y: auto; }
-.drawer.on { transform: none; }
+.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; z-index: 40; }
+.scrim.on { display: block; }
+/* fiche : sans animation ni calque transformé (évite des taches sombres en défilant sous Chrome/Edge Windows) */
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(520px, 100vw); background: var(--panel); border-left: 1px solid var(--line); z-index: 50; overflow-y: auto; overscroll-behavior: contain; display: none; }
+.drawer.on { display: block; }
+body.drawer-open { overflow: hidden; }
 .drawer-inner { padding: 24px; }
 .drawer .close { float: right; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; width: 34px; height: 34px; font-size: 18px; }
 .drawer h2 { margin: 0 40px 6px 0; font-size: 21px; line-height: 1.25; }
