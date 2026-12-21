@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-21T00:27:41.111Z",
+ "updatedAt": "2026-12-21T09:11:42.761Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 47,
- "detailsFetched": 16,
- "detailsReused": 87,
+ "requests": 21,
+ "detailsFetched": 3,
+ "detailsReused": 100,
  "count": 133,
  "expected": 103,
  "events": [
@@ -641,8 +641,8 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T01:09:52",
-    "fetchedAt": "2026-12-21T00:27:42.661Z",
-    "final": false
+    "fetchedAt": "2026-12-21T09:11:45.824Z",
+    "final": true
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 306810,
@@ -669,8 +669,8 @@
     "entries": 173,
     "prizePool": 19030,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T00:27:42.880Z",
-    "final": false
+    "fetchedAt": "2026-12-21T09:11:45.695Z",
+    "final": true
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 19030,
@@ -707,8 +707,8 @@
     "entries": 215,
     "prizePool": 53492,
     "lastUpdate": "2026-12-20T01:04:08",
-    "fetchedAt": "2026-12-21T00:27:42.870Z",
-    "final": false
+    "fetchedAt": "2026-12-21T09:11:46.205Z",
+    "final": true
    },
    "archived": true
   },
@@ -737,7 +737,7 @@
     "entries": 90,
     "prizePool": 7515,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T00:27:42.715Z",
+    "fetchedAt": "2026-12-21T09:11:45.465Z",
     "final": false
    }
   },
@@ -762,11 +762,11 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/3f23b7ba-93b3-d8f7-7c12-3a235fff0bfd",
    "results": {
     "available": true,
-    "remaining": 8,
+    "remaining": 0,
     "entries": 215,
     "prizePool": 53492,
-    "lastUpdate": "2026-12-20T23:16:29",
-    "fetchedAt": "2026-12-21T00:27:44.410Z",
+    "lastUpdate": "2026-12-21T02:03:37",
+    "fetchedAt": "2026-12-21T09:11:47.358Z",
     "final": false
    },
    "archived": true
@@ -794,7 +794,7 @@
     "entries": 1531,
     "prizePool": 306810,
     "lastUpdate": "2026-12-20T20:41:17",
-    "fetchedAt": "2026-12-21T00:27:44.272Z",
+    "fetchedAt": "2026-12-21T09:11:47.521Z",
     "final": false
    },
    "archived": true
@@ -819,11 +819,11 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f0ec48c7-f4a1-9a4a-a02a-3a23f634a84c",
    "results": {
     "available": true,
-    "remaining": 9,
+    "remaining": 0,
     "entries": 216,
     "prizePool": 25400,
     "lastUpdate": "2026-12-21T00:57:43",
-    "fetchedAt": "2026-12-21T00:27:44.871Z",
+    "fetchedAt": "2026-12-21T09:11:47.490Z",
     "final": false
    },
    "archived": true
@@ -853,7 +853,7 @@
     "entries": 27,
     "prizePool": 2255,
     "lastUpdate": null,
-    "fetchedAt": "2026-12-21T00:27:44.335Z",
+    "fetchedAt": "2026-12-21T09:11:47.750Z",
     "final": false
    }
   },
