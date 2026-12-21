@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-21T19:01:06.431Z",
+ "updatedAt": "2026-12-21T21:08:08.433Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 19,
@@ -4051,7 +4051,7 @@
       "prize": 600
      }
     ],
-    "fetchedAt": "2026-12-21T19:01:08.069Z",
+    "fetchedAt": "2026-12-21T21:08:10.135Z",
     "final": false
    },
    "archived": true
@@ -4161,7 +4161,7 @@
       "prize": 1940
      }
     ],
-    "fetchedAt": "2026-12-21T19:01:07.739Z",
+    "fetchedAt": "2026-12-21T21:08:10.003Z",
     "final": false
    },
    "archived": true
@@ -4347,7 +4347,7 @@
       "prize": 300
      }
     ],
-    "fetchedAt": "2026-12-21T19:01:08.223Z",
+    "fetchedAt": "2026-12-21T21:08:10.760Z",
     "final": false
    },
    "archived": true
@@ -4399,7 +4399,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2026-12-21T19:01:07.980Z",
+    "fetchedAt": "2026-12-21T21:08:10.145Z",
     "final": false
    }
   },
@@ -4413,24 +4413,24 @@
    "live": false,
    "listSig": "#Circus Monday - Double Chance - Self-Deal|#E02125|lun. 21.12 | 18:00|1000|30|Texas Hold em No Limit|false",
    "start": "2026-12-21T18:00",
+   "results": {
+    "available": true,
+    "remaining": 45,
+    "entries": 80,
+    "prizePool": 2200,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-21T21:08:11.416Z",
+    "final": false
+   },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 1815,
-   "startingStack": 25000,
+   "prizePool": 2200,
+   "startingStack": 50000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/844e007c-548f-c4f9-0609-3a23f1443fb7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/844e007c-548f-c4f9-0609-3a23f1443fb7",
-   "results": {
-    "available": true,
-    "remaining": 64,
-    "entries": 66,
-    "prizePool": 1815,
-    "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-21T19:01:09.068Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/844e007c-548f-c4f9-0609-3a23f1443fb7"
   },
   {
    "id": "cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
