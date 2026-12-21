@@ -298,14 +298,14 @@ function resultsLink(e, big = false) {
 function paidTable(e) {
   const r = e.results;
   if (phase(e) === 'upcoming' || !r?.available) return '';
-  const head = `<h3>Places payées${r.paid?.length ? ` <small>${r.paid.length}${r.entries ? ` sur ${r.entries} entrées` : ''}</small>` : ''}</h3>`;
+  const head = `<h3>Top des places payées${r.entries ? ` <small>${fmtInt(r.entries)} entrées</small>` : ''}</h3>`;
   if (!r.paid?.length) {
     return `<div class="paid">${head}<p class="paid-none">${phase(e) === 'live' ? 'Tournoi en cours : les gains apparaîtront à la fin.' : 'Aucune place payée publiée pour ce tournoi (ex. Day 1 : les gains sont sur la journée finale).'} <a href="${esc(resultsUrl(e))}" target="_blank" rel="noopener">Classement complet ↗</a></p></div>`;
   }
   const at = r.fetchedAt ? new Date(r.fetchedAt).toLocaleString('fr-BE', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
   return `<div class="paid">${head}<table><thead><tr><th>Place</th><th>Joueur</th><th>Gain</th></tr></thead><tbody>${r.paid.map((p) =>
     `<tr${p.pos === 1 ? ' class="win"' : ''}><td>${p.pos === 1 ? '🏆' : p.pos ?? ''}</td><td>${esc(p.name)}</td><td>${fmtMoney(p.prize)}</td></tr>`).join('')}</tbody></table>
-    <p class="paid-src">Source : circus-poker.com${at ? ` · lu le ${at}` : ''} · <a href="${esc(resultsUrl(e))}" target="_blank" rel="noopener">page officielle ↗</a></p></div>`;
+    <p class="paid-src">Le Circus ne publie que le haut du classement. Source : circus-poker.com${at ? ` · lu le ${at}` : ''} · <a href="${esc(resultsUrl(e))}" target="_blank" rel="noopener">page officielle ↗</a></p></div>`;
 }
 
 // résumé lu pendant la synchro : « 168 entrées · prize pool 200 000 € »
