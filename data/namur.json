@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-22T19:00:43.845Z",
+ "updatedAt": "2026-12-22T19:24:52.995Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 16,
@@ -4481,7 +4481,7 @@
       "prize": 30
      }
     ],
-    "fetchedAt": "2026-12-22T19:00:45.004Z",
+    "fetchedAt": "2026-12-22T19:24:54.167Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4504,6 +4504,32 @@
    "live": false,
    "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 22.12 | 17:00|300|50|Texas Hold em No Limit|false",
    "start": "2026-12-22T17:00",
+   "results": {
+    "available": true,
+    "remaining": 0,
+    "entries": 14,
+    "prizePool": 665,
+    "lastUpdate": null,
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Numéro 4",
+      "prize": 1
+     },
+     {
+      "pos": 2,
+      "name": "Sacha Zarzycki",
+      "prize": 1
+     },
+     {
+      "pos": 3,
+      "name": "Stephane Seredynski",
+      "prize": 65
+     }
+    ],
+    "fetchedAt": "2026-12-22T19:24:54.035Z",
+    "final": false
+   },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 665,
    "startingStack": 15000,
@@ -4511,17 +4537,7 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
-   "results": {
-    "available": true,
-    "remaining": 5,
-    "entries": 14,
-    "prizePool": 665,
-    "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-22T19:00:44.863Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/cc984ae8-d9a7-8a99-de9d-3a25824ecb99"
   },
   {
    "id": "8c9c5cf6-48a4-32e4-1d5c-3a242eaef867",
