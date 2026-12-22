@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-22T15:00:44.211Z",
+ "updatedAt": "2026-12-22T19:00:43.845Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
- "requests": 14,
- "detailsFetched": 3,
- "detailsReused": 99,
+ "requests": 16,
+ "detailsFetched": 4,
+ "detailsReused": 98,
  "count": 133,
  "expected": 102,
  "events": [
@@ -4481,7 +4481,7 @@
       "prize": 30
      }
     ],
-    "fetchedAt": "2026-12-22T15:00:45.451Z",
+    "fetchedAt": "2026-12-22T19:00:45.004Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4505,13 +4505,23 @@
    "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 22.12 | 17:00|300|50|Texas Hold em No Limit|false",
    "start": "2026-12-22T17:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 300,
+   "prizePool": 665,
    "startingStack": 15000,
    "blindMinutes": 15,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/cc984ae8-d9a7-8a99-de9d-3a25824ecb99"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/cc984ae8-d9a7-8a99-de9d-3a25824ecb99",
+   "results": {
+    "available": true,
+    "remaining": 5,
+    "entries": 14,
+    "prizePool": 665,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-22T19:00:44.863Z",
+    "final": false
+   }
   },
   {
    "id": "8c9c5cf6-48a4-32e4-1d5c-3a242eaef867",
@@ -4524,7 +4534,7 @@
    "listSig": "#Big Tuesday|#E02125|mar. 22.12 | 19:30|5000|150|Texas Hold em No Limit|false",
    "start": "2026-12-22T19:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 5000,
+   "prizePool": 6578,
    "startingStack": 25000,
    "earlyBird": "5000 Chips",
    "blindMinutes": 20,
