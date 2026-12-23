@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-23T15:00:45.820Z",
+ "updatedAt": "2026-12-23T19:00:41.037Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 15,
@@ -4527,7 +4527,7 @@
       "prize": 65
      }
     ],
-    "fetchedAt": "2026-12-23T15:00:47.260Z",
+    "fetchedAt": "2026-12-23T19:00:42.387Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4643,7 +4643,7 @@
       "prize": 220
      }
     ],
-    "fetchedAt": "2026-12-23T15:00:47.404Z",
+    "fetchedAt": "2026-12-23T19:00:42.326Z",
     "final": false
    }
   },
@@ -4658,13 +4658,23 @@
    "listSig": "#Free Fifty - Self Deal|#d8282e|mer. 23.12 | 18:00|1000|50|Texas Hold em No Limit|false",
    "start": "2026-12-23T18:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 1000,
+   "prizePool": 4000,
    "startingStack": 50000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/72ca493c-c4bf-52d6-5fec-3a24619c30dc",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/72ca493c-c4bf-52d6-5fec-3a24619c30dc"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/72ca493c-c4bf-52d6-5fec-3a24619c30dc",
+   "results": {
+    "available": true,
+    "remaining": 66,
+    "entries": 80,
+    "prizePool": 4000,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-23T19:00:42.490Z",
+    "final": false
+   }
   },
   {
    "id": "59f20c3b-9b35-0050-d27b-3a258285b855",
