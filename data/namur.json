@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-23T01:28:22.404Z",
+ "updatedAt": "2026-12-23T03:00:47.451Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 14,
@@ -4481,7 +4481,7 @@
       "prize": 30
      }
     ],
-    "fetchedAt": "2026-12-23T01:28:23.714Z",
+    "fetchedAt": "2026-12-23T03:00:48.860Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4527,7 +4527,7 @@
       "prize": 65
      }
     ],
-    "fetchedAt": "2026-12-23T01:28:23.669Z",
+    "fetchedAt": "2026-12-23T03:00:48.771Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4562,11 +4562,61 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 10,
+    "remaining": 0,
     "entries": 106,
     "prizePool": 12470,
     "lastUpdate": null,
     "paid": [
+     {
+      "pos": 1,
+      "name": "Maxime Crahay",
+      "prize": 2140
+     },
+     {
+      "pos": 2,
+      "name": "Dany Rebelo De Jesus",
+      "prize": 1970
+     },
+     {
+      "pos": 3,
+      "name": "David Maso",
+      "prize": 1890
+     },
+     {
+      "pos": 4,
+      "name": "Adrien Mallart",
+      "prize": 1450
+     },
+     {
+      "pos": 5,
+      "name": "Serguei Ivanoff",
+      "prize": 1365
+     },
+     {
+      "pos": 6,
+      "name": "Tony Vannerum",
+      "prize": 700
+     },
+     {
+      "pos": 7,
+      "name": "Nicolas Steils",
+      "prize": 555
+     },
+     {
+      "pos": 8,
+      "name": "Kevin Weishaupt",
+      "prize": 445
+     },
+     {
+      "pos": 9,
+      "name": "Marc Hansens",
+      "prize": 375
+     },
+     {
+      "pos": 10,
+      "name": "Joao Ribeiro Bacelar",
+      "prize": 310
+     },
      {
       "pos": 11,
       "name": "Francesco Lauria",
@@ -4593,7 +4643,7 @@
       "prize": 220
      }
     ],
-    "fetchedAt": "2026-12-23T01:28:23.848Z",
+    "fetchedAt": "2026-12-23T03:00:49.256Z",
     "final": false
    }
   },
