@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-22T23:01:00.239Z",
+ "updatedAt": "2026-12-23T01:28:22.404Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 14,
@@ -4481,7 +4481,7 @@
       "prize": 30
      }
     ],
-    "fetchedAt": "2026-12-22T23:01:01.446Z",
+    "fetchedAt": "2026-12-23T01:28:23.714Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4527,7 +4527,7 @@
       "prize": 65
      }
     ],
-    "fetchedAt": "2026-12-22T23:01:01.348Z",
+    "fetchedAt": "2026-12-23T01:28:23.669Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4562,12 +4562,38 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 28,
+    "remaining": 10,
     "entries": 106,
     "prizePool": 12470,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-22T23:01:01.532Z",
+    "paid": [
+     {
+      "pos": 11,
+      "name": "Francesco Lauria",
+      "prize": 310
+     },
+     {
+      "pos": 12,
+      "name": "Damien Miesse",
+      "prize": 260
+     },
+     {
+      "pos": 13,
+      "name": "Roger Houioux",
+      "prize": 260
+     },
+     {
+      "pos": 14,
+      "name": "Yves Pirson",
+      "prize": 220
+     },
+     {
+      "pos": 15,
+      "name": "Jeremy Luxen",
+      "prize": 220
+     }
+    ],
+    "fetchedAt": "2026-12-23T01:28:23.848Z",
     "final": false
    }
   },

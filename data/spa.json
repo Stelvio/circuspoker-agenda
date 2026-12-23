@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-22T23:01:02.917Z",
+ "updatedAt": "2026-12-23T01:28:25.103Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
  "requests": 2,
@@ -196,12 +196,43 @@
    "start": "2026-12-22T19:00",
    "results": {
     "available": true,
-    "remaining": 9,
+    "remaining": 0,
     "entries": 36,
     "prizePool": 1339,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-22T23:01:04.081Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Samuel Livreri",
+      "prize": 388
+     },
+     {
+      "pos": 2,
+      "name": "Salvatore Caligola",
+      "prize": 330
+     },
+     {
+      "pos": 3,
+      "name": "Hussein Bader",
+      "prize": 330
+     },
+     {
+      "pos": 4,
+      "name": "Guillaume Fohn",
+      "prize": 134
+     },
+     {
+      "pos": 5,
+      "name": "Thibault Fuchs",
+      "prize": 107
+     },
+     {
+      "pos": 6,
+      "name": "Louis Ossieur",
+      "prize": 50
+     }
+    ],
+    "fetchedAt": "2026-12-23T01:28:26.246Z",
     "final": false
    },
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
