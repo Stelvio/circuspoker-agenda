@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-24T03:00:49.676Z",
+ "updatedAt": "2026-12-24T07:00:57.805Z",
  "fullSyncAt": "2026-12-17T17:57:28.112Z",
  "mode": "incremental",
  "requests": 2,
@@ -232,8 +232,8 @@
       "prize": 50
      }
     ],
-    "fetchedAt": "2026-12-24T03:00:50.853Z",
-    "final": false
+    "fetchedAt": "2026-12-24T07:00:59.039Z",
+    "final": true
    },
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
    "prizePool": 781,
