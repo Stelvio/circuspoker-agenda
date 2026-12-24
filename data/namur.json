@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-23T23:00:44.119Z",
+ "updatedAt": "2026-12-24T01:32:27.220Z",
  "fullSyncAt": "2026-12-17T17:57:19.888Z",
  "mode": "incremental",
  "requests": 14,
@@ -4527,7 +4527,7 @@
       "prize": 65
      }
     ],
-    "fetchedAt": "2026-12-23T23:00:45.562Z",
+    "fetchedAt": "2026-12-24T01:32:28.664Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4643,7 +4643,7 @@
       "prize": 220
      }
     ],
-    "fetchedAt": "2026-12-23T23:00:45.711Z",
+    "fetchedAt": "2026-12-24T01:32:28.808Z",
     "final": false
    }
   },
@@ -4659,12 +4659,83 @@
    "start": "2026-12-23T18:00",
    "results": {
     "available": true,
-    "remaining": 14,
+    "remaining": 0,
     "entries": 97,
     "prizePool": 4850,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-23T23:00:45.641Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Alessandro Rotolo",
+      "prize": 710
+     },
+     {
+      "pos": 2,
+      "name": "Boris Verreux",
+      "prize": 710
+     },
+     {
+      "pos": 3,
+      "name": "Federico Campanella",
+      "prize": 710
+     },
+     {
+      "pos": 4,
+      "name": "Martin Smeets",
+      "prize": 650
+     },
+     {
+      "pos": 5,
+      "name": "Nils Crabbe",
+      "prize": 650
+     },
+     {
+      "pos": 6,
+      "name": "Christophe Travieso Torres",
+      "prize": 300
+     },
+     {
+      "pos": 7,
+      "name": "Agron Aliu",
+      "prize": 240
+     },
+     {
+      "pos": 8,
+      "name": "Giovanni Votano",
+      "prize": 190
+     },
+     {
+      "pos": 9,
+      "name": "Joshua Cornamusa",
+      "prize": 150
+     },
+     {
+      "pos": 10,
+      "name": "Sandrine Timsonet",
+      "prize": 120
+     },
+     {
+      "pos": 11,
+      "name": "Gary Georges",
+      "prize": 120
+     },
+     {
+      "pos": 12,
+      "name": "Meziane Ibarissene",
+      "prize": 100
+     },
+     {
+      "pos": 13,
+      "name": "Mike Gastout",
+      "prize": 100
+     },
+     {
+      "pos": 14,
+      "name": "Joao Loureiro",
+      "prize": 100
+     }
+    ],
+    "fetchedAt": "2026-12-24T01:32:28.976Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
