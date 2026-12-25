@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-25T15:00:38.069Z",
+ "updatedAt": "2026-12-25T18:46:13.287Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 12,
- "detailsFetched": 2,
- "detailsReused": 96,
+ "requests": 14,
+ "detailsFetched": 3,
+ "detailsReused": 95,
  "count": 133,
  "expected": 98,
  "events": [
@@ -4766,7 +4766,7 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/59f20c3b-9b35-0050-d27b-3a258285b855",
    "results": {
     "available": false,
-    "fetchedAt": "2026-12-25T15:00:39.459Z",
+    "fetchedAt": "2026-12-25T18:46:14.604Z",
     "final": false
    },
    "archived": true
@@ -4781,17 +4781,17 @@
    "live": false,
    "listSig": "Cash Game // 15:00 - 5:00|#0B0202|ven. 25.12 | 15:00|||Texas Hold em No Limit|false",
    "start": "2026-12-25T15:00",
+   "results": {
+    "available": false,
+    "fetchedAt": "2026-12-25T18:46:14.588Z",
+    "final": false
+   },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "startingStack": 150,
    "lateReg": "7 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/892cc131-2c72-97cd-5aa6-3a258285b7f7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/892cc131-2c72-97cd-5aa6-3a258285b7f7",
-   "results": {
-    "available": false,
-    "fetchedAt": "2026-12-25T15:00:39.344Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/892cc131-2c72-97cd-5aa6-3a258285b7f7"
   },
   {
    "id": "29a74c4b-0030-94ad-a391-3a24818eb91f",
