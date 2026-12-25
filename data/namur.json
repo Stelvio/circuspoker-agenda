@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-24T23:00:43.897Z",
+ "updatedAt": "2026-12-25T01:24:57.799Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 13,
@@ -4735,7 +4735,7 @@
       "prize": 100
      }
     ],
-    "fetchedAt": "2026-12-24T23:00:45.336Z",
+    "fetchedAt": "2026-12-25T01:24:59.318Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4766,7 +4766,7 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/59f20c3b-9b35-0050-d27b-3a258285b855",
    "results": {
     "available": false,
-    "fetchedAt": "2026-12-24T23:00:45.171Z",
+    "fetchedAt": "2026-12-25T01:24:59.074Z",
     "final": false
    },
    "archived": true
