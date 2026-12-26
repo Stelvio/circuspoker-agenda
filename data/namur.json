@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-26T17:42:55.880Z",
+ "updatedAt": "2026-12-26T19:00:51.820Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 12,
- "detailsFetched": 2,
- "detailsReused": 95,
+ "requests": 14,
+ "detailsFetched": 3,
+ "detailsReused": 94,
  "count": 133,
  "expected": 97,
  "events": [
@@ -4783,7 +4783,7 @@
    "start": "2026-12-25T15:00",
    "results": {
     "available": false,
-    "fetchedAt": "2026-12-26T17:42:56.935Z",
+    "fetchedAt": "2026-12-26T19:00:52.876Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4805,14 +4805,24 @@
    "listSig": "Mystery Christmas|#79DEEC|sam. 26.12 | 19:00||300|Texas Hold em No Limit|false",
    "start": "2026-12-26T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 642,
+   "prizePool": 3980,
    "bounty": 120,
    "startingStack": 30000,
    "blindMinutes": 15,
    "lateReg": "10 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/29a74c4b-0030-94ad-a391-3a24818eb91f",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/29a74c4b-0030-94ad-a391-3a24818eb91f"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/29a74c4b-0030-94ad-a391-3a24818eb91f",
+   "results": {
+    "available": true,
+    "remaining": 27,
+    "entries": 31,
+    "prizePool": 3980,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-26T19:00:52.968Z",
+    "final": false
+   }
   },
   {
    "id": "61daaade-9093-6bad-7e10-3a23606cbdca",

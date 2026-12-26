@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-26T17:42:59.360Z",
+ "updatedAt": "2026-12-26T19:00:55.358Z",
  "fullSyncAt": "2026-12-24T18:51:59.343Z",
  "mode": "incremental",
  "requests": 3,
@@ -256,25 +256,25 @@
    "live": false,
    "listSig": "Saturday Classic|#d8282e|sam. 26.12 | 17:00||100|Texas Hold em No Limit|false",
    "start": "2026-12-26T17:00",
+   "results": {
+    "available": true,
+    "remaining": 34,
+    "entries": 42,
+    "prizePool": 3515,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-26T19:00:56.595Z",
+    "final": false
+   },
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
-   "prizePool": 1925,
+   "prizePool": 3515,
    "startingStack": 70000,
    "earlyBird": "5000 Chips",
    "blindMinutes": 25,
    "lateReg": "9 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/5246debb-e923-bd40-5ed8-3a24fd5df95b",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/5246debb-e923-bd40-5ed8-3a24fd5df95b",
-   "results": {
-    "available": true,
-    "remaining": 28,
-    "entries": 23,
-    "prizePool": 1925,
-    "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-26T17:43:00.415Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/5246debb-e923-bd40-5ed8-3a24fd5df95b"
   },
   {
    "id": "977324d0-5913-2d5f-d3a0-3a2569341a9d",
