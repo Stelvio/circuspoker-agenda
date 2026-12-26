@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-26T15:00:44.499Z",
+ "updatedAt": "2026-12-26T17:42:55.880Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 12,
@@ -4783,7 +4783,7 @@
    "start": "2026-12-25T15:00",
    "results": {
     "available": false,
-    "fetchedAt": "2026-12-26T15:00:45.869Z",
+    "fetchedAt": "2026-12-26T17:42:56.935Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4805,6 +4805,7 @@
    "listSig": "Mystery Christmas|#79DEEC|sam. 26.12 | 19:00||300|Texas Hold em No Limit|false",
    "start": "2026-12-26T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 642,
    "bounty": 120,
    "startingStack": 30000,
    "blindMinutes": 15,
