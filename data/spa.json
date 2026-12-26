@@ -1,13 +1,13 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-26T21:58:09.389Z",
+ "updatedAt": "2026-12-26T23:00:47.695Z",
  "fullSyncAt": "2026-12-24T18:51:59.343Z",
  "mode": "incremental",
- "requests": 3,
- "detailsFetched": 1,
+ "requests": 2,
+ "detailsFetched": 0,
  "detailsReused": 8,
  "count": 13,
- "expected": 9,
+ "expected": 8,
  "events": [
   {
    "id": "81ee9ab6-da5c-8f7b-75a5-3a24fd0f45d8",
@@ -258,12 +258,12 @@
    "start": "2026-12-26T17:00",
    "results": {
     "available": true,
-    "remaining": 18,
-    "entries": 51,
-    "prizePool": 4268,
+    "remaining": 13,
+    "entries": 52,
+    "prizePool": 4352,
     "lastUpdate": null,
     "paid": [],
-    "fetchedAt": "2026-12-26T21:58:10.558Z",
+    "fetchedAt": "2026-12-26T23:00:49.188Z",
     "final": false
    },
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
@@ -274,7 +274,8 @@
    "lateReg": "9 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/5246debb-e923-bd40-5ed8-3a24fd5df95b",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/5246debb-e923-bd40-5ed8-3a24fd5df95b"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/5246debb-e923-bd40-5ed8-3a24fd5df95b",
+   "archived": true
   },
   {
    "id": "977324d0-5913-2d5f-d3a0-3a2569341a9d",
@@ -425,6 +426,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/b65d96dc-da64-68e4-a448-3a2569a1fc4b"
   }
  ],
- "online": 9,
- "archived": 4
+ "online": 8,
+ "archived": 5
 }
