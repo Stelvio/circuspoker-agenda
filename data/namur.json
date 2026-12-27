@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-27T19:51:17.463Z",
+ "updatedAt": "2026-12-27T23:00:42.804Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 15,
- "detailsFetched": 4,
+ "requests": 14,
+ "detailsFetched": 3,
  "detailsReused": 92,
  "count": 133,
- "expected": 96,
+ "expected": 95,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -4847,7 +4847,7 @@
       "prize": 320
      }
     ],
-    "fetchedAt": "2026-12-27T19:51:18.565Z",
+    "fetchedAt": "2026-12-27T23:00:44.105Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4873,12 +4873,68 @@
    "start": "2026-12-27T15:30",
    "results": {
     "available": true,
-    "remaining": 35,
+    "remaining": 4,
     "entries": 129,
     "prizePool": 15170,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-27T19:51:18.777Z",
+    "paid": [
+     {
+      "pos": 5,
+      "name": "Stefano Perruccio",
+      "prize": 1080
+     },
+     {
+      "pos": 6,
+      "name": "Anderson Smith",
+      "prize": 830
+     },
+     {
+      "pos": 7,
+      "name": "Nicolas De Weeze",
+      "prize": 665
+     },
+     {
+      "pos": 8,
+      "name": "Sofian Slila",
+      "prize": 530
+     },
+     {
+      "pos": 9,
+      "name": "Jorge Moraneros",
+      "prize": 445
+     },
+     {
+      "pos": 10,
+      "name": "Jean Garot",
+      "prize": 370
+     },
+     {
+      "pos": 11,
+      "name": "Guillaum Otto",
+      "prize": 370
+     },
+     {
+      "pos": 12,
+      "name": "The Eagles",
+      "prize": 310
+     },
+     {
+      "pos": 13,
+      "name": "Jordy Jehaes",
+      "prize": 310
+     },
+     {
+      "pos": 14,
+      "name": "Guillaume Hopchet",
+      "prize": 260
+     },
+     {
+      "pos": 15,
+      "name": "famajoco",
+      "prize": 260
+     }
+    ],
+    "fetchedAt": "2026-12-27T23:00:44.409Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4888,7 +4944,8 @@
    "lateReg": "10 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/61daaade-9093-6bad-7e10-3a23606cbdca",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/61daaade-9093-6bad-7e10-3a23606cbdca"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/61daaade-9093-6bad-7e10-3a23606cbdca",
+   "archived": true
   },
   {
    "id": "f1cdae73-40e1-0133-0e1e-3a23f144400b",
@@ -6684,6 +6741,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 96,
- "archived": 37
+ "online": 95,
+ "archived": 38
 }
