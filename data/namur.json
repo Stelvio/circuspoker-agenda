@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-27T13:29:18.954Z",
+ "updatedAt": "2026-12-27T15:00:57.337Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 11,
@@ -4847,7 +4847,7 @@
       "prize": 320
      }
     ],
-    "fetchedAt": "2026-12-27T13:29:20.202Z",
+    "fetchedAt": "2026-12-27T15:00:58.437Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4872,7 +4872,7 @@
    "listSig": "#Sunday Christmas|#d8282e|dim. 27.12 | 15:30|5000|150|Texas Hold em No Limit|false",
    "start": "2026-12-27T15:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 5000,
+   "prizePool": 7176,
    "startingStack": 50000,
    "blindMinutes": 15,
    "lateReg": "10 Levels",
