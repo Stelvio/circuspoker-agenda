@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-26T23:00:44.928Z",
+ "updatedAt": "2026-12-27T11:00:43.689Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 12,
@@ -4783,8 +4783,8 @@
    "start": "2026-12-25T15:00",
    "results": {
     "available": false,
-    "fetchedAt": "2026-12-26T23:00:46.210Z",
-    "final": false
+    "fetchedAt": "2026-12-27T11:00:44.791Z",
+    "final": true
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "startingStack": 150,
@@ -4806,12 +4806,48 @@
    "start": "2026-12-26T19:00",
    "results": {
     "available": true,
-    "remaining": 9,
+    "remaining": 0,
     "entries": 48,
     "prizePool": 6070,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-26T23:00:46.329Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Harold Tonetti",
+      "prize": 3460
+     },
+     {
+      "pos": 2,
+      "name": "Niels Gybels",
+      "prize": 4200
+     },
+     {
+      "pos": 3,
+      "name": "Jorge Machado",
+      "prize": 2270
+     },
+     {
+      "pos": 4,
+      "name": "Sebastien Smoes",
+      "prize": 660
+     },
+     {
+      "pos": 5,
+      "name": "famajoco",
+      "prize": 510
+     },
+     {
+      "pos": 6,
+      "name": "Stephane Blaser",
+      "prize": 410
+     },
+     {
+      "pos": 7,
+      "name": "Mohamed Ishak",
+      "prize": 320
+     }
+    ],
+    "fetchedAt": "2026-12-27T11:00:44.861Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",

@@ -1,6 +1,6 @@
 {
  "venue": "spa",
- "updatedAt": "2026-12-26T23:00:47.695Z",
+ "updatedAt": "2026-12-27T11:00:46.225Z",
  "fullSyncAt": "2026-12-24T18:51:59.343Z",
  "mode": "incremental",
  "requests": 2,
@@ -258,12 +258,53 @@
    "start": "2026-12-26T17:00",
    "results": {
     "available": true,
-    "remaining": 13,
+    "remaining": 0,
     "entries": 52,
     "prizePool": 4352,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-26T23:00:49.188Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Frédéric Garcia Garcia",
+      "prize": 1464
+     },
+     {
+      "pos": 2,
+      "name": "Mathias Schäfer",
+      "prize": 940
+     },
+     {
+      "pos": 3,
+      "name": "Ivo Schoofs",
+      "prize": 633
+     },
+     {
+      "pos": 4,
+      "name": "Didier Heuse",
+      "prize": 435
+     },
+     {
+      "pos": 5,
+      "name": "Ross Ernst",
+      "prize": 326
+     },
+     {
+      "pos": 6,
+      "name": "Petar Jankovic",
+      "prize": 239
+     },
+     {
+      "pos": 7,
+      "name": "François Drecogna",
+      "prize": 195
+     },
+     {
+      "pos": 8,
+      "name": "Christos Petridis",
+      "prize": 120
+     }
+    ],
+    "fetchedAt": "2026-12-27T11:00:47.512Z",
     "final": false
    },
    "address": "Rue Royale, 4, 4900 SPA, BELGIQUE",
