@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-27T23:00:42.804Z",
+ "updatedAt": "2026-12-28T01:16:34.708Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 14,
@@ -4847,7 +4847,7 @@
       "prize": 320
      }
     ],
-    "fetchedAt": "2026-12-27T23:00:44.105Z",
+    "fetchedAt": "2026-12-28T01:16:36.209Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4873,11 +4873,31 @@
    "start": "2026-12-27T15:30",
    "results": {
     "available": true,
-    "remaining": 4,
+    "remaining": 0,
     "entries": 129,
     "prizePool": 15170,
     "lastUpdate": null,
     "paid": [
+     {
+      "pos": 1,
+      "name": "Didier Bollen",
+      "prize": 3010
+     },
+     {
+      "pos": 2,
+      "name": "Vasco Rossi",
+      "prize": 2377
+     },
+     {
+      "pos": 3,
+      "name": "Markus Osinga",
+      "prize": 2322
+     },
+     {
+      "pos": 4,
+      "name": "Luisa Stagnitta",
+      "prize": 2030
+     },
      {
       "pos": 5,
       "name": "Stefano Perruccio",
@@ -4934,7 +4954,7 @@
       "prize": 260
      }
     ],
-    "fetchedAt": "2026-12-27T23:00:44.409Z",
+    "fetchedAt": "2026-12-28T01:16:36.350Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
