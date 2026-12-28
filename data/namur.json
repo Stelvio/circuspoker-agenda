@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-28T19:00:44.351Z",
+ "updatedAt": "2026-12-28T22:36:04.144Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 15,
@@ -4954,7 +4954,7 @@
       "prize": 260
      }
     ],
-    "fetchedAt": "2026-12-28T19:00:45.947Z",
+    "fetchedAt": "2026-12-28T22:36:05.861Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4977,24 +4977,24 @@
    "live": false,
    "listSig": "#Circus Monday - Double Chance - Self-Deal|#E02125|lun. 28.12 | 18:00|1000|30|Texas Hold em No Limit|false",
    "start": "2026-12-28T18:00",
+   "results": {
+    "available": true,
+    "remaining": 53,
+    "entries": 183,
+    "prizePool": 5032,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-28T22:36:05.878Z",
+    "final": false
+   },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 3712,
+   "prizePool": 5032,
    "startingStack": 25000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/f1cdae73-40e1-0133-0e1e-3a23f144400b",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f1cdae73-40e1-0133-0e1e-3a23f144400b",
-   "results": {
-    "available": true,
-    "remaining": 125,
-    "entries": 135,
-    "prizePool": 3712,
-    "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-28T19:00:45.990Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/f1cdae73-40e1-0133-0e1e-3a23f144400b"
   },
   {
    "id": "dbe86813-19c2-4c80-cb5a-3a258285b7a9",
