@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-28T23:00:41.556Z",
+ "updatedAt": "2026-12-29T03:00:46.113Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 14,
@@ -4954,7 +4954,7 @@
       "prize": 260
      }
     ],
-    "fetchedAt": "2026-12-28T23:00:43.223Z",
+    "fetchedAt": "2026-12-29T03:00:47.889Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -4979,12 +4979,158 @@
    "start": "2026-12-28T18:00",
    "results": {
     "available": true,
-    "remaining": 42,
+    "remaining": 0,
     "entries": 183,
     "prizePool": 5032,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-28T23:00:43.441Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Tony Kiorpes",
+      "prize": 700
+     },
+     {
+      "pos": 2,
+      "name": "Sebastien Devulder",
+      "prize": 632
+     },
+     {
+      "pos": 3,
+      "name": "Celia Borret",
+      "prize": 550
+     },
+     {
+      "pos": 4,
+      "name": "Giovanni Votano",
+      "prize": 480
+     },
+     {
+      "pos": 5,
+      "name": "Alexis Nimper",
+      "prize": 460
+     },
+     {
+      "pos": 6,
+      "name": "Eric Van Gestel",
+      "prize": 405
+     },
+     {
+      "pos": 7,
+      "name": "Alain Magin",
+      "prize": 195
+     },
+     {
+      "pos": 8,
+      "name": "Jean Gauvin",
+      "prize": 165
+     },
+     {
+      "pos": 9,
+      "name": "Urim Shabani",
+      "prize": 135
+     },
+     {
+      "pos": 10,
+      "name": "Clement Delvigne",
+      "prize": 115
+     },
+     {
+      "pos": 11,
+      "name": "Claude Dervin",
+      "prize": 115
+     },
+     {
+      "pos": 12,
+      "name": "Charles Henri",
+      "prize": 100
+     },
+     {
+      "pos": 13,
+      "name": "Corentin Vicqueray",
+      "prize": 100
+     },
+     {
+      "pos": 14,
+      "name": "Sonia Martinez",
+      "prize": 85
+     },
+     {
+      "pos": 15,
+      "name": "Tom Parmentier",
+      "prize": 85
+     },
+     {
+      "pos": 16,
+      "name": "Stephane Cochepin",
+      "prize": 75
+     },
+     {
+      "pos": 17,
+      "name": "Kayra Oezcan",
+      "prize": 75
+     },
+     {
+      "pos": 18,
+      "name": "Mayeric Gevers",
+      "prize": 65
+     },
+     {
+      "pos": 19,
+      "name": "Gary Georges",
+      "prize": 65
+     },
+     {
+      "pos": 20,
+      "name": "Francesco Traina",
+      "prize": 65
+     },
+     {
+      "pos": 21,
+      "name": "Maxence Orlans",
+      "prize": 55
+     },
+     {
+      "pos": 22,
+      "name": "Yves Minkhorst",
+      "prize": 55
+     },
+     {
+      "pos": 23,
+      "name": "Nouh Ben Hammou",
+      "prize": 55
+     },
+     {
+      "pos": 24,
+      "name": "Gianluca Buscema",
+      "prize": 50
+     },
+     {
+      "pos": 25,
+      "name": "Bastien Mormont",
+      "prize": 50
+     },
+     {
+      "pos": 26,
+      "name": "David Rego",
+      "prize": 25
+     },
+     {
+      "pos": 27,
+      "name": "Matteo Incorvaia",
+      "prize": 25
+     },
+     {
+      "pos": 28,
+      "name": "Jason Thonus",
+      "prize": 25
+     },
+     {
+      "pos": 29,
+      "name": "Maxence Hoc",
+      "prize": 25
+     }
+    ],
+    "fetchedAt": "2026-12-29T03:00:47.996Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
