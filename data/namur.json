@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-29T15:00:48.142Z",
+ "updatedAt": "2026-12-29T17:21:24.515Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 13,
@@ -5130,7 +5130,7 @@
       "prize": 25
      }
     ],
-    "fetchedAt": "2026-12-29T15:00:50.065Z",
+    "fetchedAt": "2026-12-29T17:21:26.076Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5154,13 +5154,23 @@
    "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 29.12 | 17:00|300|50|Texas Hold em No Limit|false",
    "start": "2026-12-29T17:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 300,
+   "prizePool": 855,
    "startingStack": 15000,
    "blindMinutes": 15,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
+   "results": {
+    "available": true,
+    "remaining": 15,
+    "entries": 18,
+    "prizePool": 855,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-29T17:21:25.879Z",
+    "final": false
+   }
   },
   {
    "id": "e13c3776-112e-19f7-8712-3a242eaef8c4",
