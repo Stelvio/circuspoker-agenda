@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-29T17:21:24.515Z",
+ "updatedAt": "2026-12-29T19:00:43.786Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 13,
- "detailsFetched": 3,
- "detailsReused": 91,
+ "requests": 15,
+ "detailsFetched": 4,
+ "detailsReused": 90,
  "count": 133,
  "expected": 94,
  "events": [
@@ -5130,7 +5130,7 @@
       "prize": 25
      }
     ],
-    "fetchedAt": "2026-12-29T17:21:26.076Z",
+    "fetchedAt": "2026-12-29T19:00:45.417Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5153,24 +5153,24 @@
    "live": false,
    "listSig": "Bankroll Booster [300€ Tournament Credit] - Self Deal|#E75B82|mar. 29.12 | 17:00|300|50|Texas Hold em No Limit|false",
    "start": "2026-12-29T17:00",
+   "results": {
+    "available": true,
+    "remaining": 9,
+    "entries": 26,
+    "prizePool": 1235,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-29T19:00:45.010Z",
+    "final": false
+   },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 855,
+   "prizePool": 1235,
    "startingStack": 15000,
    "blindMinutes": 15,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
-   "results": {
-    "available": true,
-    "remaining": 15,
-    "entries": 18,
-    "prizePool": 855,
-    "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-29T17:21:25.879Z",
-    "final": false
-   }
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9"
   },
   {
    "id": "e13c3776-112e-19f7-8712-3a242eaef8c4",
@@ -5183,7 +5183,7 @@
    "listSig": "#Big Tuesday|#E02125|mar. 29.12 | 19:30|5000|150|Texas Hold em No Limit|false",
    "start": "2026-12-29T19:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 5000,
+   "prizePool": 9926,
    "startingStack": 25000,
    "earlyBird": "5000 Chips",
    "blindMinutes": 20,
