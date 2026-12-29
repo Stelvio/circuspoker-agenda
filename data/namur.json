@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-29T19:00:43.786Z",
+ "updatedAt": "2026-12-29T23:00:59.214Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 15,
- "detailsFetched": 4,
+ "requests": 13,
+ "detailsFetched": 2,
  "detailsReused": 90,
  "count": 133,
- "expected": 94,
+ "expected": 92,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -5130,7 +5130,7 @@
       "prize": 25
      }
     ],
-    "fetchedAt": "2026-12-29T19:00:45.417Z",
+    "fetchedAt": "2026-12-29T23:01:00.440Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5155,12 +5155,38 @@
    "start": "2026-12-29T17:00",
    "results": {
     "available": true,
-    "remaining": 9,
+    "remaining": 0,
     "entries": 26,
     "prizePool": 1235,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-29T19:00:45.010Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Quentin Louppe",
+      "prize": 1
+     },
+     {
+      "pos": 2,
+      "name": "Jeremy Bissot",
+      "prize": 1
+     },
+     {
+      "pos": 3,
+      "name": "Anonyme",
+      "prize": 1
+     },
+     {
+      "pos": 4,
+      "name": "Matrix",
+      "prize": 1
+     },
+     {
+      "pos": 5,
+      "name": "Vasco Rossi",
+      "prize": 35
+     }
+    ],
+    "fetchedAt": "2026-12-29T23:01:00.382Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5170,7 +5196,8 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/dbe86813-19c2-4c80-cb5a-3a258285b7a9",
+   "archived": true
   },
   {
    "id": "e13c3776-112e-19f7-8712-3a242eaef8c4",
@@ -5190,7 +5217,18 @@
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/e13c3776-112e-19f7-8712-3a242eaef8c4",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/e13c3776-112e-19f7-8712-3a242eaef8c4"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/e13c3776-112e-19f7-8712-3a242eaef8c4",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 60,
+    "entries": 165,
+    "prizePool": 19404,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-29T23:01:00.604Z",
+    "final": false
+   }
   },
   {
    "id": "474e8ad5-2352-70ef-3014-3a2451803960",
@@ -6928,6 +6966,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 94,
- "archived": 39
+ "online": 92,
+ "archived": 41
 }
