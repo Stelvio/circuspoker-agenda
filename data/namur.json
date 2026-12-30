@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-30T20:32:37.472Z",
+ "updatedAt": "2026-12-30T23:00:38.711Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
- "requests": 14,
- "detailsFetched": 3,
+ "requests": 13,
+ "detailsFetched": 2,
  "detailsReused": 89,
  "count": 133,
- "expected": 92,
+ "expected": 91,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -5186,7 +5186,7 @@
       "prize": 35
      }
     ],
-    "fetchedAt": "2026-12-30T20:32:38.032Z",
+    "fetchedAt": "2026-12-30T23:00:39.105Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5342,7 +5342,7 @@
       "prize": 290
      }
     ],
-    "fetchedAt": "2026-12-30T20:32:38.127Z",
+    "fetchedAt": "2026-12-30T23:00:39.147Z",
     "final": false
    }
   },
@@ -5366,14 +5366,15 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/474e8ad5-2352-70ef-3014-3a2451803960",
    "results": {
     "available": true,
-    "remaining": 77,
-    "entries": 116,
-    "prizePool": 5800,
+    "remaining": 23,
+    "entries": 121,
+    "prizePool": 6050,
     "lastUpdate": null,
     "paid": [],
-    "fetchedAt": "2026-12-30T20:32:38.087Z",
+    "fetchedAt": "2026-12-30T23:00:39.307Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "4d2d0b4f-cf32-3080-234d-3a254df374b7",
@@ -7092,6 +7093,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/c9e37254-57ee-c6ad-9729-3a2568211e2f"
   }
  ],
- "online": 92,
- "archived": 41
+ "online": 91,
+ "archived": 42
 }
