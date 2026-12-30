@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-30T11:00:44.380Z",
+ "updatedAt": "2026-12-30T15:00:40.227Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 12,
@@ -5186,7 +5186,7 @@
       "prize": 35
      }
     ],
-    "fetchedAt": "2026-12-30T11:00:45.737Z",
+    "fetchedAt": "2026-12-30T15:00:40.676Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5342,7 +5342,7 @@
       "prize": 290
      }
     ],
-    "fetchedAt": "2026-12-30T11:00:46.103Z",
+    "fetchedAt": "2026-12-30T15:00:40.981Z",
     "final": false
    }
   },
