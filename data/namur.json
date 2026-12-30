@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-30T23:00:38.711Z",
+ "updatedAt": "2026-12-30T23:42:05.059Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 13,
@@ -5186,7 +5186,7 @@
       "prize": 35
      }
     ],
-    "fetchedAt": "2026-12-30T23:00:39.105Z",
+    "fetchedAt": "2026-12-30T23:42:05.561Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5342,7 +5342,7 @@
       "prize": 290
      }
     ],
-    "fetchedAt": "2026-12-30T23:00:39.147Z",
+    "fetchedAt": "2026-12-30T23:42:06.188Z",
     "final": false
    }
   },
@@ -5366,12 +5366,18 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/474e8ad5-2352-70ef-3014-3a2451803960",
    "results": {
     "available": true,
-    "remaining": 23,
+    "remaining": 18,
     "entries": 121,
     "prizePool": 6050,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-30T23:00:39.307Z",
+    "paid": [
+     {
+      "pos": 19,
+      "name": "Kevin Mantegna",
+      "prize": 60
+     }
+    ],
+    "fetchedAt": "2026-12-30T23:42:06.013Z",
     "final": false
    },
    "archived": true
