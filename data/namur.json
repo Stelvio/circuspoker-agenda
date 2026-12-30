@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-29T23:44:34.225Z",
+ "updatedAt": "2026-12-30T03:00:50.784Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 13,
@@ -5130,7 +5130,7 @@
       "prize": 25
      }
     ],
-    "fetchedAt": "2026-12-29T23:44:36.201Z",
+    "fetchedAt": "2026-12-30T03:00:52.504Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5186,7 +5186,7 @@
       "prize": 35
      }
     ],
-    "fetchedAt": "2026-12-29T23:44:35.663Z",
+    "fetchedAt": "2026-12-30T03:00:52.364Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5221,12 +5221,128 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 46,
+    "remaining": 0,
     "entries": 165,
     "prizePool": 19404,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-29T23:44:36.102Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Sajjad Miah",
+      "prize": 2606
+     },
+     {
+      "pos": 2,
+      "name": "Xavier Servais",
+      "prize": 2225
+     },
+     {
+      "pos": 3,
+      "name": "Tony Vannerum",
+      "prize": 1980
+     },
+     {
+      "pos": 4,
+      "name": "Roger Houioux",
+      "prize": 1920
+     },
+     {
+      "pos": 5,
+      "name": "Anonyme",
+      "prize": 1765
+     },
+     {
+      "pos": 6,
+      "name": "Rene Ernst",
+      "prize": 1402
+     },
+     {
+      "pos": 7,
+      "name": "Damien Miesse",
+      "prize": 1065
+     },
+     {
+      "pos": 8,
+      "name": "Benny Szewczykowski",
+      "prize": 650
+     },
+     {
+      "pos": 9,
+      "name": "Sofian Slila",
+      "prize": 560
+     },
+     {
+      "pos": 10,
+      "name": "Maxim Crabbe",
+      "prize": 500
+     },
+     {
+      "pos": 11,
+      "name": "Pascal Beghin",
+      "prize": 500
+     },
+     {
+      "pos": 12,
+      "name": "Jeremie Salazar Y Jorquera",
+      "prize": 440
+     },
+     {
+      "pos": 13,
+      "name": "Stephane Meo",
+      "prize": 440
+     },
+     {
+      "pos": 14,
+      "name": "Patrick Prijot",
+      "prize": 400
+     },
+     {
+      "pos": 15,
+      "name": "Quentin Louppe",
+      "prize": 400
+     },
+     {
+      "pos": 16,
+      "name": "Loic Sommer",
+      "prize": 360
+     },
+     {
+      "pos": 17,
+      "name": "Samir Simmou",
+      "prize": 360
+     },
+     {
+      "pos": 18,
+      "name": "Anthony Servais",
+      "prize": 320
+     },
+     {
+      "pos": 19,
+      "name": "Ouidad El Hadj",
+      "prize": 320
+     },
+     {
+      "pos": 20,
+      "name": "Abdel le Belge",
+      "prize": 320
+     },
+     {
+      "pos": 21,
+      "name": "Olivier Dieudonne",
+      "prize": 290
+     },
+     {
+      "pos": 22,
+      "name": "Mark Heirman",
+      "prize": 290
+     },
+     {
+      "pos": 23,
+      "name": "Jerome Gerardy",
+      "prize": 290
+     }
+    ],
+    "fetchedAt": "2026-12-30T03:00:52.557Z",
     "final": false
    }
   },
