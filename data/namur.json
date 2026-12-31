@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-31T23:00:39.552Z",
+ "updatedAt": "2026-12-31T23:40:59.463Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
  "requests": 13,
@@ -5467,7 +5467,7 @@
       "prize": 60
      }
     ],
-    "fetchedAt": "2026-12-31T23:00:40.176Z",
+    "fetchedAt": "2026-12-31T23:41:00.329Z",
     "final": false
    },
    "archived": true
@@ -5492,12 +5492,12 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7",
    "results": {
     "available": true,
-    "remaining": 11,
+    "remaining": 8,
     "entries": 28,
     "prizePool": 1400,
     "lastUpdate": null,
     "paid": [],
-    "fetchedAt": "2026-12-31T23:00:40.012Z",
+    "fetchedAt": "2026-12-31T23:41:00.025Z",
     "final": false
    },
    "archived": true
