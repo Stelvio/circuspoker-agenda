@@ -1,11 +1,11 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-31T17:17:12.687Z",
- "fullSyncAt": "2026-12-24T18:51:49.133Z",
- "mode": "incremental",
- "requests": 14,
- "detailsFetched": 3,
- "detailsReused": 108,
+ "updatedAt": "2026-12-31T19:00:47.845Z",
+ "fullSyncAt": "2026-12-31T19:00:47.845Z",
+ "mode": "full",
+ "requests": 230,
+ "detailsFetched": 111,
+ "detailsReused": 0,
  "count": 153,
  "expected": 111,
  "events": [
@@ -5467,7 +5467,7 @@
       "prize": 60
      }
     ],
-    "fetchedAt": "2026-12-31T17:17:13.317Z",
+    "fetchedAt": "2026-12-31T19:00:48.407Z",
     "final": false
    },
    "archived": true
@@ -5483,13 +5483,23 @@
    "listSig": "The Last Bluff — Self Deal ♠️🥂|#d8282e|jeu. 31.12 | 19:00||50|Texas Hold em No Limit|false",
    "start": "2026-12-31T19:00",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 50,
+   "prizePool": 850,
    "startingStack": 30000,
    "blindMinutes": 20,
    "lateReg": "8 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/4d2d0b4f-cf32-3080-234d-3a254df374b7",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7",
+   "results": {
+    "available": true,
+    "remaining": 17,
+    "entries": 17,
+    "prizePool": 850,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2026-12-31T19:00:48.199Z",
+    "final": false
+   }
   },
   {
    "id": "bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
@@ -5676,7 +5686,7 @@
    "bounty": 50,
    "startingStack": 30000,
    "blindMinutes": 15,
-   "lateReg": "8 Levels",
+   "lateReg": "10 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/fe979036-b573-26f3-0ee4-3a25a1d9c148",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/fe979036-b573-26f3-0ee4-3a25a1d9c148"
@@ -7334,6 +7344,7 @@
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 75000,
    "startingStack": 40000,
+   "blindMinutes": 30,
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/a6e3139c-8aba-66c2-0b90-3a25deca4f31",
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/a6e3139c-8aba-66c2-0b90-3a25deca4f31"
@@ -7351,6 +7362,7 @@
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
    "prizePool": 75000,
    "startingStack": 40000,
+   "blindMinutes": 40,
    "lateReg": "11 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/eb40386f-32c9-fbbf-b440-3a25deca4f31",
