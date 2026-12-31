@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-30T23:42:05.059Z",
+ "updatedAt": "2026-12-31T03:00:39.222Z",
  "fullSyncAt": "2026-12-24T18:51:49.133Z",
  "mode": "incremental",
  "requests": 13,
@@ -5186,7 +5186,7 @@
       "prize": 35
      }
     ],
-    "fetchedAt": "2026-12-30T23:42:05.561Z",
+    "fetchedAt": "2026-12-31T03:00:39.806Z",
     "final": false
    },
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
@@ -5342,7 +5342,7 @@
       "prize": 290
      }
     ],
-    "fetchedAt": "2026-12-30T23:42:06.188Z",
+    "fetchedAt": "2026-12-31T03:00:40.580Z",
     "final": false
    }
   },
@@ -5366,18 +5366,108 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/474e8ad5-2352-70ef-3014-3a2451803960",
    "results": {
     "available": true,
-    "remaining": 18,
+    "remaining": 0,
     "entries": 121,
     "prizePool": 6050,
     "lastUpdate": null,
     "paid": [
+     {
+      "pos": 1,
+      "name": "Meziane Ibarissene",
+      "prize": 605
+     },
+     {
+      "pos": 2,
+      "name": "Numéro 4",
+      "prize": 575
+     },
+     {
+      "pos": 3,
+      "name": "Mozart",
+      "prize": 575
+     },
+     {
+      "pos": 4,
+      "name": "Luke Acar",
+      "prize": 575
+     },
+     {
+      "pos": 5,
+      "name": "Corentin Vicqueray",
+      "prize": 575
+     },
+     {
+      "pos": 6,
+      "name": "Shqipja",
+      "prize": 575
+     },
+     {
+      "pos": 7,
+      "name": "Aurelien Dumont De Chassart",
+      "prize": 575
+     },
+     {
+      "pos": 8,
+      "name": "Samuel Van Den Maagdenberg",
+      "prize": 575
+     },
+     {
+      "pos": 9,
+      "name": "Karl Rogiers",
+      "prize": 350
+     },
+     {
+      "pos": 10,
+      "name": "Claude Dervin",
+      "prize": 145
+     },
+     {
+      "pos": 11,
+      "name": "Francis Rottenberg",
+      "prize": 145
+     },
+     {
+      "pos": 12,
+      "name": "Florian Waselle",
+      "prize": 125
+     },
+     {
+      "pos": 13,
+      "name": "Sebastien Hubert",
+      "prize": 125
+     },
+     {
+      "pos": 14,
+      "name": "Frederic Namurois Bauche",
+      "prize": 110
+     },
+     {
+      "pos": 15,
+      "name": "Nicola Di Fazio",
+      "prize": 110
+     },
+     {
+      "pos": 16,
+      "name": "Stephane Meo",
+      "prize": 95
+     },
+     {
+      "pos": 17,
+      "name": "Mario Scimemi",
+      "prize": 95
+     },
+     {
+      "pos": 18,
+      "name": "Stephan D Antoni",
+      "prize": 60
+     },
      {
       "pos": 19,
       "name": "Kevin Mantegna",
       "prize": 60
      }
     ],
-    "fetchedAt": "2026-12-30T23:42:06.013Z",
+    "fetchedAt": "2026-12-31T03:00:39.840Z",
     "final": false
    },
    "archived": true
