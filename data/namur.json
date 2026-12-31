@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-31T19:00:47.845Z",
+ "updatedAt": "2026-12-31T23:00:39.552Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
- "mode": "full",
- "requests": 230,
- "detailsFetched": 111,
- "detailsReused": 0,
+ "mode": "incremental",
+ "requests": 13,
+ "detailsFetched": 2,
+ "detailsReused": 108,
  "count": 153,
- "expected": 111,
+ "expected": 110,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -5467,7 +5467,7 @@
       "prize": 60
      }
     ],
-    "fetchedAt": "2026-12-31T19:00:48.407Z",
+    "fetchedAt": "2026-12-31T23:00:40.176Z",
     "final": false
    },
    "archived": true
@@ -5492,14 +5492,15 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7",
    "results": {
     "available": true,
-    "remaining": 17,
-    "entries": 17,
-    "prizePool": 850,
+    "remaining": 11,
+    "entries": 28,
+    "prizePool": 1400,
     "lastUpdate": null,
     "paid": [],
-    "fetchedAt": "2026-12-31T19:00:48.199Z",
+    "fetchedAt": "2026-12-31T23:00:40.012Z",
     "final": false
-   }
+   },
+   "archived": true
   },
   {
    "id": "bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
@@ -5512,6 +5513,7 @@
    "listSig": "Friday Superstack Turbo|#d8282e|ven. 1.01 | 19:30||150|Texas Hold em No Limit|false",
    "start": "2027-01-01T19:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
+   "prizePool": 119,
    "startingStack": 100000,
    "blindMinutes": 60,
    "lateReg": "7 Levels",
@@ -7575,6 +7577,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/62cc4ea7-60b9-82ef-7f91-3a25de935f90"
   }
  ],
- "online": 111,
- "archived": 42
+ "online": 110,
+ "archived": 43
 }
