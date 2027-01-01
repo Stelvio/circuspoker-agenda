@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2027-01-01T11:00:39.643Z",
+ "updatedAt": "2027-01-01T15:00:35.673Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
  "requests": 12,
@@ -5533,7 +5533,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2027-01-01T11:00:40.048Z",
+    "fetchedAt": "2027-01-01T15:00:36.107Z",
     "final": false
    },
    "archived": true
