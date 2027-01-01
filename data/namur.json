@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2026-12-31T23:40:59.463Z",
+ "updatedAt": "2027-01-01T03:00:59.811Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
  "requests": 13,
@@ -5467,7 +5467,7 @@
       "prize": 60
      }
     ],
-    "fetchedAt": "2026-12-31T23:41:00.329Z",
+    "fetchedAt": "2027-01-01T03:01:00.658Z",
     "final": false
    },
    "archived": true
@@ -5492,12 +5492,48 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/4d2d0b4f-cf32-3080-234d-3a254df374b7",
    "results": {
     "available": true,
-    "remaining": 8,
+    "remaining": 0,
     "entries": 28,
     "prizePool": 1400,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2026-12-31T23:41:00.025Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Logan De Baets",
+      "prize": 225
+     },
+     {
+      "pos": 2,
+      "name": "Jean Lechat",
+      "prize": 225
+     },
+     {
+      "pos": 3,
+      "name": "Renaud Charpentier",
+      "prize": 225
+     },
+     {
+      "pos": 4,
+      "name": "Romain Quesneau",
+      "prize": 225
+     },
+     {
+      "pos": 5,
+      "name": "Arnaud Phalempin",
+      "prize": 225
+     },
+     {
+      "pos": 6,
+      "name": "Jerome Clavel",
+      "prize": 225
+     },
+     {
+      "pos": 7,
+      "name": "Maxime Marand",
+      "prize": 225
+     }
+    ],
+    "fetchedAt": "2027-01-01T03:01:00.557Z",
     "final": false
    },
    "archived": true
