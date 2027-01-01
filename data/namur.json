@@ -1,13 +1,13 @@
 {
  "venue": "namur",
- "updatedAt": "2027-01-01T19:00:36.808Z",
+ "updatedAt": "2027-01-01T23:00:35.576Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
- "requests": 14,
- "detailsFetched": 3,
+ "requests": 13,
+ "detailsFetched": 2,
  "detailsReused": 107,
  "count": 153,
- "expected": 110,
+ "expected": 109,
  "events": [
   {
    "id": "13b6d55b-b7a4-22a8-352d-3a2512138ad7",
@@ -5533,7 +5533,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2027-01-01T19:00:37.383Z",
+    "fetchedAt": "2027-01-01T23:00:36.057Z",
     "final": false
    },
    "archived": true
@@ -5555,7 +5555,18 @@
    "lateReg": "7 Levels",
    "kind": "Multiple entries",
    "url": "https://www.circus-poker.com/fr/ticketing/ticket/details/bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
-   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5"
+   "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/bcea7d75-d8fa-7b3e-b7d5-3a258285b8a5",
+   "archived": true,
+   "results": {
+    "available": true,
+    "remaining": 16,
+    "entries": 62,
+    "prizePool": 7292,
+    "lastUpdate": null,
+    "paid": [],
+    "fetchedAt": "2027-01-01T23:00:36.079Z",
+    "final": false
+   }
   },
   {
    "id": "840301c0-03e9-cfdb-fee2-3a254e2a629e",
@@ -7613,6 +7624,6 @@
    "blindsUrl": "https://www.circus-poker.com/fr/ticketing/blind/list/62cc4ea7-60b9-82ef-7f91-3a25de935f90"
   }
  ],
- "online": 110,
- "archived": 43
+ "online": 109,
+ "archived": 44
 }
