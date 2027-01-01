@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2027-01-01T17:32:06.676Z",
+ "updatedAt": "2027-01-01T19:00:36.808Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
  "requests": 14,
@@ -5533,7 +5533,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2027-01-01T17:32:07.043Z",
+    "fetchedAt": "2027-01-01T19:00:37.383Z",
     "final": false
    },
    "archived": true
@@ -5549,7 +5549,7 @@
    "listSig": "Friday Superstack Turbo|#d8282e|ven. 1.01 | 19:30||150|Texas Hold em No Limit|false",
    "start": "2027-01-01T19:30",
    "address": "Avenue Baron de Moreau 1, 5000 Namur, BELGIQUE",
-   "prizePool": 239,
+   "prizePool": 3827,
    "startingStack": 100000,
    "blindMinutes": 60,
    "lateReg": "7 Levels",
