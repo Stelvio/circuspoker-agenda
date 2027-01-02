@@ -1,6 +1,6 @@
 {
  "venue": "namur",
- "updatedAt": "2027-01-01T23:47:42.037Z",
+ "updatedAt": "2027-01-02T03:00:34.560Z",
  "fullSyncAt": "2026-12-31T19:00:47.845Z",
  "mode": "incremental",
  "requests": 13,
@@ -5533,7 +5533,7 @@
       "prize": 225
      }
     ],
-    "fetchedAt": "2027-01-01T23:47:42.600Z",
+    "fetchedAt": "2027-01-02T03:00:35.041Z",
     "final": false
    },
    "archived": true
@@ -5559,12 +5559,58 @@
    "archived": true,
    "results": {
     "available": true,
-    "remaining": 10,
+    "remaining": 0,
     "entries": 62,
     "prizePool": 7292,
     "lastUpdate": null,
-    "paid": [],
-    "fetchedAt": "2027-01-01T23:47:42.720Z",
+    "paid": [
+     {
+      "pos": 1,
+      "name": "Neil Rogers",
+      "prize": 2127
+     },
+     {
+      "pos": 2,
+      "name": "Sofian Slila",
+      "prize": 1410
+     },
+     {
+      "pos": 3,
+      "name": "Kamel Djemai",
+      "prize": 1005
+     },
+     {
+      "pos": 4,
+      "name": "Pascal",
+      "prize": 800
+     },
+     {
+      "pos": 5,
+      "name": "hh",
+      "prize": 620
+     },
+     {
+      "pos": 6,
+      "name": "Stephane Meo",
+      "prize": 475
+     },
+     {
+      "pos": 7,
+      "name": "Yves Senterre",
+      "prize": 365
+     },
+     {
+      "pos": 8,
+      "name": "Fazli Curlu",
+      "prize": 290
+     },
+     {
+      "pos": 9,
+      "name": "Pit Berends",
+      "prize": 200
+     }
+    ],
+    "fetchedAt": "2027-01-02T03:00:35.093Z",
     "final": false
    }
   },
